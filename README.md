@@ -971,6 +971,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[agent-terminal](https://github.com/jasonkneen/agent-terminal)** `⭐ 13` — Headless terminal automation for AI agents using node-pty; capture output and send input programmatically.
 
+- **[Ultra Mod](https://github.com/mertkayacs/ultramod)** `⭐ 11` — All-in-one mod pack for Claude Code: a usage limits and context HUD, a guard with undo for rm -rf and git reset --hard, .env and secret protection, and a receipt for every turn. Needs Claude Code 2.1.287 or later. MIT.
+
 - **[postbag](https://github.com/parasxos/postbag)** `⭐ 10` — Letters between existing Claude Code and Codex sessions on one machine, delivered through Claude Code's native inbox or `codex queue` and recorded in one shared ledger. Standard-library CLI with optional MCP tools for join, send, read, bags and leave. MIT.
 
 - **[Praman](https://github.com/mrkanitkar/playwright-praman)** `⭐ 10` — Playwright plugin with CLI agents (planner, generator, healer) for SAP UI5/Fiori test automation; 199 typed control proxies, OData V2/V4, AI-driven test generation via MCP. Apache-2.0.
