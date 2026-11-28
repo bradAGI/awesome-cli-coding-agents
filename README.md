@@ -1015,6 +1015,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[opencode-agent-memory](https://github.com/Ghilteras/opencode-agent-memory)** `⭐ 3` — Persistent, self-editable memory blocks and an optional append-only journal with local semantic search for the OpenCode AI coding agent. npm `@ghilteras/opencode-agent-memory`. TypeScript, MIT.
 
+- **[Strand](https://github.com/Biggest-Bee/Strand)** `⭐ 3` — Analysis CLI for code agents and end-users: `strand scan` produces a memory-mapped `.strand` file that represents a repo's import and call graph, and `impact`, `why`, `deps`, `top` and related sub-tools then provide instant answers to "what would be affected by changing X". Entirely offline and deterministic (no LLMs used). `strand deep` provides inter-procedural taint, null and leak analysis for Python, JS/TS, Go and Rust. Rust, MIT.
+
 - **[wt](https://github.com/sahil87/wt)** `⭐ 2` — Small Go CLI wrapping `git worktree` with opinionated defaults for the parallel-agent workflow: worktrees as siblings of the main repo, memorable adjective-noun names, and a shell wrapper that makes `cd`-from-a-menu actually work, so each AI session gets its own checkout. MIT.
 
 - **[distro-rig-vps](https://github.com/shafir-info/distro-rig-vps)** `⭐ 2` — Disposable real-boot Linux VMs for coding agents that need guest root, without host sudo/KVM/libvirt access. Deny-by-default egress and clean recreate. GPL-3.0.
