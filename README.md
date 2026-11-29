@@ -1047,6 +1047,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[Soloknuckle](https://github.com/z99wE/soloknuckle)** — Production hygiene CLI, local MCP server, and Hermes plugin for AI-assisted development: pre-flight secret/vulnerability scanning, shell command firewalling, readiness scoring, and an automated rollback daemon. ISC.
+
 ---
 
 ## Contributing
