@@ -1047,6 +1047,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[Lizard Sandboxes](https://lizard.build/sandboxes)** — Firecracker microVM sandboxes for CLI coding agents: `lizard sandbox create -t claude` (or `-t codex`, `-t opencode`) starts a VM with the agent installed, each with its own kernel; `lizard sandbox exec`, `fork` and `expose` drive it from the terminal, and an SDK (TypeScript, Python) and an MCP server cover the same API. Billed per second; paid plans from $19/month after a 7-day trial. Lizard CLI is MIT; the platform is closed source.
+
 ---
 
 ## Contributing
