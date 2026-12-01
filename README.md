@@ -1009,6 +1009,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[BlaBla](https://github.com/Kiborgik/blabla)** `⭐ 3` — Rust CLI that keeps project intent as executable contracts a coding agent queries instead of re-reading chat history: behavior rules checked by a coverage-guided campaign that shrinks a failure to a minimized counterexample, structure rules (modules, symbols, dependencies, literal collection membership) evaluated statically by a Python `ast` provider in an isolated interpreter that never imports project code, and `blabla finish` as a completion gate that exits 0 only when every active layer is GREEN. v0.7.0-alpha, Python-only structure provider. MIT.
 
+- **[keelyard](https://github.com/akobirjontulqinovfuture/keelyard)** `⭐ 4` — Proof gate and undo for Claude Code, Codex and OpenCode: hooks block the agent from finishing until a passing test run after its last edit is recorded, every edit is snapshotted for `keelyard rewind`, and noisy command output is trimmed. Local CLI plus MCP server. Apache-2.0.
+
 - **[agent-trace](https://github.com/ertygiq/agent-trace)** `⭐ 3` — Text-only CLI for extracting filtered transcripts from Claude Code, Codex, and Pi session files; useful for debugging, review, and piping transcripts into other tools. MIT.
 
 - **[Weaver](https://github.com/sean35mm/weaver)** `⭐ 3` — Local coordination layer for multiple coding agents working in the same repo. Agents announce tasks, claim paths/globs, check overlaps, and leave repo-local notes through a shared SQLite store. MIT.
