@@ -712,6 +712,7 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 - **[ralph-harness](https://github.com/rxdt/py_ralph_frame)** `⭐ 28` — Minimal repo-local loop scaffold for Claude Code, Codex CLI, and Gemini CLI. Uses `PROMPT.md`, specs, fresh-context iterations, git hooks, CI verification, and hard iteration/time caps so agents make small gated commits instead of drifting in one long chat. MIT.
 
 - **[Galley](https://github.com/shinpr/galley)** `⭐ 21` — Local-first runtime for supervised AI coding tasks: isolated git worktrees, supervisor review against acceptance criteria, retry/escalate loops, on-disk run evidence, and PR handoff. Supports Codex CLI and Claude Code. Go, MIT.
+- **[Kombinat](https://github.com/Danilqa/kombinat)** `⭐ 21` — Daemon and CLI that runs Claude Code, Codex or any other CLI agent on a schedule or webhook, from markdown routines in a git repo, on your own Mac or Linux machine. Local dashboard, run history, transcripts, timeouts and budgets. TypeScript, MIT.
 
 - **[xcb](https://github.com/hraness/xcb)** `⭐ 14` — Sends each coding task to one of your Claude, Codex, or Devin subscription accounts that is signed in, idle, and not at a known usage limit, and holds that account until the task's process exits. Other agents hand it work with `xcb --json route`; also a TypeScript SDK. MIT.
 
