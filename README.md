@@ -535,6 +535,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Podiom](https://github.com/Podiom/Podiom)** `⭐ 26` — Self-hosted control plane for local Claude Code and Codex CLI agents: durable named agents whose chat sessions replay onto a fresh backing CLI session across provider/profile switches, a shared project ledger, an embedded scheduler, and autonomous goals. Single Go binary with an embedded Svelte web UI, no cloud dependency. MIT.
 
+- **[SpecWithCode](https://github.com/anton-abyzov/specwithcode)** `⭐ 26` — Open-source (MIT) desktop app for macOS, Windows and Linux that runs Claude Code, Codex, Copilot, Grok, Cursor, OpenCode and Gemini CLI side by side on your own machines. A coordinator splits a goal into tasks for worker threads on different providers, and a thread can move to another signed-in provider when one hits its usage limit.
+
 - **[repomon](https://github.com/AliHamzaAzam/repomon)** `⭐ 24` — Run a fleet of AI coding agents (Claude Code, Codex, Aider) across many repos, branches, and git worktrees from one tmux-backed terminal. Four-zoom TUI (fleet, split, babysit grid, focus), needs-you triage, durable sessions that survive restarts.
 
 - **[Claudescope](https://github.com/vladar107/claudescope)** `⭐ 24` — Local, read-only CLI that serves a web UI to browse, search, and analyze AI coding-agent transcripts across Claude Code, Codex, Junie, pi, opencode, and Copilot CLI — sessions merged by working directory, with full-text search and token-cost analytics. npm, cross-platform. MIT.
