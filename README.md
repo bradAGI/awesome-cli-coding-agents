@@ -273,6 +273,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[opencode-rust](https://github.com/vakandi/opencode-rust)** `⭐ 18` — Independent Rust reimplementation of OpenCode, not affiliated with the OpenCode team: CLI, TUI and HTTP server for local AI agents across 21 crates, no Docker required. npm `opencode-rust`, or `brew install vakandi/tap/opencode-rust` for the `opr` binary. MIT.
 
+- **[hako](https://github.com/mithraeums/hako-code)** `⭐ 14` — Coding agent in a single C99 file (~800 KB, libc + curl, no runtime). Local models via its own C engine (hakm) or 14 cloud providers; runs in places Node agents can't, including iSH on iPhone. GPL-3.0.
+
 - **[Darce](https://github.com/AmerSarhan/darce-cli)** `⭐ 11` — Ultralight (14 kB) multi-model CLI agent built with Ink; 7 tools, smart model routing across providers, streaming, session resume, and slash commands. MIT.
 
 - **[slash-agent](https://github.com/akatzmann/slash-agent)** `⭐ 11` — Shell-integrated terminal copilot for active Bash/Zsh/Fish shells; captures tmux/history scrollback to diagnose errors, runs commands via interactive PTY bridge with shell state sync (`cd`/`export`), and supports local Ollama/OpenAI via [py-agent-core](https://github.com/akatzmann/py-agent-core). Apache-2.0.
