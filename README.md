@@ -939,6 +939,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Unship](https://github.com/mbenhard/unship)** `⭐ 23` — Local CLI and browser picker for comparing temporary UI variants created by coding agents, then keeping one and cleaning up unused code. MIT.
 
+- **[Passlet](https://github.com/ParetoSecurity/passlet)** `⭐ 23` — GitHub tokens for coding agents, scoped to the repositories and permissions a task asks for and approved with Touch ID on a Mac; the agent gets a token that expires in hours, and Git and `gh` work through `passlet exec`. Claude Code and Codex plugins included. MIT.
+
 - **[Mudroom](https://github.com/Kernel-Hunter/mudroom)** `⭐ 22` — macOS app and CLI that runs Claude Code, Codex, Gemini CLI, Aider, opencode or any command in an Apple `container` Linux micro-VM on an APFS copy-on-write clone of your project, behind a network allowlist proxy. You review the diff like a pull request and apply it per file or per hunk, with undo. Swift, MIT.
 
 - **[Agentic Engineering Framework](https://github.com/DimitriGeelen/agentic-engineering-framework)** `⭐ 21` — Provider-neutral governance framework for CLI coding agents. Structural enforcement of task-driven workflows, context budget management, antifragile healing loops, and audit compliance. Works with Claude Code, Aider, Cursor, and any file-based agent.
