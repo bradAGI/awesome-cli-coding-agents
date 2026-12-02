@@ -305,6 +305,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[LocalCodeForge](https://github.com/BMDPLAinsong/LocalCodeForge)** `⭐ 1` — C#/.NET local coding agent kernel running a 30B Qwen3-Coder via Ollama with no cloud: injects the real symbol table (type inventories, member signatures, access modifiers) before generation, guards against type conflicts before writing, runs a closed plan → write → build → locate → fix → run loop, and rolls back to task-isolated backups on repeated failure. CLI plus a web dashboard with live task stream and backup diff. MIT.
 
+- **[Talos](https://github.com/juw12/talos)** `⭐ 0` — Python terminal agent with the features of OpenCode and Hermes Agent in one program (plan and build agents, memory, skills it writes for itself, scheduled jobs, MCP). Gives tools as plain text to models with no tool calling, so small local models work, and ends every run that changed files with a `Proof:` line: checked, re-read only, unverified or check failed. Standard library only. MIT.
+
 ### OpenClaw ecosystem
 
 Projects built on, forked from, or inspired by [OpenClaw](https://github.com/openclaw/openclaw) — the open-source personal AI assistant. Sorted by GitHub stars.
