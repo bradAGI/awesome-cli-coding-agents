@@ -523,6 +523,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[swe-mux](https://github.com/jatoran/swe-mux)** `⭐ 44` — Workspace that runs Claude Code, Codex, OpenCode and Pi in real terminals on your machine, with live per-session status, sessions that survive restarts, and the same live sessions on your phone over Tailscale (PWA, push notifications). Python, Apache-2.0.
 
+- **[OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms)** `⭐ 42` — Native macOS app that puts your local Claude Code, Codex, and Gemini CLI sessions in one group chat with a shared git-backed Markdown memory (`AGENTS.md` convention), per-agent read cursors (80.9% fewer input tokens on a 100-turn replay), live provider plan limits, and per-run git file undo. Runs locally on existing CLI logins with no API keys or telemetry. Rust + Tauri, Apache-2.0.
+
 - **[Perch](https://github.com/asafofer/perch)** `⭐ 41` — macOS notch app that tracks Claude Code, Codex, OpenCode, pi and Cursor sessions across Terminal, iTerm2, Ghostty, Warp, tmux, herdr and cmux. Shows when one finishes or needs you, lets you allow, deny, answer or reply from the notch, and jumps back to the exact tab or pane. Local-only, Swift, MIT.
 
 - **[Superagent](https://github.com/pungme/superagent-desktop)** `⭐ 40` — macOS desktop client for Claude Code and Codex: gives the agent a real browser it can navigate and drive, an iOS Simulator window for installing and screenshotting apps, and a phone companion app for remote monitoring over an end-to-end encrypted relay. Electron, SwiftUI, and a Cloudflare Worker relay. MIT.
