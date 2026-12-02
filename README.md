@@ -817,6 +817,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** `⭐ 642` — Local-first TypeScript agent runtime with persistent sessions, sandboxed tools, MCP integration, memory, credentials, audit logs, replay, and CLI/API/Console surfaces. Runs locally or self-hosted with Docker and Kubernetes; isolation depends on the configured provider, and the default local provider runs as your own OS user. Apache-2.0.
 
+- **[AI-Driven Dev](https://github.com/ai-driven-dev/framework)** `⭐ 595` — French open-source framework that standardizes AI coding workflows for high-quality code with fewer tokens on modern and legacy stacks.
+
 - **[AgentBridge](https://github.com/raysonmeng/agent-bridge)** `⭐ 443` — CLI that keeps Claude Code and Codex as live peers in one session, with mid-turn review, task splitting, and handoff at quota boundaries; `abg claude` / `abg codex` over a localhost daemon. macOS and Linux. MIT.
 
 - **[Coasts](https://github.com/coast-guard/coasts)** `⭐ 434` — Containerized host orchestration for git worktrees; isolates ports, networks, and services per environment using DinD/Sysbox/Podman. MIT.
