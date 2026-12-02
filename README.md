@@ -479,6 +479,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Rove](https://github.com/Sma1lboy/rove)** `⭐ 190` — Terminal-native agent multiplexer: each task gets its own git worktree and branch plus tabs running Claude Code, Codex, Copilot, Kimi, Pi, Gemini CLI, OpenCode, Cursor Agent, or any CLI you register, and sessions keep running on the host when the TUI or SSH connection drops. A Kanban board whose cards launch sessions and get moved by agents, diff review with inline notes sent back as one prompt, scheduled routines, plugins, and a `rove api` that scripts and agents use to create, message, and land tasks. npm `@sma1lboy/rove`, TypeScript/Bun, MIT.
 
+- **[BrowserCode](https://github.com/leaningtech/browsercode)** `⭐ 179` `[Leaning Technologies]` — Browser-based IDE that runs unmodified Claude Code, Codex CLI and Pi entirely client-side. Each runs in an in-browser terminal on BrowserPod, a WebAssembly sandbox with Node.js, bash, git and npm; no install, servers or cloud compute. Includes a code editor, framework previews shared by URL, and a filesystem. Hosted at [browsercode.io](https://browsercode.io). Apache-2.0.
+
 - **[amux](https://github.com/andyrewlee/amux)** `⭐ 169` — Terminal UI designed for running multiple coding agents in parallel.
 
 - **[CliDeck](https://github.com/rustykuntz/clideck)** `⭐ 162` — WhatsApp-like browser dashboard for managing multiple CLI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) with live status detection, session resume, autopilot routing, and full control from a phone while away. MIT.
