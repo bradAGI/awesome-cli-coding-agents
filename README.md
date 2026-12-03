@@ -305,6 +305,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[LocalCodeForge](https://github.com/BMDPLAinsong/LocalCodeForge)** `⭐ 1` — C#/.NET local coding agent kernel running a 30B Qwen3-Coder via Ollama with no cloud: injects the real symbol table (type inventories, member signatures, access modifiers) before generation, guards against type conflicts before writing, runs a closed plan → write → build → locate → fix → run loop, and rolls back to task-isolated backups on repeated failure. CLI plus a web dashboard with live task stream and backup diff. MIT.
 
+- **[PocketAgent](https://github.com/zanta0529/pocket-agent)** `⭐ 1` — Local-first Python CLI coding agent supporting 13 providers (including ChatGPT/Gemini OAuth PKCE and local Ollama), dual-model Planner/Executor Auto-Route, background read-only subagents, session scheduling, and built-in MCP servers with default-deny confirmation gates.
+
 ### OpenClaw ecosystem
 
 Projects built on, forked from, or inspired by [OpenClaw](https://github.com/openclaw/openclaw) — the open-source personal AI assistant. Sorted by GitHub stars.
