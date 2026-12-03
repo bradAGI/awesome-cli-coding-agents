@@ -697,6 +697,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Crewplane](https://github.com/crewplaneai/crewplane)** `⭐ 56` — CLI-first control plane for human-designed coding-agent workflows via Markdown; runs sequential or parallel stages through Claude Code, Codex, Gemini CLI, Copilot CLI, or any configured command, resumes after failures, and keeps inputs, outputs, and logs on disk. Python, Apache-2.0.
 
+- **[aisync](https://github.com/MaxonT/aisync)** `⭐ 53` — Multi-Agent Context Management, Coordination & Observability for Claude Code, Codex and Cursor on one machine: shared rules synced across tools, cooperative file claims that flag overlapping edits, and a hash-chained journal of agent activity. Local git repo, no runtime dependencies, MIT.
+
 - **[Delegatus](https://github.com/Latand/delegatus)** `⭐ 42` — Local web board started from the `delegatus` CLI: you message one orchestrator agent per project, it turns requests into tasks and runs each through build and fresh read-only review stages in its own git worktree until a pull request is ready, and brings decisions to you in the browser, on your phone or in Telegram. Claude Code and Codex, plus Copilot for single agents. MIT.
 
 - **[Aixle Flow](https://github.com/AixleHQ/flow)** `⭐ 41` — Self-hosted Kanban board that runs CLI coding agents (Claude Code, Codex, Cursor CLI, Gemini CLI, Grok CLI, Kiro CLI, Antigravity CLI) for a team: each card starts a durable Temporal workflow, every step runs in its own container, and each run records its log, tokens and cost. Apache-2.0.
