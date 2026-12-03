@@ -529,6 +529,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[TermFold](https://github.com/Bibarud/TermFold)** `⭐ 37` — Android app that runs a full Debian environment with Claude Code, Codex, Gemini CLI, OpenCode, Pi and more, plus a native chat for Agent Client Protocol agents, a file manager, and a browser the agents can drive; several agent sessions per project, built for tablets, no root and no laptop. Kotlin, Apache-2.0.
 
+- **[Sidefleet](https://github.com/foodaka/side-fleet)** `⭐ 35` — Runs Claude Code, Codex or opencode on your own Macs and servers from a web page. Each task gets its own git worktree, streams live, and asks for approval on the page or your phone before risky commands. Rust. Worker is MIT, control plane is FSL-1.1-ALv2.
+
 - **[nsq](https://github.com/glmn-ai/neurosquad-cli)** `⭐ 30` — Runs Claude Code, Codex, OpenCode, or any command side by side in one terminal; status comes from each CLI's own hooks (working / needs you, with the question / finished), so a permission prompt can be answered y/a/n without opening the agent. A daemon keeps agents alive when the terminal closes; worktree per agent, exact cost per agent, OpenRouter and your own model servers (llama.cpp, Ollama, LM Studio, vLLM). No account, no telemetry. `npx neurosquad`. MIT.
 
 - **[agents-cli](https://github.com/phnx-labs/agents-cli)** `⭐ 27` — CLI to install, version-pin, and run many coding-agent harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Grok); shared skills/MCP/rules, parallel teams in isolated terminals, session index, and SSH fleet dispatch. npm `@phnx-labs/agents-cli`. Apache-2.0.
