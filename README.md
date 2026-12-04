@@ -373,6 +373,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[Muse Code](https://dev.meta.ai/docs/muse-code)** `[Meta]` — Meta's coding agent for the terminal and CI, built for Muse Spark; plans, edits files, and runs commands with approvals and an OS sandbox, interactively with `muse` or headless with `muse exec`.
 
+- **[Cosvexa CLI](https://cosvexa.ai/cli)** `[Cosvexa]` — Terminal coding agent on Cosvexa's multi-model API: GPT, Claude, Gemini and open models behind one API key and credit balance; reads and edits files, runs commands, and can have two or three model families review your diff before you commit.
+
 ---
 
 ## Harnesses & orchestration
