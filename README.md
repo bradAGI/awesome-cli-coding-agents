@@ -1007,6 +1007,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Squelette](https://github.com/JyMinet/squelette)** `⭐ 4` — Governance layer for CLI coding agents (Claude Code, Codex): human decisions and allowed scope recorded before work, a pre-commit gate that refuses out-of-scope changes, and closure only on checked proof. MIT.
 
+
+- **[Kith](https://github.com/connorhriley/kith)** `⭐ 4` — Local file-ownership layer for the coding agents you already run (Claude Code, Codex, Cursor, and other MCP clients): exclusive path claims, optional or adopted Git worktrees, port and install locks, and checked integration. npm `kith-coord`. MIT.
 - **[BlaBla](https://github.com/Kiborgik/blabla)** `⭐ 3` — Rust CLI that keeps project intent as executable contracts a coding agent queries instead of re-reading chat history: behavior rules checked by a coverage-guided campaign that shrinks a failure to a minimized counterexample, structure rules (modules, symbols, dependencies, literal collection membership) evaluated statically by a Python `ast` provider in an isolated interpreter that never imports project code, and `blabla finish` as a completion gate that exits 0 only when every active layer is GREEN. v0.7.0-alpha, Python-only structure provider. MIT.
 
 - **[agent-trace](https://github.com/ertygiq/agent-trace)** `⭐ 3` — Text-only CLI for extracting filtered transcripts from Claude Code, Codex, and Pi session files; useful for debugging, review, and piping transcripts into other tools. MIT.
