@@ -445,6 +445,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[hcom](https://github.com/aannoo/hcom)** `⭐ 680` — Hooks Claude Code, Antigravity, Codex, OpenCode, Kilo, and Cursor into a shared messaging and event bus; agents message, observe, and spawn each other mid-turn without changing how you use them. TUI dashboard, collision detection, cross-device relay. Rust, MIT.
 
+- **[49 Agents IDE](https://github.com/49-Agents/49-IDE)** `⭐ 591` — Self-hosted 2D canvas where Claude Code and other agent CLIs run in real terminals side by side with git, issues and files, across many projects and machines (localhost or Tailscale); panes show when an agent is working or waiting for permission. BSL 1.1.
+
 - **[AgentBox](https://github.com/madarco/agentbox)** `⭐ 589` — Run multiple coding agents in parallel, each teleported into its own sandboxed VM (local Docker, self-hosted, or cloud: Hetzner/Daytona/Vercel/E2B); sub-second checkpoints, per-box browser/VS Code/shells, git creds kept on the host. Works with Claude Code, Codex, and OpenCode. MIT.
 
 - **[amux](https://github.com/mixpeek/amux)** `⭐ 579` — Agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file, Python 3 + tmux. MIT.
