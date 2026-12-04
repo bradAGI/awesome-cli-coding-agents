@@ -613,6 +613,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[Lumzel](https://www.lumzel.app)** — Free native Rust + Tauri desktop workbench for running 12 AI coding agents (Claude Code, Codex, Gemini, MiniMax Code, OpenCode, Cursor, Copilot, Antigravity, etc.) in parallel isolated Git worktrees, with native multi-account one-click switching, 8 IM channels for remote monitoring and task dispatch, and local-first storage with opt-out anonymized telemetry. Closed source, free; macOS, Windows & Linux (beta).
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
