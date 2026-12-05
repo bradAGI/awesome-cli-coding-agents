@@ -571,6 +571,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[mix2](https://github.com/elleryfamilia/mix2)** `⭐ 6` — Terminal app that turns two coding agents into one team; one question, both investigate independently, reconcile or disclose disagreements, one answer. Works with Claude Code, Codex, Cursor, OpenCode, and Copilot CLI. Rust + TypeScript, MIT.
 
+- **[Codo](https://github.com/DomaAI/Codo)** `⭐ 6` — Terminal agent and desktop app that runs Claude Code, Codex, Gemini CLI, Cursor CLI, Copilot CLI, 20+ ACP agents, any OpenAI-compatible API and Ollama or LM Studio in one conversation, and hands the same turn to the next one when a plan hits its limit. Agent teams in separate git worktrees with cross review, scheduled and event bots that report to Telegram, Slack, Discord or e-mail, MCP and skills. Single-file builds, Homebrew, Scoop, AUR, Nix, Docker. Apache-2.0.
+
 - **[taskpods](https://github.com/yanairon/taskpods)** `⭐ 5` — Lightweight, agent-agnostic CLI that runs Claude Code, Codex CLI, Gemini CLI, opencode, aider, or any command in isolated Git worktrees and branches, with list, PR, cleanup, and abort lifecycle commands. Python, MIT.
 
 - **[Claudette](https://github.com/Olorin-ai-git/claudette)** `⭐ 3` — Native iOS/Android/Apple TV mobile control plane for local CLI coding-agent sessions: real PTY plus context/cost gauge, agent tree, voice, and Take the Wheel handoff. Companion CLI `npx claudette setup`. MIT.
