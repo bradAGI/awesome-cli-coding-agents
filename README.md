@@ -763,6 +763,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[OpenCodex](https://github.com/lidge-jun/opencodex)** `⭐ 18.8k` — Local provider proxy that translates Codex's Responses API in both directions (streaming, tool calls, reasoning tokens, images), so Codex CLI/App/SDK, Claude Code, and Grok Build can run any LLM across 40+ providers or any OpenAI-compatible endpoint. Combos give one virtual model id failover or weighted round-robin. `ocx` CLI plus a localhost dashboard. Unrelated to ymichael's open-codex. MIT.
 
+- [GitHub Security Advisories GHSA MCP](https://github.com/theluckystrike/github-advisories-ghsa-security-mcp) - Free zero-key MCP server for querying GitHub Security Advisories, CVE severity scores, and patched package versions from terminal coding agents.
+
 - **[OpenWiki](https://github.com/langchain-ai/openwiki)** `⭐ 18.2k` `[LangChain]` — CLI that writes and maintains a Markdown wiki for your codebase using a Deep Agents documentation agent; agents read it as memory via managed blocks in `AGENTS.md`/`CLAUDE.md`, and it self-updates through GitHub Actions, GitLab CI, or Bitbucket Pipelines. Twelve model providers and an interactive node-graph visualizer. MIT.
 
 - **[Agent Executor (AX)](https://github.com/google/ax)** `⭐ 15k` `[Google]` — Distributed harness runtime that provisions isolated, suspendable and resumable environments to execute coding agents; the `ax` Go CLI runs the built-in Antigravity harness locally against a workspace or against a remote gRPC controller, with a durable event log for recovery. Kubernetes-native via Agent Substrate; supports MCP tools and Agent Skills. Apache-2.0.
