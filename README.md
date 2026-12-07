@@ -1049,6 +1049,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 ---
 
+- **[godsagent-ace](https://github.com/DDG0808/godsagent-ace-mcp)** — Free cloud semantic codebase search, AST symbol outline, cross-file call-graph, and real-time workspace sync MCP server (`npx -y godsagent-ace@latest`) built for terminal coding agents (Claude Code, Codex CLI, Gemini CLI, Goose) and IDEs; cuts agent turns and prefix cache tokens by 33%–41% vs. pure grep. MIT CLI bridge / free hosted tier.
+
 ## Contributing
 
 PRs welcome! To add an entry, please ensure it meets these criteria:
