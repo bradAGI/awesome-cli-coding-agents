@@ -741,6 +741,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Wayari](https://wayari.com/)** — Local CLI and MCP orchestrator for Claude Code and Codex, running coding agents in isolated git worktrees and handing back a pull request after checks and independent review. Closed source; paid with a seven-day trial.
 
+- **[DevAgentForce](https://capitaltools.app/devagentforce)** — Self-hosted task-to-PR pipeline that drives Claude Code, Codex, the Antigravity CLI (`agy`) and Pi headless: each task runs in its own git worktree, must pass the repo's own build, test and lint commands, and is delivered as a pull request on GitHub, Gitea or Azure DevOps, or as a local commit. Fails over to another vendor on rate limits, retries with error-class hints, and streams every step to a web dashboard where you can message the agent mid-run. Linux, macOS and Windows; [public docs](https://github.com/sergiovision/DevAgentForce). Closed source; free edition, Pro features paid with a 14-day trial.
+
 ### Agent infrastructure
 
 Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by GitHub stars.
