@@ -641,6 +641,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[loom](https://github.com/ghuntley/loom)** `⭐ 1.7k` — Infrastructure enabling autonomous loops to evolve products via multi-agent coordination.
 
+- **[Alook](https://github.com/alookai/alook)** `⭐ 1.6k` — Local-first multi-agent collaboration workspace where humans and CLI coding agents (Claude Code, Codex, Gemini CLI) work together in persistent channels, threads, and DMs via a local connector daemon, with shared task marks, structured decision cards, and scheduled routines ([alook.ai](https://alook.ai)). TypeScript, Apache-2.0.
+
 - **[oh-my-agent](https://github.com/first-fluke/oh-my-agent)** `⭐ 1.5k` — Multi-runtime harness with stop-hook gates, artifact verification, and independent judges; portable `.agents/` across Claude Code, Codex, Cursor, and other CLIs. MIT.
 
 - **[Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS)** `⭐ 1.4k` — Agent OS for Claude Code, Codex, and Cursor (formerly Hephaestus) with a meta-agent builder, A2A Hub routing, local ontology, and memory/security gates; core is Apache-2.0 with a hosted cloud offering.
