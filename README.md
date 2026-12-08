@@ -613,6 +613,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[voice-line](https://github.com/mdad-elec/voice-line)** `⭐ 0` — Call your Claude Code, Codex, OpenCode and Antigravity sessions from a phone or browser: at pick-up it reads back what each session did since your last call (finished, failed, committed, waiting for you), then you read, start, steer, queue or stop them by voice. Drives the CLIs you already have signed in; the speech stack (echo gate, VAD, Smart Turn, Moonshine/Parakeet, Pocket TTS) runs entirely on the CPU. Apache-2.0; Linux/macOS/Windows.
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
