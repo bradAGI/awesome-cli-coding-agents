@@ -689,6 +689,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[The Factory](https://github.com/akashgit/remote-factory)** `⭐ 75` — Self-evolving meta-harness for autonomous software dev and research; turns any codebase into an auto-research project, auto-discovers eval dimensions, generates scoring harness, and runs keep/revert experiment loops with monotonic-improvement guards. Multi-contributor. MIT.
 
+- **[teamlead](https://github.com/LittleChenLiya/teamlead)** `⭐ 69` — CLI and MCP server that turns one goal into parallel task lines, runs each through an agent CLI already installed on your machine (Claude Code, Codex, OpenCode, or any command that reads a prompt on stdin), checks the declared artifacts against the working directory, and merges the results into one report. Run state is on disk, so a killed process resumes only the unfinished lines. Node.js, MIT.
+
 - **[Frink](https://github.com/benord-labs/frink)** `⭐ 61` — Fine-tuned automation for everyone: visual workflows where AI coding agents act on your tickets, errors and schedules, and ask before they change anything. Works with Claude Code, Codex, OpenCode, GitHub Copilot and Cursor. Local and open source, on macOS and Linux.
 
 - **[Forge](https://github.com/LucasDuys/forge)** `⭐ 58` — Autonomous spec-driven development loop for Claude Code; three-command pipeline (brainstorm specs, plan task DAGs, execute autonomously) with context survival, backpropagation that traces bugs to spec gaps, and Claude-on-Claude code review. MIT.
