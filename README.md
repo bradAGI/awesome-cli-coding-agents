@@ -613,6 +613,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[Super Agent](https://super-agent.team/)** — Always-on agent that runs Claude Code or Codex across all your computers. Send a request from the web, a phone, WeChat or Telegram, and it hands the work to the right bot and machine, reports back when done, and asks only for approvals such as file edits and commands. The macOS and Windows desktop app makes one outgoing connection, so no open ports; files stay on your machines and only the conversation syncs. Closed source; free plan, Pro $14.90/month.
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
