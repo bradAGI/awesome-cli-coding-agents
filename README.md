@@ -304,6 +304,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 - **[molt](https://github.com/solvyxtech/molt)** `⭐ 2` — Coding agent that won't say done on a false claim. Checks pass on disk (`.molt/done.yml`) or it refuses; receipts for accepts and refusals. Terminal and desktop. OpenAI-compatible or Anthropic. TypeScript, Apache-2.0.
 
 - **[LocalCodeForge](https://github.com/BMDPLAinsong/LocalCodeForge)** `⭐ 1` — C#/.NET local coding agent kernel running a 30B Qwen3-Coder via Ollama with no cloud: injects the real symbol table (type inventories, member signatures, access modifiers) before generation, guards against type conflicts before writing, runs a closed plan → write → build → locate → fix → run loop, and rolls back to task-isolated backups on repeated failure. CLI plus a web dashboard with live task stream and backup diff. MIT.
+- **[nib](https://github.com/getnib/nib)** `⭐ 0` — Minimal single-file Rust CLI coding agent kernel (1,049 core LOC, 3 crates, 2.26 MB binary, 2.57 ms cold start): one `bash` tool, live model-editable `transcript.json`, cost meter, and self-modifying `.nib/bin/` multi-agent shell scaffold for Anthropic, OpenAI, OpenRouter, DeepSeek, Gemini, and Ollama. MIT.
 
 ### OpenClaw ecosystem
 
