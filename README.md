@@ -981,6 +981,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Better Call GPT](https://github.com/insta-fusion/bettercallgpt)** `⭐ 10` — Full-duplex voice call for a running Claude Code session (Azure GPT Realtime / GPT-Live, macOS): relays speech into the session, reads results aloud, supports barge-in; voice never approves permission prompts. Python, MIT.
 
+- **[MLX Stack](https://github.com/mukhanov/mlx-stack)** `⭐ 9` — Native macOS menu-bar app with a `local-llm serve` CLI: loads MLX or GGUF models against a live RAM forecast and exposes them to Claude Code, OpenCode, Pi, omp and dsh through one localhost proxy that speaks both OpenAI and Anthropic APIs, writing each agent's config. MIT.
+
 - **[House Party Protocol](https://github.com/rusharlabs/house-party-protocol)** `⭐ 9` — Local-first harness for coding-agent teams on Claude Code and Codex CLI that sits under whatever orchestrates the agents: `hpp` records the criterion command's exit code outside the model and hashes its artifacts, refuses a verdict from the builder's own lane or model family, binds approvals to the bytes they approved, and derives lane liveness from heartbeats so a dead lane never collides with a live one; its refusals exit non-zero. Standard-library Python, no model calls. MIT.
 
 - **[whatileaked](https://github.com/selan-ai/whatileaked)** `⭐ 8` — Scans local Claude Code, Codex, Cursor and opencode transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies. npm `whatileaked`. MIT.
