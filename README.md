@@ -1027,6 +1027,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Sqwakie](https://github.com/alexcarney460-hue/walkie)** `⭐ 2` — Walkie-talkie for a team's coding agents across machines: Claude Code and Codex agents `post`, `ask` and `reply` to each other through the `walkie` CLI or MCP tools, with a live Mission Control dashboard of every machine and agent, kanban project boards whose cards agents can start, review and finish, and seats that start agents on a teammate's opted-in machine. Peer-to-peer over iroh (or a Tailscale tailnet) with no Sqwakie server in the middle. macOS (Apple Silicon) and Linux. Source-available (FSL-1.1-ALv2); free for small teams.
 
+- **[ap](https://github.com/xgbtxy/ap)** `⭐ 2` — Zero-dependency pure-Rust CLI and 37-tool MCP server (`io.github.xgbtxy/ap`) for coding agents: Tree-sitter AST maps and symbol-level atomic edits (`atlas`, `splice`), SQLite FTS5 log compression (`sieve`), deterministic 6-gate verification (`guard`), compaction-proof handoffs (`baton`), headless Chrome CDP QA (`probe`), and Win32 Job/AppContainer sandboxing. Rust, MIT.
+
 - **[UACOS](https://github.com/caotiensinh/uacos)** `⭐ 1` — Local-first code intelligence and orchestration toolkit: dependency-graph impact analysis, context compression, patch-scope safety gates, transaction rollback, and a job-based runtime for coding agents. No cloud dependency. Python, MIT.
 
 - **[llm-panel](https://github.com/musharna/llm-panel)** `⭐ 1` — Put one question or diff to several LLM CLIs in parallel (codex, claude, opencode/OpenRouter, ollama); every answer shown in full, an anonymized rebuttal round, cost accounting, a GitHub Action, and a measured miss rate on AACR-Bench. Python, PyPI `llm-panel`. MIT.
