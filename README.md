@@ -355,6 +355,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[TheGitAI](https://github.com/thegitai/thegitai-cli)** `⭐ 6` — Terminal coding agent across multiple frontier models with no API keys or provider account of your own; server-side web research and checkpointed edits that reverse cleanly. Source-visible client, proprietary server.
 
+- **[Houston](https://github.com/houston-code/houston)** `⭐ 4` — Open-source coding agent you can leave in full-auto: OS-sandboxed shell on macOS and Linux, network allowlist, no telemetry. Bring your own model.
+
 - **[FetchCoder](https://github.com/fetchai/fetchcoder-releases)** `⭐ 2` `[Fetch.ai]` — Terminal coding agent powered by ASI1, with interactive TUI, CLI, and API server modes plus MCP integration.
 
 - **[Amp](https://sourcegraph.com/amp)** `[Sourcegraph]` — Sourcegraph's AI coding agent with a CLI for implementing tasks across real codebases.
