@@ -485,6 +485,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[CliDeck](https://github.com/rustykuntz/clideck)** `⭐ 161` — WhatsApp-like browser dashboard for managing multiple CLI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) with live status detection, session resume, autopilot routing, and full control from a phone while away. MIT.
 
+- **[lpm](https://github.com/gug007/lpm)** `⭐ 156` — Desktop app that runs Claude Code, Codex, Gemini CLI, Cursor CLI, OpenCode and other agent CLIs in a built-in terminal next to the project's dev servers, with a sidebar showing which agent is working or waiting for input; each agent can get its own git worktree or standalone project copy. Scriptable from an `lpm` CLI, with iOS/Android companion apps. macOS; Windows and Linux in beta. Rust/Tauri, MIT.
+
 - **[Friday](https://github.com/splashxmoon/friday)** `⭐ 155` — Cross-platform desktop app (also starts from a terminal with `npx github:splashxmoon/friday`) that runs Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, OpenCode and other agent CLIs side by side on a shared task board; agents message each other, and a task hands to another agent with its progress when one hits its usage limit. Per-agent git worktrees and diff review. MIT.
 
 - **[Open Walnut](https://github.com/EvanZhang008/open-walnut)** `⭐ 143` — Self-hosted web UI and `walnut` CLI for running Claude Code sessions on your laptop and remote dev boxes; a daemon on each host owns the `claude` processes, so sessions keep running when SSH drops, with no tmux. Per-session diff of every file changed, plus tasks, notes, and memory. TypeScript, MIT.
