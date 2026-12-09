@@ -909,6 +909,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[shim-cli](https://github.com/GetSHIM/shim-cli)** `⭐ 41` — Local hooks for Claude Code, Codex and Copilot CLI that detect secrets and personal data and mask them in Claude Code tool results; `shim watch` runs a loopback proxy for one session and reports where the input tokens went and what the turn cost.
 
+- **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** `⭐ 38` — Context window monitor for Antigravity CLI (`agy`): a 1–2 line `/statusline` and a 4-tab TUI with token breakdown, cache hit rate and miss causes, compaction alerts, session cost and quota, plus an Antigravity 2.0 side panel and IDE extension. Reads local session files, so it adds no LLM tokens. MIT.
+
 - **[Mneme](https://github.com/MnemeHQ/mneme)** `⭐ 36` — Turns architectural decisions and ADRs into deterministic guardrails for coding agents: records decisions in an auditable corpus, retrieves the relevant ones when an agent needs guidance, enforces governed rules at the earliest boundary each workflow exposes, and audits the mutation paths it cannot block. Python, MIT.
 
 - **[claude-bulkhead](https://github.com/dooly6276/claude-bulkhead)** `⭐ 34` — Pre-tool hooks for Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor, opencode, Pi and others that block shell commands which cannot be undone (`rm -rf $D/` with an empty variable, `pkill -f node` hitting other sessions) and tell the agent the safe form. Zero dependencies, MIT.
