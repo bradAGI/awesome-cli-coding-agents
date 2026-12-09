@@ -1047,6 +1047,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools)** — Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) with 89 machine-paid API tools and 173 security, DevSecOps, OpenAPI, Solidity, Docker/K8s, and supply-chain audit tools paid per call via x402 Base USDC ($0.001–$0.10, zero API keys).
+
 ---
 
 ## Contributing
