@@ -741,6 +741,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Wayari](https://wayari.com/)** — Local CLI and MCP orchestrator for Claude Code and Codex, running coding agents in isolated git worktrees and handing back a pull request after checks and independent review. Closed source; paid with a seven-day trial.
 
+- **[CodePress Software Factory CLI](https://codepress.dev/software-factory-cli)** `[CodePress]` — Native `codepress` CLI harness that hooks into Claude Code, Codex, Cursor, or Muse Spark and takes each agent branch through exact-head QA, draft PRs, verification reports, and an independent judge verdict to ready-for-review; pairs with cloud sandboxes and a remote MCP server. Free tier; closed source.
+
 ### Agent infrastructure
 
 Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by GitHub stars.
