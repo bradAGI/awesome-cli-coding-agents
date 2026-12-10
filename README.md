@@ -789,6 +789,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[token-optimizer](https://github.com/alexgreensh/token-optimizer)** `⭐ 3.3k` — Context and token-cost optimizer for coding agents: finds "ghost tokens," survives compaction, and fights context-quality decay. Native plugins for Claude Code, Codex, OpenCode, and OpenClaw. Source-available (PolyForm Noncommercial).
 
+- **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)** `⭐ 3k` — AST-based semantic code search for coding agents: `ccc` chunks the repo with tree-sitter, embeds the chunks locally or through a cloud model into sqlite-vec, re-indexes incrementally, and serves search and similar-code lookup through a CLI, an agent skill and a stdio MCP server (Claude Code, Codex, Cursor, OpenCode, any MCP client). Python; Apache-2.0.
+
 - **[Webcmd](https://github.com/agentrhq/webcmd)** `⭐ 2.8k` — Self-learning browser automation CLI for coding agents: learns a site's navigation once, compiles it into deterministic per-site commands, and installs as Claude Code and Codex skills. Apache-2.0.
 
 - **[Claude Code Tools](https://github.com/pchalasani/claude-code-tools)** `⭐ 2k` — Utilities around Claude Code workflows (automation helpers, helpers for common tasks).
