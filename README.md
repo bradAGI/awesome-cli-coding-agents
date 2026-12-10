@@ -613,6 +613,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[Molt Code](https://moltcode.com)** — Desktop app for macOS and Linux (plus iPhone and iPad) where a team posts work in threads and tags Claude Code, Codex, Copilot, Cursor, OpenCode, Pi and other agent CLIs by @handle like a colleague; each agent runs as a managed subprocess on one of the team's own computers with your own keys or CLI logins and replies in the thread with its outcome and files. Routines run agents on a schedule, boards hand cards to agents, Slack and GitHub integrations, a `moltcode` CLI, and a headless runner for Linux servers. Closed source; free on your own computer, shared workspaces from $12/month.
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
