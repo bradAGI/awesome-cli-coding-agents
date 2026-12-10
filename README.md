@@ -489,6 +489,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Open Walnut](https://github.com/EvanZhang008/open-walnut)** `⭐ 143` — Self-hosted web UI and `walnut` CLI for running Claude Code sessions on your laptop and remote dev boxes; a daemon on each host owns the `claude` processes, so sessions keep running when SSH drops, with no tmux. Per-session diff of every file changed, plus tasks, notes, and memory. TypeScript, MIT.
 
+- **[Verre](https://github.com/EveningStudy/verre)** `⭐ 134` — Thin ~14 MB Rust desktop and headless web (`verre serve`) session manager for 22 official coding-agent CLIs (Claude Code, Codex, Devin, Kiro, Antigravity, Gemini CLI, DeepSeek, OpenCode, Pi) plus custom stdio ACP commands; zero prompt/MCP injection (verifiable via raw JSON wire logs), read-only local history search, side-by-side linked child sessions (`codex exec`), and LAN/Tailscale mobile remote approvals. MIT.
+
 - **[GridBash](https://github.com/jasonsuhari/gridbash)** `⭐ 132` — Cross-platform Rust terminal grid running Codex, Claude Code, Gemini CLI, and other real PTY-backed agents side by side; selected-pane input, optional git-worktree isolation, and nightly cross-platform binaries. MIT.
 
 - **[ADHDev](https://github.com/vilmire/adhdev)** `⭐ 127` — Self-hosted daemon plus web dashboard for driving local CLI coding agents (Claude Code, Codex, Cursor CLI, Antigravity, Kimi) from a browser or phone: live session state, remote approvals carrying the command text, and exact session resume. Repo Mesh claims queued tasks into isolated git worktrees and the Refinery gates finished branches and fast-forwards them back to `main`. P2P-first over WebRTC, so code stays on your machine. npm `adhdev`, TypeScript, AGPL-3.0.
