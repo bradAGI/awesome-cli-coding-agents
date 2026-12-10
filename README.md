@@ -613,7 +613,7 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
-- **[Features](https://getfeatures.app/?c=directory-awesome-cli-coding-agents)** — Native macOS app (Apple silicon) that runs Claude Code, Codex, and OpenCode with your own accounts: one lead agent per feature plans the work and starts a track in each repository the feature touches, each in its own Git worktree, and each track shows its pull request, checks, and GitHub deployments. Free, closed source.
+- **[Features](https://getfeatures.app/?c=directory-awesome-cli-agents)** — Native macOS app that runs Claude Code, Codex or OpenCode on features spanning several repositories: a lead agent per feature starts a track in each repository, each in its own Git worktree, with pull requests and checks per track. A [skill](https://github.com/conceited-software/features-skills) hands a task over from a Claude Code or Codex terminal session. Closed source.
 
 ### Orchestrators & autonomous loops
 
