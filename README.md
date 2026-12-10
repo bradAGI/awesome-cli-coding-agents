@@ -971,6 +971,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[agent-terminal](https://github.com/jasonkneen/agent-terminal)** `⭐ 13` — Headless terminal automation for AI agents using node-pty; capture output and send input programmatically.
 
+- **[cocomem](https://github.com/cocoindex-io/cocomem)** `⭐ 11` — Local search over the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor: indexes the logs the agents already write to disk into one SQLite FTS5 database, no model or embeddings, with read-only SQL over sessions, turns, file touches and commands. CLI (`cocomem search`, `read`, `brief`, `query`), stdio MCP server, Claude Code plugin with SessionStart and PostCompact hooks, Codex and Gemini CLI plugins; secrets redacted at index time. Python; Apache-2.0.
+
 - **[postbag](https://github.com/parasxos/postbag)** `⭐ 10` — Letters between existing Claude Code and Codex sessions on one machine, delivered through Claude Code's native inbox or `codex queue` and recorded in one shared ledger. Standard-library CLI with optional MCP tools for join, send, read, bags and leave. MIT.
 
 - **[Praman](https://github.com/mrkanitkar/playwright-praman)** `⭐ 10` — Playwright plugin with CLI agents (planner, generator, healer) for SAP UI5/Fiori test automation; 199 typed control proxies, OData V2/V4, AI-driven test generation via MCP. Apache-2.0.
