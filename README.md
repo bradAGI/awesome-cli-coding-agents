@@ -531,7 +531,7 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[nsq](https://github.com/glmn-ai/neurosquad-cli)** `⭐ 30` — Runs Claude Code, Codex, OpenCode, or any command side by side in one terminal; status comes from each CLI's own hooks (working / needs you, with the question / finished), so a permission prompt can be answered y/a/n without opening the agent. A daemon keeps agents alive when the terminal closes; worktree per agent, exact cost per agent, OpenRouter and your own model servers (llama.cpp, Ollama, LM Studio, vLLM). No account, no telemetry. `npx neurosquad`. MIT.
 
-- **[agents-cli](https://github.com/phnx-labs/agents-cli)** `⭐ 27` — CLI to install, version-pin, and run many coding-agent harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Grok); shared skills/MCP/rules, parallel teams in isolated terminals, session index, and SSH fleet dispatch. npm `@phnx-labs/agents-cli`. Apache-2.0.
+- **[AGI CLI](https://github.com/phnx-labs/agi-cli)** `⭐ 27` — CLI to install, version-pin, and run many coding-agent harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Grok); shared skills/MCP/rules, parallel teams in isolated terminals, session index, and SSH fleet dispatch. npm `@phnx-labs/agents-cli`. FSL-1.1, converting to Apache-2.0.
 
 - **[Podiom](https://github.com/Podiom/Podiom)** `⭐ 27` — Self-hosted control plane for local Claude Code and Codex CLI agents: durable named agents whose chat sessions replay onto a fresh backing CLI session across provider/profile switches, a shared project ledger, an embedded scheduler, and autonomous goals. Single Go binary with an embedded Svelte web UI, no cloud dependency. MIT.
 
@@ -883,6 +883,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[skillreaper](https://github.com/thousandflowers/skillreaper)** `⭐ 69` — CLI that reads real session transcripts to find skills, MCP servers, and agents loaded but never fired, then safely quarantines them in a reversible operation. Supports Claude Code, Codex CLI, Hermes, OpenCode, Cursor, and OpenClaw. Zero telemetry, single static binary, Homebrew and npm. MIT.
 
+- **[mq](https://github.com/muqsitnawaz/mq)** `⭐ 67` — Query language that lets coding agents read a document's structure first (Markdown, HTML, PDF, JSON, JSONL, YAML) and extract only the sections they need, with no embeddings or vector DB. Ships an agent skill. Go, MIT.
+
 - **[clausona](https://github.com/larcane97/clausona)** `⭐ 63` — CLI and TUI for multiple Claude Code and Codex CLI accounts on one machine. Skills, hooks, plugins and settings stay shared, and with shared history `claude --continue` picks up a conversation under another account. Dynamic routing starts each run on an account with 5-hour and weekly quota left, and an Extensions screen manages every account's skills, MCP servers and hooks. Lightweight: a shell hook and symlinks, no proxy. Fleet plugins spread parallel agents across those accounts, or API models such as DeepSeek, in Orca, Superset or herdr. MIT.
 
 - **[claudebox](https://github.com/numtide/claudebox)** `⭐ 62` — Sandboxed environment for Claude Code (focused on isolation/safety).
@@ -1000,6 +1002,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 - **[yoink](https://github.com/MajidRaimi/yoink)** `⭐ 5` — Switches Claude Code, Codex, Kimi Code, Gemini and Copilot subscription logins, and writes one API-key provider (OpenAI, OpenRouter, DeepSeek, Ollama or any compatible endpoint) into the config files of 13 harnesses including pi, opencode, codex, Qwen Code and Droid. MIT.
 
 - **[linear-cli](https://github.com/phnx-labs/linear-cli)** `⭐ 5` — Single-file Python CLI for Linear (the issue tracker), zero dependencies. Designed for use as a subagent tool by Claude Code, Codex, Gemini, or Cursor; ships a SKILL.md for drop-in Claude Code integration. MIT.
+
+- **[browser-cli](https://github.com/phnx-labs/browser-cli)** `⭐ 5` — Lets Claude Code, Codex and Cursor drive the browsers you're already signed into (Chrome, Arc, Brave, Edge, Comet, Firefox), locally or over SSH, with each agent in its own tabs. npm `@phnx-labs/browser-cli`. Apache-2.0.
 
 - **[Hivelore](https://github.com/Doucs91/hivelore)** `⭐ 4` — Deterministic policy gate for agent-written code: a lesson captured via MCP (`mem_tried`) becomes a validated regex/AST/test guard that Git hooks and CI use to refuse any diff reintroducing the documented mistake; briefs any agent with the team's repo-specific rules over MCP. TypeScript CLI, npm (`@hivelore/cli`). Apache-2.0.
 
