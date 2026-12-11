@@ -559,6 +559,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Alchemist Coder](https://github.com/Alekla0126/alchemist-coder)** `⭐ 12` — Desktop app (macOS, Windows, Linux) that runs Claude Code and Codex over ACP, on local models via Ollama or LM Studio in the free edition, with a live tree of agents and subagents, a coordinator that hands work to agents in their own git worktrees, and an Arena where up to four agents solve the same task. Also indexes Claude Code, Codex, Gemini CLI and Grok Build history with full-text search, and has a built-in terminal. TypeScript + Electron, AGPL-3.0.
 
+- **[hachimia](https://github.com/Buddy-Further/hachimia)** `⭐ 11` — Pure-native zero-Gradle Android harness that runs the official unmodified Antigravity CLI (`agy`) and OpenAI-compatible backends via a RAM-only loopback bridge, with bounded parallel sessions (1–16), a real tabbed bash terminal over ~250 relocated Termux packages, and Lean 4 verified security boundaries. Android, Apache-2.0.
+
 - **[Agent 007](https://github.com/bill10/agent-007)** `⭐ 9` — Self-hosted job board and pixel office for Claude Code, Codex, and other terminal agents: each queued job gets a fresh agent in its own git worktree and branch, runs in a real PTY you can take over, and lands as a pull request for review. Node.js web UI, MIT.
 
 - **[Phantom](https://github.com/ashlrai/phantom)** `⭐ 9` — Operator console and `phm` CLI (npm `@ashlr/phantom`; formerly Ashlr Verse) that runs Claude Code, Codex, Devin, Grok and local-model sessions side by side as seats in one workbench, with per-account usage views; served in the browser on macOS, Linux and Windows, plus a macOS desktop app. Optional macOS-only fleet autonomy starts in shadow mode. MIT.
