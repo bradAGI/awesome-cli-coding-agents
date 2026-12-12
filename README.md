@@ -729,6 +729,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[workkit](https://github.com/ITW-Creative-Works/workkit)** `⭐ 4` — Claude Code plugin that runs GitHub Issues as the work pipeline: a lead session hands each specced issue to worker subagents for code and tests and a verifier that reviews both blind, and hooks block a commit until the full test suite passes. Source-available (FSL-1.1-MIT).
 
+- **[Six Pillars](https://github.com/akatzmann/six-pillars)** `⭐ 3` — Two-plane `AGENTS.md` + 14-skill harness for Claude Code, Cursor, Codex, and Antigravity: separates read-only specs (OpenSpec), dependency DAG tasks (Beads), and an FTS5 repo wiki (`openwiki/`) on `main` from isolated git-worktree TDD execution (Superpowers) under a 7-step minimalism checklist. Apache-2.0.
+
 - **[DevPilot](https://github.com/geastham/devpilot)** `⭐ 2` — Fleet cockpit for Claude Code: a wave planner with critical-path and idle-runway warnings, plus a `session-runner` CLI that spawns and supervises real `claude -p` sessions across several repos at once. TypeScript, MIT.
 
 - **[the-perfect-orchestrator](https://github.com/daman8271/the-perfect-orchestrator)** `⭐ 1` — One lead Claude Code session commands N autonomous workers in tmux panes — spawn, brief, monitor, then adversarially verify results. Pure bash + tmux, zero daemons, coordination via plain files. Also a Claude Code plugin shipping the `/orch` skill. MIT.
