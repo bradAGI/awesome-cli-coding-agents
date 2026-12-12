@@ -681,6 +681,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[wreckit](https://github.com/mikehostetler/wreckit)** `⭐ 129` — Apply the Ralph Wiggum Loop pattern across your roadmap for autonomous agent execution.
 
+- **[Chief of Staff](https://github.com/evanl666/chiefofstaff)** `⭐ 125` — Local web app started from the `chiefofstaff` CLI: a Router splits a request into workers on Copilot CLI, Codex CLI, and Claude Code in separate Git worktrees, follows their PRs, CI, and reviews to done, and brings back only the decisions as cards. Tracks plan usage and moves new work to the next agent at a limit. Python, MIT.
+
 - **[great_cto](https://github.com/avelikiy/great_cto)** `⭐ 118` — Engineering-management layer of 34 specialist AI agents covering the full SDLC (architect, PM, senior-dev, reviewer, QA, security, devops, L3-support + 18 archetype-specific reviewers) with auto-detected archetypes and compliance gates (PCI-DSS, HIPAA, FedRAMP, GDPR, EU AI Act). Runs in Claude Code, Cursor, Codex CLI, Aider, and Continue via AGENTS.md + MCP. MIT.
 
 - **[Crewly](https://github.com/stevehuang0115/crewly)** `⭐ 95` — Runs a team of role-based coding agents (developer, QA, PM, orchestrator) from a `crewly` CLI and web dashboard: task delegation through agent skills, shared persistent memory, live terminal view. Supports Claude Code, Codex, Gemini CLI, and OpenCode. TypeScript, MIT.
