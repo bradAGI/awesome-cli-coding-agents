@@ -601,6 +601,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[TeDDy](https://github.com/atte500/TeDDy)** `⭐ 5` — An opinionated coding harness that prevents code slop by embedding TDD, Hexagonal Architecture, and vertical slicing into a Markdown-driven workflow. Python, AGPL-3.0.
 
+- **[Six Pillars](https://github.com/akatzmann/six-pillars)** `⭐ 3` — Two-plane `AGENTS.md` + 14-skill harness for Claude Code, Cursor, Codex, and Antigravity: separates read-only specs (OpenSpec), dependency DAG tasks (Beads), and an FTS5 repo wiki (`openwiki/`) on `main` from isolated git-worktree TDD execution (Superpowers) under a 7-step minimalism checklist. Apache-2.0.
+
 - **[DevPilot](https://github.com/geastham/devpilot)** `⭐ 2` — Fleet cockpit for Claude Code: a wave planner with critical-path and idle-runway warnings, plus a `session-runner` CLI that spawns and supervises real `claude -p` sessions across several repos at once. TypeScript, MIT.
 
 - **[Team1-Factory](https://github.com/Team1-dev/Team1-Factory)** `⭐ 2` — Unattended GitHub issue-to-merged-PR loop: triage, implement, review, and merge stages run against real issues and pull requests, driving Claude Code sessions with test-gated merges. Runs once or as a long-lived polling service under Docker. Apache-2.0.
