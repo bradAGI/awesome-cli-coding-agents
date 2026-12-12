@@ -737,7 +737,7 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[AIWorks](https://github.com/netbka/aiworks)** `⭐ 1` — Unattended manager for Claude Code, Codex and Cursor on your own PC: runs an agreed plan step by step in isolated worktrees, has a separate AI session verify each result, and delivers pull requests to GitHub; survives crashes, restarts and usage limits and asks the owner only for real decisions. Early preview. Node.js, Windows only, MIT.
 
-- **[aops](https://github.com/kapilnchauhan77/aops)** `⭐ 1` — Routes coding tasks across Claude Code and Codex CLI accounts. If a login hits its quota during a write task with `--task-key`, the next worker receives the brief, any saved note and changed Git paths. Python, MIT.
+- **[aops](https://github.com/kapilnchauhan77/aops)** `⭐ 1` — Routes coding tasks across Claude Code and Codex CLI accounts. If one hits its quota, the next eligible worker gets the brief and any saved note. Use `--task-key` to track changed Git paths on write tasks and resume unfinished work later. Python, MIT.
 
 - **[Dev Agent Autopilot](https://github.com/iammurtaza53/dev-agent-autopilot)** `⭐ 0` — One-command task-to-PR loop over your existing `claude`, `codex` and `gh` logins: Codex plans read-only, Claude Code implements in a background session and runs your checks, native `codex review` reviews under a git-diff-based round budget, then Claude opens the PR, fixes task-related CI failures and stops before merge. Its LeanLoop layer keeps agent context small with hash-verified context capsules, delta resume and quiet check logs. Node.js, MIT.
 
