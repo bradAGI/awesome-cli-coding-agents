@@ -869,6 +869,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[cliproxy-rs](https://github.com/vayungodara/cliproxy-rs)** `⭐ 92` — Local proxy that lets Codex CLI and Claude Code use DeepSeek, GLM, Kimi, OpenRouter and OpenCode Go: translates Codex's Responses API to Chat Completions (tool calls included), with multi-key failover on 429 and a built-in dashboard. Single Rust binary; a port of CLIProxyAPI. MIT.
 
+- **[Harbor](https://github.com/gethrbr/harbor)** `⭐ 90` — Local memory and guardrails for coding agents: `harbor local` hooks Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI and OpenCode, serves each prompt the rules that fit, so a correction taught to one agent reaches the rest, and blocks commands like `git push --force` before they run. Includes a macOS app to run the agents in one place. TypeScript, MIT.
+
 - **[skill-optimizer](https://github.com/fastxyz/skill-optimizer)** `⭐ 87` — CLI tool that benchmarks SDK, CLI, and MCP guidance docs (SKILL.md) across multiple LLMs using static action + argument matching. Iteratively rewrites docs until every configured model meets a PASS/FAIL score floor. MIT.
 
 - **[AgentPlane](https://github.com/basilisk-labs/agentplane)** `⭐ 87` — Local CLI that wraps Claude Code, Codex, Cursor, and Aider work in an auditable Git-native workflow (task → plan → approve → implement → verify → finish). All state stays in `.agentplane/` inside the repo; no hosted runtime. MIT.
