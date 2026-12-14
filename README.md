@@ -613,6 +613,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[AI Bridge](https://aibridge.sh)** — Mac app that runs Claude Code, Codex, Grok and OpenCode as the real CLIs in real terminals, organised by project and by the job each agent does; one inbox shows which agent is waiting on you (including Slack requests you approve), with an iPhone app, a browser plugin, and live views of your clouds, Kubernetes clusters and databases. Paid, 31-day free trial.
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
