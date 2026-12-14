@@ -259,7 +259,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Zap](https://github.com/zap-coding-agent/zap-coding-agent)** `⭐ 39` — Skill-first Rust TUI coding agent that injects only the context your task needs — no system prompt bloat. Single binary, no runtime. Supports Claude, Gemini, OpenAI, and local models via LM Studio; code-indexed via SQLite for fast symbol lookup; MCP support. MIT.
 
-- **[kdeps](https://github.com/kdeps/kdeps)** `⭐ 38` — A configurable, YAML-first AI agent framework and terminal coding agent supporting local, offline, and cloud models. Build custom agents, compose workflows and multi-agent agencies, and extend the system with installable packages for harnesses, tools, memory, RAG, guardrails, evals, and deployment. Its core graph-based system walks connected project knowledge to retrieve only relevant context, reducing context size and token usage before model calls.
+- **[kdeps](https://kdeps.com)** `⭐ 38` — Declarative, git-native, YAML-based framework for deterministic AI agent workflows, with orchestration and air-gapped deployment. Serves a workflow as an HTTP API, MCP server or A2A agent; local models (llamafile, Ollama, PyBot) or cloud LLMs. Ships as a container, single binary, bootable ISO or Kubernetes. Apache-2.0.
 
 - **[Nausicaa](https://github.com/jackispm/nausicaa-harness)** `⭐ 34` — TypeScript CLI/runtime for general-purpose agent tasks with addressable Lanes, an optional Teto observer lane, durable Run ledgers, daemon/worker lifecycle, and cross-Run A2A. npm `nausicaa-harness`, MIT.
 
