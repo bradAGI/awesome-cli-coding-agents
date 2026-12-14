@@ -233,6 +233,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[DvalinCode](https://github.com/arthurpanhku/dvalincode)** `⭐ 120` — Provider-neutral, local-first coding agent (Chat/Cowork/Code modes) built for governance: an org policy engine, enforced network egress (per-request checks plus OS-sandboxed subprocesses via `sandbox-exec`/Bubblewrap), and a tamper-evident, hash-chained audit trail. Inline diff approval, durable session journal, built-in Web GUI from a single binary; works with any OpenAI-compatible endpoint (DeepSeek, OpenAI, Claude via OpenRouter, Groq, Ollama). Zero runtime deps. MIT.
 
+- **[uncut](https://github.com/Balanov/uncut)** `⭐ 105` — Headless coding agent harness in one 7 MB static Go binary with four tools over plain stdin/stdout, no TUI and no telemetry. It never truncates output: when a provider cuts a response, the run exits with an error. Sessions are append-only JSONL, and it works with any OpenAI-compatible Chat Completions endpoint, including a local Ollama server. MIT.
+
 - **[Codex Infinity](https://github.com/lee101/codex-infinity)** `⭐ 104` — Autonomous terminal coding agent (OpenAI Codex CLI fork) adding auto-continuation, parallel multi-agent runs, and CI repair loops.
 
 - **[openHarness](https://github.com/zhijiewong/openharness)** `⭐ 101` — Open-source Claude Code alternative. 78 slash commands, 42 tools, MCP (stdio/HTTP/SSE + OAuth 2.1), hooks, subagents, plan mode. Works with Anthropic/OpenAI/Ollama/llama.cpp/LM Studio. Ships both npm and Python SDK. MIT.
