@@ -373,6 +373,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[Muse Code](https://dev.meta.ai/docs/muse-code)** `[Meta]` — Meta's coding agent for the terminal and CI, built for Muse Spark; plans, edits files, and runs commands with approvals and an OS sandbox, interactively with `muse` or headless with `muse exec`.
 
+- **[Ulvium](https://ulvium.com)** — Uncensored coding agent for the terminal and desktop: reads the repo, runs the commands you allow and shows each edit as a diff, with a 1M-token context and an OpenAI-compatible API. Sign-in is a random account number with no email, paid in crypto. Closed source; paid, 3-day trial for $2.99.
+
 ---
 
 ## Harnesses & orchestration
