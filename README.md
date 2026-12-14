@@ -1066,3 +1066,5 @@ PRs welcome! To add an entry, please ensure it meets these criteria:
 **Optional:** provider tag `[Company]`, license, or a "why it's interesting" note (diffs, LSP, sandboxing, multi-agent, MCP/skills, etc).
 
 Entries are sorted by GitHub stars within each section. Place your entry in the correct position.
+
+- **[Concurext](https://github.com/EricFinland/concurext)** `⭐ 0` - Local daemon and Claude Code hooks that notify parallel sessions in separate git worktrees when one session's function contract change, rename or deletion intersects code another session edited or imports. Fails open, injects nothing without overlap; optional self-hosted end-to-end encrypted relay for teams. TypeScript, MIT.
