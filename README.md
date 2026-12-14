@@ -1047,6 +1047,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[kosa8](https://kosa8.com)** — Sealed microVM sandboxes for coding agents, from the `kosa8` CLI, an MCP server or SDKs, locally or on kosa8 Cloud: each sandbox has its own kernel, host-enforced egress allow-lists, API keys brokered on the host, checkpoint/rewind and fork of the running machine, and a signed audit log. Claude Code plugin is [MIT](https://github.com/kosa8ai/kosa8-claude-plugin); the runtime is commercial, with a free Starter tier.
+
 ---
 
 ## Contributing
