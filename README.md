@@ -566,6 +566,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 - **[tmuxlet](https://github.com/CodefiLabs/tmuxlet)** `⭐ 8` — Rust CLI that runs interactive coding CLIs (Claude, Codex, Gemini, opencode, pi, Cursor) inside tmux and exposes a normalized `claude -p` style blocking interface. Single binary, zero deps. Works against the regular Claude subscription bucket (not the separate Agent SDK credit) by driving interactive Claude Code from the outside.
 
 - **[cliclaw](https://github.com/choiyounggi/cliclaw)** `⭐ 7` — macOS daemon to drive Claude Code, Codex, Gemini, and Pi from Telegram — an independent session per chat, a confirm gate for dangerous commands (bash/git/cloud deletes), and secret auto-masking. npm `@younggichoi/cliclaw`, TypeScript/Bun. MIT.
+- **[HachiNeo](https://github.com/chenshi723/hachineo)** `⭐ 7` — Pure-native zero-Gradle 144Hz Android workstation that runs the official unmodified Google Antigravity CLI (`agy`) and Gemini locally across up to 16 parallel chats over 329 no-root Termux Linux tools (`clang 21`, Python 3.14, Node 26, OpenJDK 21, Go, Rust, hardware `ffmpeg 9`), with on-device signed APK builds, 3-pane tablet UI + offline Eruda, universal Android 16+ Live Updates Work Island, scheduled cron tasks, and 304 Lean 4 verified state-machine theorems. Java + Node.js, Freeware (closed-source; Apache-2.0 baseline, zero telemetry).
+
 
 - **[iris](https://github.com/itzenata/iris-tui)** `⭐ 6` — Live TUI supervisor for every active Claude Code session: status, tokens, estimated cost, and one-pane approval of pending tool calls via a PreToolUse hook. Rust, MIT.
 
