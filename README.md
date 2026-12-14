@@ -613,6 +613,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[ShiftStage](https://shiftstage.app/r/awesome-cli-coding-agents)** — Native iPhone, iPad and Apple Watch app for the CLI agents on your own Mac (Claude Code, Codex CLI, Gemini CLI, Qwen Code, opencode, Grok Build, Antigravity CLI): a small macOS agent runs each CLI in a real PTY, and the phone shows the session as a chat, turns permission prompts into buttons and starts new sessions. Alongside: a real terminal, files, git, processes and CI (GitHub Actions, GitLab CI, Jenkins). Direct on the local network, encrypted relay otherwise. Closed source; free for one Mac on your own Wi-Fi, subscription for access from anywhere.
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
