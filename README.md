@@ -987,6 +987,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Agent Toolkit](https://github.com/ulises-jeremias/agent-toolkit)** `⭐ 29` — Portable Agent Skills catalog, personas, MCP templates, and loop/swarm orchestration for coding assistants, deployed via native CLI to Claude Code, Cursor, OpenCode, Copilot, Windsurf, and Pi. MIT.
 
+- **[Ollama Herd](https://github.com/geeks-accelerator/ollama-herd)** `⭐ 27` — Self-hosted router that serves Claude Code (Anthropic Messages API) and Codex (Responses API) from local models across several machines running Ollama or mlx_lm.server, picking a node per request by memory fit, queue depth and which models are already loaded.
 - **[ContextZip](https://github.com/jee599/contextzip)** `⭐ 26` — Rust filter that compresses coding-agent context by trimming live stdout before it reaches the model, targeting 60–90% reduction on noisy build and test output.
 
 - **[AgentPack](https://github.com/vishal2612200/agentpack)** `⭐ 26` — Local context engine for CLI coding agents: routes tasks to relevant files, tests, repo rules, skills, and commands, then writes compact context packs and MCP/CLI receipts for Claude Code, Codex, Cursor, Windsurf, and other agents.
