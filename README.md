@@ -279,6 +279,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Forge (Norvia Labs)](https://github.com/NorviaLabs/forge)** `⭐ 9` — Rust TUI coding agent unifying an AI agent, a vim-style code editor, and a shell in one keyboard-driven workspace; approval-aware command execution, durable SQLite session journal, and MCP server support. MIT.
 
+- **[Dusk Code](https://github.com/DroBov1Tya/dusk_code)** `⭐ 7` — Rust coding agent with one core behind a terminal UI, a desktop app and a browser client; any model provider, teams of agents working in their own git worktrees and landing through a merge queue, and sandboxed plugins from a signed store. MIT.
+
 - **[CLAII](https://github.com/agencyswarm/CLAII)** `⭐ 6` — CLI-first AI coding agent with multi-agent orchestration, MCP toolchains, and memory-persistent refactors.
 
 - **[Forge Harness](https://github.com/andreglegg/forge)** `⭐ 6` — Local-first TypeScript coding-agent CLI optimized for local and small language models; interactive chat and headless runs with bounded repo navigation, approval-gated transactional edits, command execution + verification, durable sessions/undo, and isolated worktree execution. npm `@aglegg/forge-harness`. Apache-2.0.
