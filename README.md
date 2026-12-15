@@ -43,7 +43,7 @@ A CLI coding agent is an AI-powered tool that runs in your terminal and can auto
 
 Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tags `[Company]` indicate the backing organization.
 
-- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** `⭐ 272k` — Nous Research's self-improving CLI agent with persistent memory, automated skill creation, sandboxed code execution via Unix socket RPC, and multi-platform reach (Telegram/Slack/Discord/WhatsApp); supports 300+ models across multiple providers.
+- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** `⭐ 273k` — Nous Research's self-improving CLI agent with persistent memory, automated skill creation, sandboxed code execution via Unix socket RPC, and multi-platform reach (Telegram/Slack/Discord/WhatsApp); supports 300+ models across multiple providers.
 
 - **[OpenCode](https://github.com/anomalyco/opencode)** `⭐ 233k` — Terminal-native coding agent with 75+ provider support, LSP integration, and privacy-first design (formerly opencode-ai; now at opencode.ai).
 
@@ -57,7 +57,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** `⭐ 95.6k` — Open-source agentic developer environment (formerly OpenDevin) with CLI and web entrypoints; also has a lightweight [CLI-only package](https://github.com/OpenHands/OpenHands-CLI).
 
-- **[Cline CLI](https://github.com/cline/cline)** `⭐ 72.3k` — Model-agnostic autonomous agent for planning, file edits, command execution, and browser use.
+- **[Cline CLI](https://github.com/cline/cline)** `⭐ 72.2k` — Model-agnostic autonomous agent for planning, file edits, command execution, and browser use.
 
 - **[Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent)** `⭐ 71.5k` — Multi-harness agent OS layered over OpenCode, Codex, and Pi; Team Mode runs several models on one job, with a hash-anchored tool harness and heavy context tuning. npm `oh-my-opencode`; the Codex-only variant installs via `npx lazycodex-ai install`. Source-available (SUL-1.0, not OSI).
 
@@ -115,7 +115,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[ForgeCode](https://github.com/antinomyhq/forge)** `⭐ 7.6k` — AI pair programmer supporting 300+ models, with task management, custom agents, and large-scale refactor tooling.
 
-- **[OpenSquilla](https://github.com/opensquilla/opensquilla)** `⭐ 7.2k` — Self-hostable microkernel agent runtime with a full CLI (`opensquilla chat` REPL, one-shot agent mode, gateway); autonomous file edits, shell and background processes, git tools, ML-based tier routing, sandboxing (Bubblewrap/Seatbelt), persistent memory, and 20+ providers. Apache-2.0.
+- **[OpenSquilla](https://github.com/opensquilla/opensquilla)** `⭐ 7.1k` — Self-hostable microkernel agent runtime with a full CLI (`opensquilla chat` REPL, one-shot agent mode, gateway); autonomous file edits, shell and background processes, git tools, ML-based tier routing, sandboxing (Bubblewrap/Seatbelt), persistent memory, and 20+ providers. Apache-2.0.
 
 - **[ANUS](https://github.com/anus-dev/anus)** `⭐ 6.6k` — Free coding agent built on Pi: every request goes to the smartest free model that is answering (OpenRouter, Gemini, Groq, Mistral free tiers), and the next one takes over when a model hits its limit. The repository's star count predates the agent — it was reused from an unrelated 2025 project. MIT.
 
@@ -163,7 +163,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Neovate Code](https://github.com/neovateai/neovate-code)** `⭐ 1.6k` `[Ant Group]` — Ant Group's CLI agent with plugin system, multi-model/multi-provider support, MCP integrations, and headless automation mode. MIT.
 
-- **[Maki](https://github.com/tontinton/maki)** `⭐ 1.5k` — Rust TUI coding agent optimized for context-token efficiency: tree-sitter file indexing, a sandboxed `code_execution` tool that chains tool calls without polluting the context window, tree-sitter-parsed permission gating for bash commands, and a memory tool. Extensible via neovim-like Lua plugins; 17+ providers, skills, MCP, ACP, and a Claude Code-compatible headless mode. MIT.
+- **[Maki](https://github.com/tontinton/maki)** `⭐ 1.6k` — Rust TUI coding agent optimized for context-token efficiency: tree-sitter file indexing, a sandboxed `code_execution` tool that chains tool calls without polluting the context window, tree-sitter-parsed permission gating for bash commands, and a memory tool. Extensible via neovim-like Lua plugins; 17+ providers, skills, MCP, ACP, and a Claude Code-compatible headless mode. MIT.
 
 - **[Tianshu Harness](https://github.com/huiliyi37/Tianshu-harness)** `⭐ 1.4k` — TypeScript coding-agent runtime with one kernel for a terminal TUI and a desktop GUI. The harness externalizes goals, evidence, and completion so a model claim of done is not treated as done, with multi-agent orchestration and prefix-cache-friendly long sessions. Apache-2.0.
 
@@ -175,29 +175,27 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Groq Code CLI](https://github.com/build-with-groq/groq-code-cli)** `⭐ 748` — Customizable, lightweight CLI powered by Groq's ultra-fast inference; extensible tools/commands with multi-model support.
 
-- **[Octomind](https://github.com/muvon/octomind)** `⭐ 669` — Token-efficient, model-agnostic coding agent runtime in one Rust binary: interactive, piped, daemon, WebSocket, or ACP sub-agent. On its own [octobench](https://github.com/Muvon/octobench) suite it reports 24/25 real-PR tasks solved at lower cost than Claude Code and opencode; adaptive cache-aware compaction, guardrails-as-code, MCP-native, shareable specialist taps. Apache-2.0.
+- **[Octomind](https://github.com/muvon/octomind)** `⭐ 668` — Token-efficient, model-agnostic coding agent runtime in one Rust binary: interactive, piped, daemon, WebSocket, or ACP sub-agent. On its own [octobench](https://github.com/Muvon/octobench) suite it reports 24/25 real-PR tasks solved at lower cost than Claude Code and opencode; adaptive cache-aware compaction, guardrails-as-code, MCP-native, shareable specialist taps. Apache-2.0.
 
 - **[Tura](https://github.com/Tura-AI/tura)** `⭐ 668` — Rust agent runtime that compiles a task into a single runtime-managed command graph instead of a model round trip per tool call, with backward planning and task-scoped compaction. Vendor-published DeepSWE comparison claims 77.5% fewer tokens than Codex CLI. TUI plus a Tauri GUI; npm `tura-ai`. AGPL-3.0.
 
 - **[Dexto](https://github.com/truffle-ai/dexto)** `⭐ 661` — Coding agent and general agent harness with CLI/web/API modes; ships a production-ready coding agent with sub-agent spawning.
 
-- **[mu](https://github.com/qybaihe/mu)** `⭐ 629` — Coding agent built on Pi with a judgment kernel: a small, fast judge (Jev, a local model, or any LLM) makes the routine calls at 38 decision points (what enters the context, whether a flagged command was asked for, prompt-injection screening, whether "done" was verified), so the main model keeps its attention for the work. Sub-agents, a built-in browser, and a desktop app. npm `mu-agent`. MIT; the desktop app is Apache-2.0.
-
-- **[agentty](https://github.com/1ay1/agentty)** `⭐ 566` — Native C++26 terminal coding agent and drop-in claude-code alternative; single ~13.6 MB static binary with sub-millisecond cold start and zero runtime deps (no Node/Python/Electron). Sandboxed by default (Bubblewrap/`sandbox-exec`), model-agnostic (Claude, OpenAI, Groq, OpenRouter, Together, Cerebras, local Ollama), runs inside Zed over ACP, and drives air-gapped hosts over SSH. Linux/macOS/Windows/Termux. MIT.
+- **[mu](https://github.com/qybaihe/mu)** `⭐ 630` — Coding agent built on Pi with a judgment kernel: a small, fast judge (Jev, a local model, or any LLM) makes the routine calls at 38 decision points (what enters the context, whether a flagged command was asked for, prompt-injection screening, whether "done" was verified), so the main model keeps its attention for the work. Sub-agents, a built-in browser, and a desktop app. npm `mu-agent`. MIT; the desktop app is Apache-2.0.
 
 - **[claw-code-agent](https://github.com/HarnessLab/claw-code-agent)** `⭐ 550` — Python-only Claude Code rewrite with zero external dependencies; born from the March 2026 Claude Code source leak, positioned as easier to hack on than the Rust/TypeScript reimplementations.
 
 - **[g3](https://github.com/dhanji/g3)** `⭐ 521` — "Coding AI agent" in Rust: tool-running, repo interaction, skills system, and provider abstraction.
 
-- **[Orca](https://github.com/echoVic/orca-agent)** `⭐ 520` — DeepSeek-native terminal coding agent in Rust with OS-level sandboxing (Seatbelt, bwrap, Landlock+seccomp, fail-closed), persistent goal mode with stall detection, background tasks, JS workflows, folder trust, and 1M-context auto-compaction. Single binary. MIT.
+- **[Orca](https://github.com/echoVic/orca-agent)** `⭐ 491` — DeepSeek-native terminal coding agent in Rust with OS-level sandboxing (Seatbelt, bwrap, Landlock+seccomp, fail-closed), persistent goal mode with stall detection, background tasks, JS workflows, folder trust, and 1M-context auto-compaction. Single binary. MIT.
 
 - **[Memdoor](https://github.com/guregodevo/memdoor)** `⭐ 459` — Go terminal coding agent on your own API key or a ChatGPT plan. Describe the steps and it writes them as a workflow that runs as a graph: a step is done only when its file exists or its command exits 0, with approval gates and resume; a decision model in front of the chat model cuts input tokens by the author's own measurements. Apache-2.0.
 
 - **[cecli](https://github.com/cecli-dev/cecli)** `⭐ 430` — Community fork of Aider (formerly `aider-ce`) that has stayed in active development since upstream slowed, adding extensibility and customization hooks to the pair-programming CLI. Python, Apache-2.0.
 
-- **[rpi](https://github.com/bigfish1913/pi-rust)** `⭐ 404` — Library-first Rust coding agent, inspired by Pi but independent of it: nine composable crates (`rpi-agent`, `rpi-tools`, `rpi-harness`, `rpi-tui`, …) so the agent loop can be embedded in your own program, plus a ready-to-run `rpi` terminal CLI. Crash-resumable JSONL sessions that self-heal a duplicated-seq log, a stable `#[repr(C)]` plugin ABI for tools and providers, and a provider-agnostic `StreamFn` boundary that makes the loop testable with no network. MIT.
+- **[rpi](https://github.com/bigfish1913/pi-rust)** `⭐ 408` — Library-first Rust coding agent, inspired by Pi but independent of it: nine composable crates (`rpi-agent`, `rpi-tools`, `rpi-harness`, `rpi-tui`, …) so the agent loop can be embedded in your own program, plus a ready-to-run `rpi` terminal CLI. Crash-resumable JSONL sessions that self-heal a duplicated-seq log, a stable `#[repr(C)]` plugin ABI for tools and providers, and a provider-agnostic `StreamFn` boundary that makes the loop testable with no network. MIT.
 
-- **[zot](https://github.com/patriceckhart/zot)** `⭐ 377` — Zero-overhead and lightweight coding agent harness with TUI/JSON/RPC modes, structured tools, reviewable file diffs, skills, extensions, and optional guardrails.
+- **[zot](https://github.com/patriceckhart/zot)** `⭐ 378` — Zero-overhead and lightweight coding agent harness with TUI/JSON/RPC modes, structured tools, reviewable file diffs, skills, extensions, and optional guardrails.
 
 - **[Coro Code](https://github.com/Blushyes/coro-code)** `⭐ 370` — Open-source CLI coding agent, a free alternative to Claude Code; generate, debug, and manage code seamlessly.
 
@@ -221,9 +219,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[AgenC Core](https://github.com/tetsuo-ai/agenc-core)** `⭐ 149` — Open source terminal coding agent that works with any model provider, including local models through Ollama and LM Studio. TUI, headless mode, background agents, MCP. Self-reported 76.2% on Terminal-Bench 2.1 for $34 with DeepSeek V4.1 Flash. MIT.
 
-- **[San](https://github.com/genai-io/san)** `⭐ 147` — Go terminal-native runtime for specialized AI agents; provider-agnostic (Anthropic, OpenAI, Google, DeepSeek, Moonshot, Qwen, MiniMax, GLM), runs Claude Code skills/plugins/MCP unmodified, swappable search backends, custom personas, sandboxed subagents, lifecycle hooks, and a self-evolving memory loop. Single ~12 MB binary, zero runtime deps. Apache-2.0.
-
-- **[San](https://github.com/genai-io/san)** `⭐ 147` — Go terminal-native runtime for specialized AI agents; provider-agnostic (Anthropic, OpenAI, Google, DeepSeek, Moonshot, Qwen, MiniMax, GLM), runs Claude Code skills/plugins/MCP unmodified, swappable search backends, custom personas, sandboxed subagents, lifecycle hooks, and a self-evolving memory loop. Single ~12 MB binary, zero runtime deps. Apache-2.0.
+- **[San](https://github.com/genai-io/san)** `⭐ 148` — Model-agnostic terminal agent harness in a single native Go binary, with no Node.js or Python required. Customize agents with personas, skills, and tools; coordinate subagents with cross-session messaging and Flow workflows. Apache-2.0.
 
 - **[Waveloom](https://github.com/Menfre01/waveloom)** `⭐ 142` — Go terminal-native coding agent with Bubble Tea TUI; DeepSeek V4 prompt caching for long-context efficiency; Claude Code-compatible UX with skill/MCP auto-discovery; four-tier context compaction, three subagent modes (Fork/Cold/Explore), permission engine, and plan mode. Single ~19 MB binary, zero runtime deps. Apache-2.0.
 
@@ -239,13 +235,15 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Keen Code](https://github.com/mochow13/keen-code)** `⭐ 94` — Go-based CLI coding agent focused on efficient context management — uses lean TurnMemory summaries instead of raw tool traces to maximize context efficiency. 9+ providers, skill-driven MCP servers, and full transparency with every prompt, design doc, and implementation plan saved as markdown. MIT.
 
-- **[Mercury CLI](https://github.com/Whq02/MercuryCLI)** `⭐ 92` — Multi-session terminal coding agent ([mercury-cli.ai](https://mercury-cli.ai)): runs several coding sessions side by side on one screen, spawns crewmates on any of 22 providers or a local model in isolated git worktrees with file leases, and keeps project memory across sessions (BM25 plus an on-device embedding model). LSP, 57-language AST rewrites, a DAP debugger, keyless web search, computer use and voice dictation built in. npm `mercury-tech-cli`, TypeScript. Open source (Apache-2.0).
+- **[Mercury CLI](https://github.com/Whq02/MercuryCLI)** `⭐ 91` — Multi-session terminal coding agent ([mercury-cli.ai](https://mercury-cli.ai)): runs several coding sessions side by side on one screen, spawns crewmates on any of 80+ providers or a local model in isolated git worktrees with file leases, and keeps project memory across sessions (BM25 plus an on-device embedding model). LSP, 57-language AST rewrites, a DAP debugger, keyless web search, computer use and voice dictation built in. npm `mercury-tech-cli`, TypeScript. Open source (Apache-2.0).
 
 - **[Martty](https://github.com/openma-ai/Martty)** `⭐ 87` — Rust/ratatui terminal ACP client that bundles its own ACP layer, so agents that speak the protocol run in a native TUI rather than each shipping their own. Session history, MCP, and a `martty` single binary. MIT.
 
-- **[Smelt](https://github.com/leonardcser/smelt)** `⭐ 85` — Rust TUI coding agent; multi-provider (Anthropic, OpenAI, Ollama, GitHub Copilot, any OpenAI-compatible endpoint), four modes (Normal/Plan/Apply/Yolo), granular permission system, parallel subagents, vim keybindings, and headless scriptable mode. MIT.
+- **[Smelt](https://github.com/leonardcser/smelt)** `⭐ 86` — Rust TUI coding agent; multi-provider (Anthropic, OpenAI, Ollama, GitHub Copilot, any OpenAI-compatible endpoint), four modes (Normal/Plan/Apply/Yolo), granular permission system, parallel subagents, vim keybindings, and headless scriptable mode. MIT.
 
 - **[Crab Code](https://github.com/lingcoder/crab-code)** `⭐ 81` — Rust-native coding agent built from scratch, deliberately mirroring Claude Code's toolset, permission model, and interaction patterns; Anthropic, OpenAI, DeepSeek, Bedrock, and Vertex providers. MIT.
+
+- **[AgentForge](https://github.com/MohitGoyal09/AgentForge)** `⭐ 69` — Python terminal coding agent with MCP client, skills, subagents, checkpoints and approval gates. MIT.
 
 - **[OB-1](https://github.com/Overbrilliant/ob-1)** `⭐ 65` — Terminal coding agent that runs with no account, API key, or card against a free-model catalog. Persistent project memory builds a fact and relationship graph from real work and surfaces it with `/memory`. npm `ob1`. Apache-2.0.
 
@@ -265,11 +263,13 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Hazzel](https://github.com/mukundzha/hazzel)** `⭐ 31` — Approval-first Python coding agent where lookup-shaped asks ("find all *.py files") are answered locally with no model round trip, and `/usage`/`/budget` report provider-billed dollars rather than estimates. Every write is a diff you approve, and `/undo` reverts only the agent's hunks while keeping edits you made afterwards. ~10k lines readable end to end, 8 bring-your-own-key providers including Ollama, MCP client, Apache-2.0.
 
+- **[Vis](https://github.com/Blockether/vis)** `⭐ 24` — Coding agent that you adapt to your tools and measure on your own tasks: a folder of tasks and a score. The model works in a Python sandbox, folds its own context and gets project tools from extensions. Same sessions in terminal, browser, desktop and phone. Apache-2.0.
+
 - **[Kolega Code](https://github.com/kolega-ai/kolega-code)** `⭐ 22` — Python terminal coding agent where the model writes its own multi-agent workflows (Gigacode): the runtime enforces concurrency caps and token budgets, journals every completed agent call to disk, and replays unchanged calls for free on resume. 15+ providers, MCP over stdio/SSE/streamable HTTP, ACP, sandboxed shell and filesystem tools, git worktrees, and a browser agent. Source-available (BUSL-1.1).
 
 - **[opencode-rust](https://github.com/vakandi/opencode-rust)** `⭐ 22` — Independent Rust reimplementation of OpenCode, not affiliated with the OpenCode team: CLI, TUI and HTTP server for local AI agents across 21 crates, no Docker required. npm `opencode-rust`, or `brew install vakandi/tap/opencode-rust` for the `opr` binary. MIT.
 
-- **[memcode](https://github.com/memcode-ai/memcode)** `⭐ 21` — Go terminal coding agent that keeps persistent per-project memory in a local `.memcode` store — subsystems, prior work, failed approaches, corrected preferences — so sessions don't start from zero. Single binary that doubles as a self-hosted gateway answering on twelve chat channels, and ships an MCP memory server so other agents can read the same store. Runs on your own API keys, a local endpoint like Ollama, or a hosted account. MIT.
+- **[memcode](https://github.com/memcode-ai/memcode)** `⭐ 22` — Go terminal coding agent that keeps persistent per-project memory in a local `.memcode` store — subsystems, prior work, failed approaches, corrected preferences — so sessions don't start from zero. Single binary that doubles as a self-hosted gateway answering on twelve chat channels, and ships an MCP memory server so other agents can read the same store. Runs on your own API keys, a local endpoint like Ollama, or a hosted account. MIT.
 
 - **[Binharic](https://github.com/CogitatorTech/binharic-cli)** `⭐ 19` — A multi-provider "tech-priest persona" coding agent CLI (stylized, tool-using).
 
@@ -291,7 +291,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[MoCode](https://github.com/wanxunyang/mocode)** `⭐ 3` — Terminal coding agent (TypeScript) with durable lifecycle memory, hash-gated skill trust, and a built-in 61-task eval harness; drives any OpenAI-compatible backend (GLM, DeepSeek, Qwen, Ollama, vLLM) without a vendor key. npm `mocode-ai`. MIT.
 
-- **[ucode](https://github.com/sppideey/ucode-agent)** `⭐ 3` — Free terminal coding agent on Google Gemini's free tier (or Ollama, offline): scaffolds from a working starter, then opens and clicks the page to check its own work; type checks and related tests after every edit, shadow-git `/undo`, MCP, hooks, skills, a headless `-p --json` mode and voice input. npm `ucode-agent`. AGPL-3.0.
+- **[ucode](https://github.com/omdixit23/ucode-agent)** `⭐ 3` — Free terminal coding agent that needs no API key or account (or runs on Ollama, offline): builds from a working starter, then opens and clicks the page to check its own work; type checks, language-server errors and related tests after every edit, `/undo` that also reverts what commands changed, MCP, plugins, skills and a headless `-p --json` mode. npm `@omdixit23/ucode`. AGPL-3.0.
 
 - **[WorkGround2](https://github.com/KiddPhenix/WorkGround2)** `⭐ 2` — Local-first AI engineering workbench: one Go agent kernel behind CLI/TUI, web `serve`, a Wails desktop app, and IM bots (Feishu/WeCom/QQ), with multi-model providers, MCP + plugins, project memory, sandboxed/approved execution, and checkpoints + `/rewind`. MIT.
 
@@ -304,6 +304,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 - **[molt](https://github.com/solvyxtech/molt)** `⭐ 2` — Coding agent that won't say done on a false claim. Checks pass on disk (`.molt/done.yml`) or it refuses; receipts for accepts and refusals. Terminal and desktop. OpenAI-compatible or Anthropic. TypeScript, Apache-2.0.
 
 - **[LocalCodeForge](https://github.com/BMDPLAinsong/LocalCodeForge)** `⭐ 1` — C#/.NET local coding agent kernel running a 30B Qwen3-Coder via Ollama with no cloud: injects the real symbol table (type inventories, member signatures, access modifiers) before generation, guards against type conflicts before writing, runs a closed plan → write → build → locate → fix → run loop, and rolls back to task-isolated backups on repeated failure. CLI plus a web dashboard with live task stream and backup diff. MIT.
+
+- **[agentty](https://github.com/1ay1/agentty)** `⭐ 0` — Native C++26 terminal coding agent and drop-in claude-code alternative; single ~13.6 MB static binary with sub-millisecond cold start and zero runtime deps (no Node/Python/Electron). Sandboxed by default (Bubblewrap/`sandbox-exec`), model-agnostic (Claude, OpenAI, Groq, OpenRouter, Together, Cerebras, local Ollama), runs inside Zed over ACP, and drives air-gapped hosts over SSH. Linux/macOS/Windows/Termux. MIT.
 
 ### OpenClaw ecosystem
 
@@ -329,7 +331,7 @@ Projects built on, forked from, or inspired by [OpenClaw](https://github.com/ope
 
 - **[Moltis](https://github.com/moltis-org/moltis)** `⭐ 3k` — Secure, auditable Rust-native alternative to OpenClaw; zero unsafe code, 2,300+ tests, built-in voice I/O, MCP servers, and multi-channel access. MIT.
 
-- **[GitClaw](https://github.com/open-gitagent/gitclaw)** `⭐ 762` — Git-native AI agent framework where agent identity, rules, memory, tools, and skills are all version-controlled files. MIT.
+- **[GitClaw](https://github.com/open-gitagent/gitclaw)** `⭐ 763` — Git-native AI agent framework where agent identity, rules, memory, tools, and skills are all version-controlled files. MIT.
 
 - **[LionClaw](https://github.com/moshthepitt/lionclaw)** `⭐ 19` — Secure-first local AI CLI with a small auditable kernel, durable sessions, and installable skills. MIT.
 
@@ -345,15 +347,15 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[Command Code](https://github.com/CommandCodeAI/command-code)** `⭐ 4.3k` `[CommandCode]` — CLI coding agent that continuously learns your coding style via taste-1 neuro-symbolic AI; adapts to preferences over time with project-specific taste profiles.
 
-- **[Ante](https://github.com/AntigmaLabs/ante-preview)** `⭐ 2.3k` `[Antigma Labs]` — Single ~15 MB Rust binary terminal coding agent (research preview) with client–daemon architecture, interactive TUI + headless CLI, offline GGUF inference via embedded llama.cpp, and 12+ providers; strong verified Terminal-Bench 2.1 results. Core agent ships as a prebuilt binary.
+- **[Ante](https://github.com/AntigmaLabs/ante)** `⭐ 2.3k` `[Antigma Labs]` — Single ~15 MB Rust binary terminal coding agent (research preview) with client–daemon architecture, interactive TUI + headless CLI, offline GGUF inference via embedded llama.cpp, and 12+ providers; strong verified Terminal-Bench 2.1 results. Core agent ships as a prebuilt binary.
 
 - **[pool](https://github.com/poolsideai/pool)** `⭐ 456` `[Poolside]` — Poolside's terminal coding agent backed by its Laguna models; interactive TUI, headless `pool exec`, ACP client/server for Zed/JetBrains/Xcode, AGENTS.md, skills, and MCP. Binary distribution under a proprietary EULA.
 
-- **[Auggie](https://github.com/augmentcode/auggie)** `⭐ 298` `[Augment Code]` — Augment's agentic coding CLI; interactive terminal agent plus headless `--print` mode for CI, custom slash commands from `.augment/commands`, and official GitHub Actions for PR review. Proprietary; requires an active subscription.
+- **[Auggie](https://github.com/augmentcode/auggie)** `⭐ 299` `[Augment Code]` — Augment's agentic coding CLI; interactive terminal agent plus headless `--print` mode for CI, custom slash commands from `.augment/commands`, and official GitHub Actions for PR review. Proprietary; requires an active subscription.
 
-- **[Droid](https://github.com/Factory-AI/factory)** `⭐ 127` `[Factory]` — Factory's multi-model CLI coding agent; #1 on Terminal-Bench, specialized droids for different tasks, headless CI mode, and multi-interface support (CLI/IDE/Slack/Linear).
+- **[Droid](https://github.com/Factory-AI/factory)** `⭐ 129` `[Factory]` — Factory's multi-model CLI coding agent; #1 on Terminal-Bench, specialized droids for different tasks, headless CI mode, and multi-interface support (CLI/IDE/Slack/Linear).
 
-- **[TheGitAI](https://github.com/thegitai/thegitai-cli)** `⭐ 6` — Terminal coding agent across multiple frontier models with no API keys or provider account of your own; server-side web research and checkpointed edits that reverse cleanly. Source-visible client, proprietary server.
+- **[TheGitAI](https://github.com/thegitai/thegitai-cli)** `⭐ 6` — Multi-model coding agent (CLI, headless `ai -p`, desktop app) for Linux, macOS, Windows; checkpoints, memory, MCP, skills, voice, Chrome extension, and native vision-based computer control (including background screen on Linux/macOS). Source-visible client, proprietary server.
 
 - **[FetchCoder](https://github.com/fetchai/fetchcoder-releases)** `⭐ 2` `[Fetch.ai]` — Terminal coding agent powered by ASI1, with interactive TUI, CLI, and API server modes plus MCP integration.
 
@@ -381,9 +383,9 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 Tools for running and managing multiple agent sessions side-by-side. Sorted by GitHub stars.
 
-- **[Orca (Stably)](https://github.com/stablyai/orca)** `⭐ 184k` — Agentic development environment for a fleet of parallel agents: Codex, Claude Code, OpenCode, and Pi run side by side, each in its own git worktree, in Ghostty-class terminal splits with scrollback that survives restarts. Scriptable from an `orca` CLI (`worktree create`, `snapshot`, `click`, `fill`), with remote sessions and a click-to-prompt Chromium inspector. MIT.
+- **[Orca (Stably)](https://github.com/stablyai/orca)** `⭐ 186k` — Agentic development environment for a fleet of parallel agents: Codex, Claude Code, OpenCode, and Pi run side by side, each in its own git worktree, in Ghostty-class terminal splits with scrollback that survives restarts. Scriptable from an `orca` CLI (`worktree create`, `snapshot`, `click`, `fill`), with remote sessions and a click-to-prompt Chromium inspector. MIT.
 
-- **[Multica](https://github.com/multica-ai/multica)** `⭐ 60.5k` — Self-hostable workspace where you assign issues to coding agents like teammates: they pick up work, report progress, raise blockers, and hand back for review. Drives 20 agent CLIs (Claude Code, Codex, Cursor, Copilot, Kimi, OpenCode) with no bundled model; every surface is scriptable through the same CLI and API the agents use. Go.
+- **[Multica](https://github.com/multica-ai/multica)** `⭐ 60.6k` — Self-hostable workspace where you assign issues to coding agents like teammates: they pick up work, report progress, raise blockers, and hand back for review. Drives 20 agent CLIs (Claude Code, Codex, Cursor, Copilot, Kimi, OpenCode) with no bundled model; every surface is scriptable through the same CLI and API the agents use. Go.
 
 - **[herdr](https://github.com/herdrdev/herdr)** `⭐ 55.5k` — Agent multiplexer that lives in your terminal; run and coordinate multiple coding-agent sessions side by side, with a large third-party ecosystem (herdr-reviewr, herdr-remote, and more). Rust, Apache-2.0.
 
@@ -397,13 +399,13 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Happy](https://github.com/slopus/happy)** `⭐ 25.1k` — Desktop app and `happy` CLI that run coding-agent sessions side by side on your own machine or server, with an end-to-end encrypted iOS/Android app for the same sessions. The CLI wraps Claude Code, Codex, Antigravity, OpenClaw, and any ACP agent; the desktop app adds Grok. MIT.
 
-- **[Paradev](https://github.com/ParadevAI/Paradev)** `⭐ 17.4k` — Desktop app (formerly Superset) for running Claude Code, Codex, OpenCode, Gemini CLI, and other CLI agents in parallel, each task in its own git worktree and branch, with a diff and pull request pane and an in-app browser. Scriptable from a `superset` CLI, SDK, and MCP server; remote hosts and an iPhone/iPad app.
+- **[Paradev](https://github.com/ParadevAI/Paradev)** `⭐ 17.4k` — Desktop app (formerly Superset) for running Claude Code, Codex, OpenCode, Gemini CLI, and other CLI agents in parallel, each task in its own git worktree and branch, with a diff and pull request pane and an in-app browser. Scriptable from a `paradev` CLI, SDK, and MCP server; remote hosts, cloud workspaces, and iPhone, iPad, and Android apps.
 
 - **[Agent Orchestrator (AO)](https://github.com/OrchestratorInc/agent-orchestrator)** `⭐ 15.9k` — Desktop app and `ao` CLI for supervising Claude Code, Codex, Cursor, OpenCode, and 20+ other agents in parallel; every Git-backed session gets its own worktree, branch, and pull request, and CI failures, review comments, and merge conflicts are routed back to the agent that owns them. Go + Electron, Apache-2.0.
 
 - **[Claude Squad](https://github.com/smtg-ai/claude-squad)** `⭐ 9k` — tmux-based harness to run and manage multiple Claude Code sessions side-by-side.
 
-- **[Orkas](https://github.com/Orkas-AI/Orkas)** `⭐ 7.4k` — Electron desktop app that spawns and drives real local coding-agent sessions over each tool's own protocol (Claude Code, Codex, OpenCode, OpenClaw, Hermes) — for Codex it speaks `codex app-server` JSON-RPC directly — plus a bundled agent harness of its own. TypeScript.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** `⭐ 6.6k` — Electron desktop app that spawns and drives real local coding-agent sessions over each tool's own protocol (Claude Code, Codex, OpenCode, OpenClaw, Hermes) — for Codex it speaks `codex app-server` JSON-RPC directly — plus a bundled agent harness of its own. TypeScript.
 
 - **[Emdash](https://github.com/generalaction/emdash)** `⭐ 6.4k` — Run multiple coding agents concurrently with coordinated workflows.
 
@@ -441,37 +443,43 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Agent Sessions](https://github.com/jazzyalex/agent-sessions)** `⭐ 971` — Local-first macOS session-history browser for AI coding agents, with transcript search across Codex, Claude Code, OpenCode, Cursor Agent, Hermes, Copilot CLI, OpenClaw, and more; resume is available where the underlying CLI supports it. MIT.
 
-- **[agent-manager](https://github.com/YoanWai/agent-manager)** `⭐ 735` — Go tmux TUI for running Claude Code, Codex, OpenCode, Grok, Gemini CLI, Pi, and Hermes side by side: live per-pane status, prompts sent into a pane without attaching, git worktrees, and in-terminal full-file diff review with line comments fed back to the agent. Apache-2.0.
+- **[Codeman](https://github.com/Ark0N/Codeman)** `⭐ 867` — Self-hosted web dashboard and terminal UI (`codeman tui`) that runs Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI, Pi, Grok and four more agent CLIs in persistent tmux sessions: live status per session, a tile grid, alerts when an agent needs input, automatic resume after a usage limit resets, and a CLI, skill and MCP server that let one agent start and steer others. Reachable from any browser or phone. TypeScript, MIT.
 
-- **[hcom](https://github.com/aannoo/hcom)** `⭐ 711` — Hooks Claude Code, Antigravity, Codex, OpenCode, Kilo, and Cursor into a shared messaging and event bus; agents message, observe, and spawn each other mid-turn without changing how you use them. TUI dashboard, collision detection, cross-device relay. Rust, MIT.
+- **[agent-manager](https://github.com/YoanWai/agent-manager)** `⭐ 736` — Go tmux TUI for running Claude Code, Codex, OpenCode, Grok, Gemini CLI, Pi, and Hermes side by side: live per-pane status, prompts sent into a pane without attaching, git worktrees, and in-terminal full-file diff review with line comments fed back to the agent. Apache-2.0.
+
+- **[hcom](https://github.com/aannoo/hcom)** `⭐ 714` — Hooks Claude Code, Antigravity, Codex, OpenCode, Kilo, and Cursor into a shared messaging and event bus; agents message, observe, and spawn each other mid-turn without changing how you use them. TUI dashboard, collision detection, cross-device relay. Rust, MIT.
 
 - **[AgentBox](https://github.com/madarco/agentbox)** `⭐ 600` — Run multiple coding agents in parallel, each teleported into its own sandboxed VM (local Docker, self-hosted, or cloud: Hetzner/Daytona/Vercel/E2B); sub-second checkpoints, per-box browser/VS Code/shells, git creds kept on the host. Works with Claude Code, Codex, and OpenCode. MIT.
 
-- **[amux](https://github.com/mixpeek/amux)** `⭐ 590` — Agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file, Python 3 + tmux. MIT.
+- **[amux](https://github.com/mixpeek/amux)** `⭐ 591` — Agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file, Python 3 + tmux. MIT.
 
 - **[Vicoa](https://github.com/vicoa-ai/vicoa)** `⭐ 564` — Agentic IDE and AI orchestrator for running a team of coding agents (Claude Code, Codex, OpenCode, Gemini, Cursor, GitHub Copilot, Kimi, Hermes) from desktop, web, or mobile, with real-time sync, parallel git worktrees, and push notifications. AGPL-3.0.
+
+- **[Trina AX](https://github.com/trina-app/trina-ax)** `⭐ 526` — Self-hosted team server that runs Claude Code and Codex as its engine behind a browser, desktop and mobile workspace. One admin connects the AI account, skills, MCP apps and team files once; every file request is checked against the asking person's permissions, and on Linux the engine runs in a bubblewrap, Landlock and seccomp sandbox. Token limits per person, group or team. TypeScript/Bun, AGPL-3.0.
 
 - **[Proliferate](https://github.com/proliferate-ai/proliferate)** `⭐ 517` — Open-source local and cloud agent IDE for Claude Code, Codex, Gemini CLI, OpenCode, and similar coding agents; parallel workspaces, subagents, plugins, MCP, and review/merge flow around real CLI sessions.
 
 - **[Agentbox](https://github.com/savannahfeder/agentbox)** `⭐ 498` — Desktop GUI that runs dozens of Claude Code and Codex agents in parallel, each in its own git worktree, and only surfaces the ones that need you. GPL-3.0.
 
-- **[Dodaios](https://github.com/Dodaios/Dodaios)** `⭐ 489` — Cross-platform desktop app and `jarvis` CLI (formerly Personal Jarvis; PyPI `personal-jarvis`) whose Agentic IDE runs Claude Code, Codex, Gemini CLI, OpenCode, and other CLI coding agents side by side in terminal panes with git worktrees, alongside a chat and voice assistant, background agents, and agents placed on remote computers over SSH. Apache-2.0.
+- **[Dodaios](https://github.com/Dodaios/Dodaios)** `⭐ 491` — Cross-platform desktop app and `jarvis` CLI (formerly Personal Jarvis; PyPI `personal-jarvis`) whose Agentic IDE runs Claude Code, Codex, Gemini CLI, OpenCode, and other CLI coding agents side by side in terminal panes with git worktrees, alongside a chat and voice assistant, background agents, and agents placed on remote computers over SSH. Apache-2.0.
 
-- **[wmux](https://github.com/openwong2kim/wmux)** `⭐ 479` — Desktop workspace for running Claude Code, Codex, Gemini CLI, and other CLI agents side by side on Windows and macOS; fans one prompt into up to 8 tasks, each in its own git worktree, with hunk-level diff adoption, approval gates for agent tool calls, agent-to-agent channels, and a daemon that keeps sessions alive across app quits, crashes, and reboots. Electron, MIT.
+- **[wmux](https://github.com/openwong2kim/wmux)** `⭐ 478` — Desktop workspace for running Claude Code, Codex, Gemini CLI, and other CLI agents side by side on Windows and macOS; fans one prompt into up to 8 tasks, each in its own git worktree, with hunk-level diff adoption, approval gates for agent tool calls, agent-to-agent channels, and a daemon that keeps sessions alive across app quits, crashes, and reboots. Electron, MIT.
 
 - **[ntm](https://github.com/Dicklesworthstone/ntm)** `⭐ 476` — Named Tmux Manager — spawn, tile, and coordinate multiple AI coding agents (Claude, Codex, Gemini) across tmux panes with a TUI command palette.
 
 - **[Calyx](https://github.com/yuuichieguchi/Calyx)** `⭐ 373` — Native macOS terminal built on libghostty for supervising coding agents in parallel: one approval inbox for Claude Code and Codex permission prompts and Grok and pi tool calls, a working/blocked/idle/done sidebar, in-terminal diff review, and MCP tools for agents. Swift, MIT.
 
-- **[vibepanel](https://github.com/jiangmuran/vibepanel)** `⭐ 368` — Self-hosted web console for running many Claude Code and Codex sessions in parallel from a browser or a phone; each session lives in tmux, so agents keep running through panel restarts, upgrades and dropped connections. Hook-reported session state, token usage, and read-only share links. Source-available (PolyForm Noncommercial).
-
 - **[agentglass](https://github.com/SirAllap/agentglass)** `⭐ 351` — Linux desktop app that puts Claude Code, Codex, Gemini CLI, and OpenCode sessions on one screen: live cost, tokens, and tool calls; dangerous tool calls are held until you approve. tmux terminal tabs, a built-in browser agents drive through a CLI and MCP server, an Android companion app, and sandboxed plugins. MIT.
 
 - **[MulmoTerminal](https://github.com/receptron/mulmoterminal)** `⭐ 295` — Browser grid of live Claude Code / Codex / Grok sessions started with one `npx` command, no Electron; each cell is a real PTY, color-coded working / needs-you / done from the CLI's own activity hooks rather than scraped scrollback, with a per-kind chime and Web Push to your phone. tmux-backed persistence across restarts, git worktrees with one-click PRs, and per-session model, context and token readouts. MIT.
 
+- **[iCode Workbench](https://github.com/icodehq/icode-workbench)** `⭐ 280` — Local-first desktop workbench for a fleet of CLI coding agents: each task gets its own git worktree and branch, a durable queue tracks states and retries, and review happens in the session checkout with a decision separate from process exit. 44 launchable agents, 21 with managed status hooks. AGPL-3.0; Windows, Linux, macOS.
+
 - **[vibe-tree](https://github.com/sahithvibudhi/vibe-tree)** `⭐ 273` — Execute Claude Code tasks in parallel git worktrees.
 
-- **[Pi GPUI](https://github.com/bytesbay/pi-gpui)** `⭐ 261` — Native desktop app for the Pi coding agent, written in Rust with GPUI; macOS for now, Linux planned. Runs your installed `pi` over RPC with one process per open session, so extensions, skills and sessions carry over; session tree with forks, extension questions answered inline, plugins in any language. `/gpui` (npm `pi-gpui`) moves a terminal session into the app. MIT.
+- **[Pi GPUI](https://github.com/bytesbay/pi-gpui)** `⭐ 264` — Native desktop app for the Pi coding agent, written in Rust with GPUI; macOS for now, Linux planned. Runs your installed `pi` over RPC with one process per open session, so extensions, skills and sessions carry over; session tree with forks, extension questions answered inline, plugins in any language. `/gpui` (npm `pi-gpui`) moves a terminal session into the app. MIT.
+
+- **[ReevesAgents](https://github.com/mertkayacs/reevesagents)** `⭐ 239` — Local workspace that runs coding CLIs (Claude Code, Codex, OpenCode, Hermes, Kimi, DeepSeek, Qwen, Pi, Aider, and more) side by side in tmux, driven from a TUI, a loopback Web UI, or a scriptable CLI. An opt-in MCP server (`reevesagents mcp`) lets one agent spawn, read, steer, and stop the others. TypeScript, Apache-2.0.
 
 - **[Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril)** `⭐ 208` — Desktop and web app for running CLI coding agents (Claude Code, Codex, Copilot, Gemini, OpenCode) in parallel isolated git worktrees, with diff review, approval, and automated verification gates before changes land. Source-available (FSL-1.1-ALv2).
 
@@ -479,35 +487,51 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Rove](https://github.com/Sma1lboy/rove)** `⭐ 201` — Terminal-native agent multiplexer: each task gets its own git worktree and branch plus tabs running Claude Code, Codex, Copilot, Kimi, Pi, Gemini CLI, OpenCode, Cursor Agent, or any CLI you register, and sessions keep running on the host when the TUI or SSH connection drops. A Kanban board whose cards launch sessions and get moved by agents, diff review with inline notes sent back as one prompt, scheduled routines, plugins, and a `rove api` that scripts and agents use to create, message, and land tasks. npm `@sma1lboy/rove`, TypeScript/Bun, MIT.
 
+- **[BrowserCode](https://github.com/leaningtech/browsercode)** `⭐ 185` `[Leaning Technologies]` — Browser-based IDE that runs unmodified Claude Code, Codex CLI and Pi entirely client-side. Each runs in an in-browser terminal on BrowserPod, a WebAssembly sandbox with Node.js, bash, git and npm; no install, servers or cloud compute. Includes a code editor, framework previews shared by URL, and a filesystem. Hosted at [browsercode.io](https://browsercode.io). Apache-2.0.
+
+- **[TUICommander](https://github.com/sstraus/tuicommander)** `⭐ 181` — Desktop workspace for running Claude Code, Codex CLI, Gemini CLI, OpenCode, Amp, Cursor Agent, Goose and other CLI agents in parallel, each on its own git worktree; the sidebar shows which agent is working, waiting on a question, rate-limited or idle, with PRs, CI status and diffs next to the terminals and a mobile companion for one-tap answers. Tauri + Rust, macOS/Linux/Windows, Apache-2.0.
+
+- **[Verre](https://github.com/EveningStudy/verre)** `⭐ 177` — Thin ~14 MB Rust desktop and headless web (`verre serve`) session manager for 22 official coding-agent CLIs (Claude Code, Codex, Devin, Kiro, Antigravity, Gemini CLI, DeepSeek, OpenCode, Pi) plus custom stdio ACP commands; zero prompt/MCP injection (verifiable via raw JSON wire logs), read-only local history search, side-by-side linked child sessions (`codex exec`), and LAN/Tailscale mobile remote approvals. MIT.
+
 - **[amux](https://github.com/andyrewlee/amux)** `⭐ 171` — Terminal UI designed for running multiple coding agents in parallel.
 
-- **[Friday](https://github.com/splashxmoon/friday)** `⭐ 164` — Cross-platform desktop app (also starts from a terminal with `npx github:splashxmoon/friday`) that runs Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, OpenCode and other agent CLIs side by side on a shared task board; agents message each other, and a task hands to another agent with its progress when one hits its usage limit. Per-agent git worktrees and diff review. MIT.
+- **[Friday](https://github.com/splashxmoon/friday)** `⭐ 165` — Cross-platform desktop app (also starts from a terminal with `npx github:splashxmoon/friday`) that runs Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, OpenCode and other agent CLIs side by side on a shared task board; agents message each other, and a task hands to another agent with its progress when one hits its usage limit. Per-agent git worktrees and diff review. MIT.
 
 - **[CliDeck](https://github.com/rustykuntz/clideck)** `⭐ 161` — WhatsApp-like browser dashboard for managing multiple CLI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) with live status detection, session resume, autopilot routing, and full control from a phone while away. MIT.
 
 - **[CliDeck](https://github.com/rustykuntz/clideck)** `⭐ 161` — WhatsApp-like browser dashboard for managing multiple CLI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) with live status detection, session resume, autopilot routing, and full control from a phone while away. MIT.
 
-- **[Open Walnut](https://github.com/EvanZhang008/open-walnut)** `⭐ 144` — Self-hosted web UI and `walnut` CLI for running Claude Code sessions on your laptop and remote dev boxes; a daemon on each host owns the `claude` processes, so sessions keep running when SSH drops, with no tmux. Per-session diff of every file changed, plus tasks, notes, and memory. TypeScript, MIT.
+- **[lpm](https://github.com/gug007/lpm)** `⭐ 161` — Desktop app that runs Claude Code, Codex, Gemini CLI, Cursor CLI, OpenCode and other agent CLIs in a built-in terminal next to the project's dev servers, with a sidebar showing which agent is working or waiting for input; each agent can get its own git worktree or standalone project copy. Scriptable from an `lpm` CLI, with iOS/Android companion apps. macOS; Windows and Linux in beta. Rust/Tauri, MIT.
 
-- **[GridBash](https://github.com/jasonsuhari/gridbash)** `⭐ 131` — Cross-platform Rust terminal grid running Codex, Claude Code, Gemini CLI, and other real PTY-backed agents side by side; selected-pane input, optional git-worktree isolation, and nightly cross-platform binaries. MIT.
+- **[Open Walnut](https://github.com/EvanZhang008/open-walnut)** `⭐ 137` — Self-hosted web UI and `walnut` CLI for running Claude Code sessions on your laptop and remote dev boxes; a daemon on each host owns the `claude` processes, so sessions keep running when SSH drops, with no tmux. Per-session diff of every file changed, plus tasks, notes, and memory. TypeScript, MIT.
 
 - **[ADHDev](https://github.com/vilmire/adhdev)** `⭐ 128` — Self-hosted daemon plus web dashboard for driving local CLI coding agents (Claude Code, Codex, Cursor CLI, Antigravity, Kimi) from a browser or phone: live session state, remote approvals carrying the command text, and exact session resume. Repo Mesh claims queued tasks into isolated git worktrees and the Refinery gates finished branches and fast-forwards them back to `main`. P2P-first over WebRTC, so code stays on your machine. npm `adhdev`, TypeScript, AGPL-3.0.
+
+- **[GridBash](https://github.com/jasonsuhari/gridbash)** `⭐ 123` — Cross-platform Rust terminal grid running Codex, Claude Code, Gemini CLI, and other real PTY-backed agents side by side; selected-pane input, optional git-worktree isolation, and nightly cross-platform binaries. MIT.
 
 - **[Helicon](https://github.com/HarjjotSinghh/helicon)** `⭐ 122` — Desktop and web GUI for Meta's Muse Code CLI: threads from every project in one sidebar, inline diffs, approvals, and cost tracking, plus a VS Code and Cursor extension. Tauri, MIT. Unofficial, not affiliated with Meta.
 
 - **[tlbx](https://github.com/tlbx-ai/tlbx)** `⭐ 121` — Self-hosted browser control station for remote coding agents (formerly MidTerm): runs Codex, Claude Code, Gemini CLI, Grok Build, OpenCode, Copilot CLI, and any PTY app on the machines that hold your repos and credentials, supervised from any desktop, tablet, or phone browser. Sessions survive disconnects; `mt` CLI helpers expose history, multi-session dispatch, and the control plane as JSON so agents can drive it. AGPL-3.0.
 
-- **[ReevesAgents](https://github.com/mertkayacs/reevesagents)** `⭐ 118` — Local workspace that runs coding CLIs (Claude Code, Codex, OpenCode, Hermes, Kimi, DeepSeek, Qwen, Pi, Aider, and more) side by side in tmux, driven from a TUI, a loopback Web UI, or a scriptable CLI. An opt-in MCP server (`reevesagents mcp`) lets one agent spawn, read, steer, and stop the others. TypeScript, Apache-2.0.
+- **[Seira](https://github.com/seira-bot/seira)** `⭐ 119` — Local-first desktop app for Windows and Linux that runs more than 20 AI agents, such as Claude Code, Codex, and Gemini CLI, as a team of bots in one chat; a bot asks for approval before a risky step. The `seira` CLI (`seira serve`, `seira team apply`, `seira run`) runs a workspace with no screen from scripts and CI, with `--json` output and exit codes. Apache-2.0.
 
 - **[Garcon](https://github.com/cfal/garcon)** `⭐ 111` — Self-hosted browser and mobile workspace for running and steering parallel Claude Code, Codex, Cursor Agent, OpenCode, Amp, Droid, and Pi sessions, with integrated terminal, files, diff review, Git/PR workflows, mobile approvals, scheduling, and cross-agent transfers. GPL-3.0.
 
+- **[JoeBro](https://github.com/joexk1/JoeBro)** `⭐ 110` — Free, open-source native macOS workspace (plus an iPhone app) for Claude Code, Codex and OpenCode: sessions from any of your machines appear as chats you can message and answer permission prompts in, with one shared memory over MCP and Night Shift, which runs queued tasks in their own branch and worktree for review in the morning. GPL-3.0.
+
 - **[intentic](https://github.com/intentic/intentic)** `⭐ 106` — Self-hosted workspace that gives each coding agent a persistent sandbox on hardware you own: agents work in real checkouts in their own git worktrees behind PTY terminals, and you approve the riskier calls and read every diff before it lands. A Rust host agent pairs the machine over an outbound-only Cloudflare tunnel, so there are no inbound ports to open; the workspace opens in any browser or the desktop app. Runs Claude Code, Codex, Grok, Kimi Code, and Gemini on your own subscriptions. TypeScript, MIT.
+
+- **[OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms)** `⭐ 96` — Native macOS app that puts your local Claude Code, Codex, and Gemini CLI sessions in one group chat with a shared git-backed Markdown memory (`AGENTS.md` convention), per-agent read cursors (80.9% fewer input tokens on a 100-turn replay), live provider plan limits, and per-run git file undo. Runs locally on existing CLI logins with no API keys or telemetry. Rust + Tauri, Apache-2.0.
+
+- **[Novadeck](https://github.com/novadeck-org/novadeck)** `⭐ 94` — Desktop terminal for macOS, Windows and Linux that runs Claude Code, Codex, Antigravity and OpenCode side by side in Focus, Grid or Canvas views. Every agent's questions and permission asks land in one Inbox you answer from, and agents can message each other and start teammates across harnesses. GPL-3.0.
 
 - **[Codealong](https://github.com/codealong/codealong)** `⭐ 81` — Desktop app for macOS and Linux that finds every Claude Code, Codex, OpenCode, Antigravity and Cursor session on your machine, wherever it started, and shows them on one board by repo, worktree, branch and PR, with a floating bar for approvals and replies and each account's plan limits. Reads the records the agents already write rather than wrapping them; a `codealong` CLI lists, starts and messages sessions (JSON when piped). Tauri, Apache-2.0.
 
 - **[Shelly](https://github.com/RYOITABASHI/Shelly)** `⭐ 78` — AI terminal and agent runtime for Android: native PTY terminal with bash/git/Python/Node bundled in the APK (no Termux, no PC), the Codex CLI built in, scheduled on-device agents, local LLMs and an MCP server. TypeScript/Kotlin, GPL-3.0.
 
 - **[showagent](https://github.com/aytzey/showagent)** `⭐ 75` — Bubble Tea TUI that unifies the local session stores of Claude Code, Codex, Gemini CLI, and OpenCode: fuzzy search grouped by workspace, resume via each agent's own CLI, branch local copies, and cross-agent transcript conversion into the target's native format. Scriptable (`list --json`), fully local, single Go binary. MIT.
+
+- **[vibepanel](https://github.com/jiangmuran/vibepanel)** `⭐ 70` — Self-hosted web console for running many Claude Code and Codex sessions in parallel from a browser or a phone; each session lives in tmux, so agents keep running through panel restarts, upgrades and dropped connections. Hook-reported session state, token usage, and read-only share links. Source-available (PolyForm Noncommercial).
 
 - **[Agent AFK](https://github.com/griffinwork40/agent-afk)** `⭐ 69` — Coding-agent harness built for unattended, away-from-keyboard runs across four surfaces sharing one session manager: one-shot CLI, REPL, cron-friendly headless daemon, and a Telegram bot. Editable agent loop (prompts, permission gates, model routing, explicit terminal states), MCP (stdio/HTTP/SSE + OAuth), lifecycle hooks, background subagents, plan mode, cross-session memory, and an append-only trace receipt (`afk trace show`). Works with Anthropic and any OpenAI-compatible endpoint (GPT, Codex, local MLX/llama.cpp/Ollama). npm `agent-afk`, Node ≥22. Apache-2.0.
 
@@ -521,19 +545,29 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Clave](https://github.com/codika-io/clave)** `⭐ 54` — Native macOS app for running multiple AI coding-agent CLIs (Claude Code, Gemini CLI, Codex) in parallel — split/grid terminal layouts, per-project session groups, a built-in git panel, and remote sessions over SSH. Fully local, no account. Electron. MIT.
 
-- **[Perch](https://github.com/asafofer/perch)** `⭐ 48` — macOS notch app that tracks Claude Code, Codex, OpenCode, pi and Cursor sessions across Terminal, iTerm2, Ghostty, Warp, tmux, herdr and cmux. Shows when one finishes or needs you, lets you allow, deny, answer or reply from the notch, and jumps back to the exact tab or pane. Local-only, Swift, MIT.
+- **[Perch](https://github.com/asafofer/perch)** `⭐ 49` — macOS notch app that tracks Claude Code, Codex, OpenCode, pi and Cursor sessions across Terminal, iTerm2, Ghostty, Warp, tmux, herdr and cmux. Shows when one finishes or needs you, lets you allow, deny, answer or reply from the notch, and jumps back to the exact tab or pane. Local-only, Swift, MIT.
 
-- **[swe-mux](https://github.com/jatoran/swe-mux)** `⭐ 47` — Workspace that runs Claude Code, Codex, OpenCode and Pi in real terminals on your machine, with live per-session status, sessions that survive restarts, and the same live sessions on your phone over Tailscale (PWA, push notifications). Python, Apache-2.0.
+- **[swe-mux](https://github.com/jatoran/swe-mux)** `⭐ 48` — Workspace that runs Claude Code, Codex, OpenCode and Pi in real terminals on your machine, with live per-session status, sessions that survive restarts, and the same live sessions on your phone over Tailscale (PWA, push notifications). Python, Apache-2.0.
 
-- **[TermFold](https://github.com/Bibarud/TermFold)** `⭐ 45` — Android app that runs a full Debian environment with Claude Code, Codex, Gemini CLI, OpenCode, Pi and more, plus a native chat for Agent Client Protocol agents, a file manager, and a browser the agents can drive; several agent sessions per project, built for tablets, no root and no laptop. Kotlin, Apache-2.0.
+- **[TermFold](https://github.com/Bibarud/TermFold)** `⭐ 46` — Android app that runs a full Debian environment with Claude Code, Codex, Gemini CLI, OpenCode, Pi and more, plus a native chat for Agent Client Protocol agents, a file manager, and a browser the agents can drive; several agent sessions per project, built for tablets, no root and no laptop. Kotlin, Apache-2.0.
+
+- **[ccdeck](https://github.com/BarganConstantin/ccdeck)** `⭐ 45` — Local dashboard and terminal UI for Claude Code and Codex: see which sessions need input, open up to four terminals side by side, and track costs and account quotas. Auto-switch can move to an account with more quota, and paired machines can repair expired logins on the local network. `npx ccdeck`. AGPL-3.0.
+
+- **[Teleharness](https://github.com/al3x4kov/teleharness)** `⭐ 44` — Self-hosted web UI and mobile PWA that runs local Claude Code, Codex, Gemini (ACP), and opencode CLIs side by side in isolated git worktrees. Includes an attention board, inline diff review with cross-model verification, mid-thread CLI handoff on quota limits, a web PTY terminal, Telegram approval notifications, per-user OS sandboxing, and optional Temporal workflows. `npx teleharness --demo` or Docker; Node.js, MIT.
+
+- **[Komla](https://github.com/kobbe-dev/komla)** `⭐ 42` — Desktop app (macOS, Windows, Linux) that runs Claude Code, Codex, OpenCode, Gemini CLI or any terminal agent side by side, each in its own git worktree, on your computer or an SSH host. Shows which agent is working, done or waiting on you, with diff review, pull requests, and a `komla` CLI and MCP server that let agents start and steer other agents. MIT. MIT.
 
 - **[Superagent](https://github.com/pungme/superagent-desktop)** `⭐ 40` — macOS desktop client for Claude Code and Codex: gives the agent a real browser it can navigate and drive, an iOS Simulator window for installing and screenshotting apps, and a phone companion app for remote monitoring over an end-to-end encrypted relay. Electron, SwiftUI, and a Cloudflare Worker relay. MIT.
 
+- **[Trek](https://github.com/dokyit/Trek)** `⭐ 35` — Free, open-source native desktop app (Rust, GPUI) that drives the Claude Code, Codex, OpenCode, Cursor and Copilot CLIs with the logins you already have, plus any ACP agent and API or local models, from one inbox; worktree per thread, per-turn diffs and undo, a terminal beside every thread, and an iPhone companion for approvals. macOS, Windows, Linux preview. Apache-2.0.
+
 - **[nsq](https://github.com/glmn-ai/neurosquad-cli)** `⭐ 30` — Runs Claude Code, Codex, OpenCode, or any command side by side in one terminal; status comes from each CLI's own hooks (working / needs you, with the question / finished), so a permission prompt can be answered y/a/n without opening the agent. A daemon keeps agents alive when the terminal closes; worktree per agent, exact cost per agent, OpenRouter and your own model servers (llama.cpp, Ollama, LM Studio, vLLM). No account, no telemetry. `npx neurosquad`. MIT.
 
-- **[agents-cli](https://github.com/phnx-labs/agents-cli)** `⭐ 28` — CLI to install, version-pin, and run many coding-agent harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Grok); shared skills/MCP/rules, parallel teams in isolated terminals, session index, and SSH fleet dispatch. npm `@phnx-labs/agents-cli`. Apache-2.0.
+- **[AGI CLI](https://github.com/phnx-labs/agi-cli)** `⭐ 28` — CLI to install, version-pin, and run many coding-agent harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Grok); shared skills/MCP/rules, parallel teams in isolated terminals, session index, and SSH fleet dispatch. npm `@phnx-labs/agents-cli`. FSL-1.1, converting to Apache-2.0.
 
 - **[Podiom](https://github.com/Podiom/Podiom)** `⭐ 27` — Self-hosted control plane for local Claude Code and Codex CLI agents: durable named agents whose chat sessions replay onto a fresh backing CLI session across provider/profile switches, a shared project ledger, an embedded scheduler, and autonomous goals. Single Go binary with an embedded Svelte web UI, no cloud dependency. MIT.
+
+- **[SpaceApp](https://github.com/oll4com/spaceapp)** `⭐ 27` — Self-hosted web workspace (Docker Compose) that runs Claude Code, Codex, OpenCode, Gemini CLI and other agent CLIs as terminal panes in persistent rooms on your own machine or server; sessions keep running after the browser or laptop closes, and the same rooms open from any browser. Each CLI runs on your own account. Heavier than a terminal tool (4 CPUs, 7 GiB RAM minimum). MIT.
 
 - **[Claudescope](https://github.com/vladar107/claudescope)** `⭐ 26` — Local, read-only CLI that serves a web UI to browse, search, and analyze AI coding-agent transcripts across Claude Code, Codex, Junie, pi, opencode, and Copilot CLI — sessions merged by working directory, with full-text search and token-cost analytics. npm, cross-platform. MIT.
 
@@ -541,7 +575,13 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Polter](https://github.com/Lugia123/polter)** `⭐ 24` — Ghostty fork in which one AI CLI leads a team of the others: the lead session reads the text on the other tabs, types into them, opens new tabs, and is notified when a session goes quiet. Per-plugin provisioning for Claude Code, Codex, Gemini, Kimi, opencode, Qwen, and DeepSeek. Fully offline, no account. Zig, MIT.
 
+- **[Olivares AI](https://github.com/olivaresai/olivares)** `⭐ 24` — Self-hosted Linux AI server (single Go binary + React 19 browser console) for one builder, a team, or an organization that runs 12 official coding CLIs (Claude Code, Antigravity, Codex, OpenCode, Grok Build, Cursor CLI, and more), ACP Registry agents, and local Ollama/vLLM/llama.cpp models from any browser with zero desktop installs, OS-level session confinement (namespaces, Landlock, seccomp, SELinux on AlmaLinux 10), sealed host-proxy provider keys, split host terminals, inline diffs, Git/PRs, and an Ed25519-signed audit ledger. Go, AGPL-3.0 open core (paid modules are not in the repo).
+
 - **[construct](https://github.com/construct-worlds/construct)** `⭐ 23` — Terminal-native agentic development environment: fleet TUI for coding agent CLIs (Codex, Claude Code, Antigravity, Grok) with fork/merge, collaborative Program Markdown orchestration, generative widgets, agent-to-agent orchestration. Single Rust binary.
+
+- **[strIDEterm](https://github.com/jstradej/strideterm)** `⭐ 22` — Terminal workspace for running Claude Code, Codex, and other coding agents side by side, with an independent Judge that checks the Worker's Git diff against your task brief. Supports optional agent sandboxing, tasks triggered by schedules, pull requests, or Jira queries, and a built-in SSH client with SFTP and remote tmux. MIT.
+
+- **[Afar](https://github.com/nk-batman21/afar)** `⭐ 22` — Claude Code plugin that mirrors your terminal, Claude Desktop and server sessions to a paired phone or browser, end-to-end encrypted and with no account: watch them live, approve or refuse commands and start new ones, plus Claude working in your own signed-in Chrome. MIT.
 
 - **[Solenta](https://github.com/currentbits/solenta)** `⭐ 20` — Local-first desktop app that drives the agent CLIs you already have (Claude Code, Codex, Cursor, Kimi, Grok, OpenCode) in parallel threads, each in its own git worktree. A shared memory server (SQLite with FTS + vector search, HTTP + MCP, localhost-only) is injected into every session so what one agent learns the next one knows, and the planboard is plain GitHub issues with a Start task button per card. Multi-phase build workflows with per-phase providers. macOS, Windows, Linux. MIT.
 
@@ -621,13 +661,13 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[claude-flow](https://github.com/ruvnet/claude-flow)** `⭐ 84.4k` — Deploy multi-agent swarms with coordinated workflows.
 
-- **[Symphony](https://github.com/openai/symphony)** `⭐ 28.4k` `[OpenAI]` — Turns tracker issues into isolated autonomous implementation runs: polls Linear, GitHub Issues, Jira, Asana, or GitLab, creates a workspace per issue, launches Codex in App Server mode, and keeps it working until the task lands with proof of work (CI status, PR review, walkthrough video). Ships as a spec plus an Elixir reference implementation with an escript CLI. Apache-2.0.
+- **[Symphony](https://github.com/openai/symphony)** `⭐ 28.5k` `[OpenAI]` — Turns tracker issues into isolated autonomous implementation runs: polls Linear, GitHub Issues, Jira, Asana, or GitLab, creates a workspace per issue, launches Codex in App Server mode, and keeps it working until the task lands with proof of work (CI status, PR review, walkthrough video). Ships as a spec plus an Elixir reference implementation with an escript CLI. Apache-2.0.
 
 - **[gastown](https://github.com/steveyegge/gastown)** `⭐ 19.1k` — Multi-agent orchestration with persistent work tracking.
 
 - **[Omnigent](https://github.com/omnigent-ai/omnigent)** `⭐ 11.8k` `[Databricks]` — Meta-harness giving one orchestration layer over Claude Code, Codex, Cursor, OpenCode, Hermes, Kiro, and Pi: mix harnesses inside a single session, wrap each agent terminal in a bwrap/seatbelt or cloud sandbox, and enforce approval, spend, and tool policies. YAML-defined agents include a tech-lead orchestrator that delegates to coding sub-agents in parallel git worktrees. Apache-2.0.
 
-- **[Raven](https://github.com/EverMind-AI/Raven)** `⭐ 6.5k` `[EverMind]` — Host agent that plans a complex task as a DAG and runs it across built-in research, coding, design, and on-call agents plus presets for third-party CLI agents (Claude Code, Codex, OpenCode, Qwen Code, Kimi Code, Copilot) over ACP; ships a `raven` CLI, a terminal UI and a WebUI, with cross-session memory and an experimental self-evolution loop that installs only verified changes. Apache-2.0.
+- **[Raven](https://github.com/EverMind-AI/Raven)** `⭐ 6.4k` `[EverMind]` — Host agent that plans a complex task as a DAG and runs it across built-in research, coding, design, and on-call agents plus presets for third-party CLI agents (Claude Code, Codex, OpenCode, Qwen Code, Kimi Code, Copilot) over ACP; ships a `raven` CLI, a terminal UI and a WebUI, with cross-session memory and an experimental self-evolution loop that installs only verified changes. Apache-2.0.
 
 - **[Kiro Crew](https://github.com/kirodotdev/KiroCrew)** `⭐ 5.4k` `[AWS]` — Persistent local workspace that drives `kiro-cli` over ACP across concurrent agent sessions: a `kirocrew run TASK.md` task runner with checkpoint resume, `spawn` subagents, cron and webhook-triggered jobs, decaying memory that hardens into reusable skills, and OS-sandboxed tool execution behind approval gates. Apache-2.0.
 
@@ -641,6 +681,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[loom](https://github.com/ghuntley/loom)** `⭐ 1.7k` — Infrastructure enabling autonomous loops to evolve products via multi-agent coordination.
 
+- **[Alook](https://github.com/alookai/alook)** `⭐ 1.7k` — Local-first multi-agent collaboration workspace where humans and CLI coding agents (Claude Code, Codex, Gemini CLI) work together in persistent channels, threads, and DMs via a local connector daemon, with shared task marks, structured decision cards, and scheduled routines ([alook.ai](https://alook.ai)). TypeScript, Apache-2.0.
+
 - **[oh-my-agent](https://github.com/first-fluke/oh-my-agent)** `⭐ 1.5k` — Multi-runtime harness with stop-hook gates, artifact verification, and independent judges; portable `.agents/` across Claude Code, Codex, Cursor, and other CLIs. MIT.
 
 - **[Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS)** `⭐ 1.4k` — Agent OS for Claude Code, Codex, and Cursor (formerly Hephaestus) with a meta-agent builder, A2A Hub routing, local ontology, and memory/security gates; core is Apache-2.0 with a hosted cloud offering.
@@ -651,13 +693,15 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[h5i](https://github.com/h5i-dev/h5i)** `⭐ 1.1k` — Runs several coding agents (Claude Code, Codex) on the same task in isolated sandboxes, has them peer-review each other, then a neutral verifier replays and tests each candidate and merges the one that passes. Run metadata is versioned in the repo under `refs/h5i/*`. Apache-2.0.
 
-- **[CodeAF](https://github.com/Agent-Field/CodeAF)** `⭐ 948` `[AgentField]` — Open-source software factory for open models, in a single Go binary. One window for every project; a request turns into tasks that each run in their own copy of the repo and land on your branch once the project's checks pass. Built-in specialists for code changes, PR review and security audits, plus a headless `codeaf do --json` mode. DeepSeek, Qwen, GLM, Kimi, MiniMax, Ollama or any OpenAI-compatible endpoint. Apache-2.0.
+- **[CodeAF](https://github.com/Agent-Field/CodeAF)** `⭐ 951` `[AgentField]` — Open-source software factory for open models, in a single Go binary. One window for every project; a request turns into tasks that each run in their own copy of the repo and land on your branch once the project's checks pass. Built-in specialists for code changes, PR review and security audits, plus a headless `codeaf do --json` mode. DeepSeek, Qwen, GLM, Kimi, MiniMax, Ollama or any OpenAI-compatible endpoint. Apache-2.0.
 
-- **[Aeon](https://github.com/aeonfun/aeon)** `⭐ 806` — Autonomous agent framework that runs unattended on GitHub Actions; dispatches skills to six coding-agent harnesses behind one Claude-Code-shaped contract (Claude Code, Grok, Codex, Pi, Vibe, Kimi) on cron or reactive triggers, with quality scoring (1–5 via Haiku), git-persisted memory, a self-healing loop that rewrites underperforming skills, and an MCP server exposing every skill as a tool. 60+ skills across research, dev, crypto, and productivity. MIT.
+- **[Aeon](https://github.com/aeonfun/aeon)** `⭐ 807` — Autonomous agent framework that runs unattended on GitHub Actions; dispatches skills to six coding-agent harnesses behind one Claude-Code-shaped contract (Claude Code, Grok, Codex, Pi, Vibe, Kimi) on cron or reactive triggers, with quality scoring (1–5 via Haiku), git-persisted memory, a self-healing loop that rewrites underperforming skills, and an MCP server exposing every skill as a tool. 60+ skills across research, dev, crypto, and productivity. MIT.
 
 - **[fractal](https://github.com/plasma-ai/fractal)** `⭐ 805` — CLI/TUI orchestrator for hierarchical agent loops, with nodes working in their own git worktrees and delegating separable subtasks to child agents. Supports Claude Code, Codex, Grok Build, OpenCode, and Oh My Pi, with configurable caps on iterations, depth, direct children, cost, and time. Apache-2.0.
 
-- **[Claudexor](https://github.com/razzant/claudexor)** `⭐ 537` — Local-first control plane that keeps one coding thread across Claude Code, Codex, Cursor, and OpenCode. It can connect multiple user-owned accounts of the same harness (for example, five Claude Code accounts or ten Codex accounts), track each account's quota, and opt in to automatic rotation when one reaches its limit. CLI + macOS app. MIT.
+- **[Claudexor](https://github.com/razzant/claudexor)** `⭐ 541` — Local-first control plane that keeps one coding thread across Claude Code, Codex, Cursor, and OpenCode. It can connect multiple user-owned accounts of the same harness (for example, five Claude Code accounts or ten Codex accounts), track each account's quota, and opt in to automatic rotation when one reaches its limit. CLI + macOS app. MIT.
+
+- **[Bello](https://github.com/Makson179/Bello)** `⭐ 451` — CLI harness (`bello --task TASK.md`) that runs a coding task through a coder plus an optional runtime supervisor, completion reviewer and adversary, each with its own model and reasoning effort from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs. Coder, reviewer and adversary can delegate to subagents in parallel, a fine-tuned ModernBERT model running locally on CPU shortens tool output before the coder reads it, and goal mode keeps going until the reviewer accepts the objectives. Also ships Codex and Claude Code plugins. Python, MIT.
 
 - **[Genie](https://github.com/automagik-si/genie)** `⭐ 352` — CLI that runs a skill-based loop over Claude Code (`/wish`), Codex (`$wish`), and other agents: a decided task is built in an isolated git worktree, checked with the repository's own tests, reviewed by a separate agent, and opened as a pull request. Larger work goes through brainstorm, design review, wish, plan review, work, and implementation review, with designs and plans stored as markdown in the repo. Apache-2.0.
 
@@ -667,7 +711,7 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Ordewell](https://github.com/ordewell/ordewell)** `⭐ 227` — Turns one goal into an ordered plan of coding-agent tasks, each with its own runner (Claude Code, Codex, OpenCode), model, and mode; a terminal UI drives planning, execution, and verification. TypeScript.
 
-- **[outsourcerer](https://github.com/alexgreensh/outsourcerer)** `⭐ 223` — Delegates coding grunt-work to the cheapest harness or model you already pay for while your main session stays the orchestrator, carrying your skills, plugins, and MCP servers onto whichever engine runs the job. Works across Claude Code, Codex, Cursor, Droid, Hermes, and Cline. Source-available (PolyForm Noncommercial).
+- **[outsourcerer](https://github.com/alexgreensh/outsourcerer)** `⭐ 224` — Delegates coding grunt-work to the cheapest harness or model you already pay for while your main session stays the orchestrator, carrying your skills, plugins, and MCP servers onto whichever engine runs the job. Works across Claude Code, Codex, Cursor, Droid, Hermes, and Cline. Source-available (PolyForm Noncommercial).
 
 - **[LoopTroop](https://github.com/looptroop-ai/LoopTroop)** `⭐ 187` — Local, open-source GUI orchestrator for AI coding agents. An LLM Council plans, atomic "beads" execute in isolated git worktrees, and a "Ralph Loop" retries failures with fresh context to fight context rot. Built on OpenCode. MIT.
 
@@ -681,13 +725,19 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[wreckit](https://github.com/mikehostetler/wreckit)** `⭐ 129` — Apply the Ralph Wiggum Loop pattern across your roadmap for autonomous agent execution.
 
+- **[Chief of Staff](https://github.com/evanl666/chiefofstaff)** `⭐ 126` — Local web app started from the `chiefofstaff` CLI: a Router splits a request into workers on Copilot CLI, Codex CLI, and Claude Code in separate Git worktrees, follows their PRs, CI, and reviews to done, and brings back only the decisions as cards. Tracks plan usage and moves new work to the next agent at a limit. Python, MIT.
+
 - **[great_cto](https://github.com/avelikiy/great_cto)** `⭐ 118` — Engineering-management layer of 34 specialist AI agents covering the full SDLC (architect, PM, senior-dev, reviewer, QA, security, devops, L3-support + 18 archetype-specific reviewers) with auto-detected archetypes and compliance gates (PCI-DSS, HIPAA, FedRAMP, GDPR, EU AI Act). Runs in Claude Code, Cursor, Codex CLI, Aider, and Continue via AGENTS.md + MCP. MIT.
 
-- **[Crewly](https://github.com/stevehuang0115/crewly)** `⭐ 95` — Runs a team of role-based coding agents (developer, QA, PM, orchestrator) from a `crewly` CLI and web dashboard: task delegation through agent skills, shared persistent memory, live terminal view. Supports Claude Code, Codex, Gemini CLI, and OpenCode. TypeScript, MIT.
+- **[Crewly](https://github.com/stevehuang0115/crewly)** `⭐ 96` — Runs a team of role-based coding agents (developer, QA, PM, orchestrator) from a `crewly` CLI and web dashboard: task delegation through agent skills, shared persistent memory, live terminal view. Supports Claude Code, Codex, Gemini CLI, and OpenCode. TypeScript, MIT.
+
+- **[Software Factory](https://github.com/agentrail-co/software-factory)** `⭐ 90` — Local CLI for teams running Claude Code, Codex, or Gemini CLI on issues. It tests the changes in a fresh offline container before a reviewer approves the commit. Apache-2.0.
 
 - **[OpenCastle](https://github.com/monkilabs/opencastle)** `⭐ 84` — Multi-agent orchestration framework that turns AI coding assistants (Copilot, Cursor, Claude Code, OpenCode, Windsurf, Codex CLI) into 19 coordinated specialist agents. CLI-driven (`npx opencastle init`), with task decomposition, parallel work, and quality gates. MIT.
 
 - **[The Factory](https://github.com/akashgit/remote-factory)** `⭐ 75` — Self-evolving meta-harness for autonomous software dev and research; turns any codebase into an auto-research project, auto-discovers eval dimensions, generates scoring harness, and runs keep/revert experiment loops with monotonic-improvement guards. Multi-contributor. MIT.
+
+- **[teamlead](https://github.com/LittleChenLiya/teamlead)** `⭐ 74` — CLI and MCP server that turns one goal into parallel task lines, runs each through an agent CLI already installed on your machine (Claude Code, Codex, OpenCode, or any command that reads a prompt on stdin), checks the declared artifacts against the working directory, and merges the results into one report. Run state is on disk, so a killed process resumes only the unfinished lines. Node.js, MIT.
 
 - **[Frink](https://github.com/benord-labs/frink)** `⭐ 61` — Fine-tuned automation for everyone: visual workflows where AI coding agents act on your tickets, errors and schedules, and ask before they change anything. Works with Claude Code, Codex, OpenCode, GitHub Copilot and Cursor. Local and open source, on macOS and Linux.
 
@@ -695,9 +745,11 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Agon](https://github.com/AutoResearch-Factory/Agon)** `⭐ 58` — Claude Code plugin for autonomous research: runs a topic→idea→proposal→experiment loop with separate scientist, coder, and auditor roles.
 
+- **[ProPR](https://github.com/integry/propr)** `⭐ 58` — Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task. Apache-2.0.
+
 - **[Crewplane](https://github.com/crewplaneai/crewplane)** `⭐ 57` — CLI-first control plane for human-designed coding-agent workflows via Markdown; runs sequential or parallel stages through Claude Code, Codex, Gemini CLI, Copilot CLI, or any configured command, resumes after failures, and keeps inputs, outputs, and logs on disk. Python, Apache-2.0.
 
-- **[Aixle Flow](https://github.com/AixleHQ/flow)** `⭐ 50` — Self-hosted Kanban board that runs CLI coding agents (Claude Code, Codex, Cursor CLI, Gemini CLI, Grok CLI, Kiro CLI, Antigravity CLI) for a team: each card starts a durable Temporal workflow, every step runs in its own container, and each run records its log, tokens and cost. Apache-2.0.
+- **[Aixle Flow](https://github.com/AixleHQ/flow)** `⭐ 51` — Self-hosted Kanban board that runs CLI coding agents (Claude Code, Codex, Cursor CLI, Gemini CLI, Grok CLI, Kiro CLI, Antigravity CLI) for a team: each card starts a durable Temporal workflow, every step runs in its own container, and each run records its log, tokens and cost. Apache-2.0.
 
 - **[Delegatus](https://github.com/Latand/delegatus)** `⭐ 46` — Local web board started from the `delegatus` CLI: you message one orchestrator agent per project, it turns requests into tasks and runs each through build and fresh read-only review stages in its own git worktree until a pull request is ready, and brings decisions to you in the browser, on your phone or in Telegram. Claude Code and Codex, plus Copilot for single agents. MIT.
 
@@ -709,7 +761,11 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[NEEDLE](https://github.com/jedarden/NEEDLE)** `⭐ 33` — Headless bead-queue orchestrator built on an explicit deterministic state machine: claims work items and dispatches each to a headless coding-agent CLI (Claude Code, Codex, OpenCode, Aider), with a defined handler for every outcome rather than a model deciding the next step. Rust, MIT.
 
-- **[ralph-harness](https://github.com/rxdt/py_ralph_frame)** `⭐ 29` — Minimal repo-local loop scaffold for Claude Code, Codex CLI, and Gemini CLI. Uses `PROMPT.md`, specs, fresh-context iterations, git hooks, CI verification, and hard iteration/time caps so agents make small gated commits instead of drifting in one long chat. MIT.
+- **[ralph-harness](https://github.com/rxdt/py_ralph_frame)** `⭐ 30` — Minimal repo-local loop scaffold for Claude Code, Codex CLI, and Gemini CLI. Uses `PROMPT.md`, specs, fresh-context iterations, git hooks, CI verification, and hard iteration/time caps so agents make small gated commits instead of drifting in one long chat. MIT.
+
+- **[Atlas ADE](https://github.com/The-Anthropocene/atlas-ade)** `⭐ 24` — Meta-harness CLI (`ade`) that runs each change as a card through its own worktree, a build, a separate reviewer, graph-picked tests and a land, driving Claude Code, Codex, OpenCode, Pi, Grok Build or Antigravity CLI. MIT.
+
+- **[Kombinat](https://github.com/Danilqa/kombinat)** `⭐ 23` — Daemon and CLI that runs Claude Code, Codex or any other CLI agent on a schedule or webhook, from markdown routines in a git repo, on your own Mac or Linux machine. Local dashboard, run history, transcripts, timeouts and budgets. TypeScript, MIT.
 
 - **[Galley](https://github.com/shinpr/galley)** `⭐ 21` — Local-first runtime for supervised AI coding tasks: isolated git worktrees, supervisor review against acceptance criteria, retry/escalate loops, on-disk run evidence, and PR handoff. Supports Codex CLI and Claude Code. Go, MIT.
 
@@ -747,7 +803,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Headroom](https://github.com/headroomlabs-ai/headroom)** `⭐ 82.1k` — Context-compression layer for coding agents: `headroom wrap <tool>` transparently shrinks tool output, logs, files, and RAG chunks before they reach the model (15–20% fewer tokens for coding agents, 60–95% for JSON), reversibly and locally. Library, proxy, and MCP server; wraps Claude Code, Codex, Cursor, Aider, OpenCode, Goose, OpenHands, and more. Apache-2.0.
 
-- **[OpenCodeReview](https://github.com/alibaba/open-code-review)** `⭐ 59.4k` `[Alibaba]` — AI code review CLI (`ocr`) that runs on your local repo: reviews working-tree, branch, or commit diffs or scans whole files, with a tool-using agent that reads files and searches the codebase. Delegation mode hands the review to Claude Code, Codex, Cursor, or OpenCode instead of its own LLM. Go, Apache-2.0.
+- **[OpenCodeReview](https://github.com/alibaba/open-code-review)** `⭐ 59.5k` `[Alibaba]` — AI code review CLI (`ocr`) that runs on your local repo: reviews working-tree, branch, or commit diffs or scans whole files, with a tool-using agent that reads files and searches the codebase. Delegation mode hands the review to Claude Code, Codex, Cursor, or OpenCode instead of its own LLM. Go, Apache-2.0.
 
 - **[agent-browser](https://github.com/vercel-labs/agent-browser)** `⭐ 56.3k` — Headless browser automation CLI for agents (useful as a tool plugin for coding agents).
 
@@ -755,7 +811,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[claude-code-router](https://github.com/musistudio/claude-code-router)** `⭐ 38.6k` — Use Claude Code as a foundation while routing to alternative providers/endpoints.
 
-- **[Beads](https://github.com/gastownhall/beads)** `⭐ 29.6k` — Distributed graph issue tracker and persistent memory for coding agents, powered by Dolt. Replaces markdown plans with a dependency-aware graph so agents can hold long-horizon work: `bd create` → `bd ready` → `bd update --claim` → `bd close`, with `bd dolt push/pull` syncing between machines and agents. Go, npm `@beads/bd`, PyPI `beads-mcp`. MIT.
+- **[Beads](https://github.com/gastownhall/beads)** `⭐ 29.7k` — Distributed graph issue tracker and persistent memory for coding agents, powered by Dolt. Replaces markdown plans with a dependency-aware graph so agents can hold long-horizon work: `bd create` → `bd ready` → `bd update --claim` → `bd close`, with `bd dolt push/pull` syncing between machines and agents. Go, npm `@beads/bd`, PyPI `beads-mcp`. MIT.
 
 - **[OpenWork](https://github.com/different-ai/openwork)** `⭐ 24.8k` — Open-source alternative to Claude Cowork for teams; local-first desktop app powered by OpenCode with one-click setup. MIT.
 
@@ -789,6 +845,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[token-optimizer](https://github.com/alexgreensh/token-optimizer)** `⭐ 3.3k` — Context and token-cost optimizer for coding agents: finds "ghost tokens," survives compaction, and fights context-quality decay. Native plugins for Claude Code, Codex, OpenCode, and OpenClaw. Source-available (PolyForm Noncommercial).
 
+- **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)** `⭐ 3k` — AST-based semantic code search for coding agents: `ccc` chunks the repo with tree-sitter, embeds the chunks locally or through a cloud model into sqlite-vec, re-indexes incrementally, and serves search and similar-code lookup through a CLI, an agent skill and a stdio MCP server (Claude Code, Codex, Cursor, OpenCode, any MCP client). Python; Apache-2.0.
+
 - **[Webcmd](https://github.com/agentrhq/webcmd)** `⭐ 2.8k` — Self-learning browser automation CLI for coding agents: learns a site's navigation once, compiles it into deterministic per-site commands, and installs as Claude Code and Codex skills. Apache-2.0.
 
 - **[Concord MCP](https://github.com/Get-Concord-AI/concord-mcp)** `⭐ 2.2k` — Local-first MCP server plus a `concord` CLI and TUI giving coding agents shared work state: cross-harness messaging, file-claim overlap detection before edits, task handoff with evidence, and a live dashboard. Works with Claude Code, Codex, Cursor, Gemini CLI, and Grok Build. MIT.
@@ -797,7 +855,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[deja-vu](https://github.com/vshulcz/deja-vu)** `⭐ 1.9k` — Local memory and session search over the transcripts 47 coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, OpenClaw, Hermes, Pi, Aider and more) already write to disk, including sessions from before it was installed. Serves cross-agent recall, line-level file blame, and deleted-session recovery over a terminal UI, CLI, MCP server, and hooks with zero LLM calls and automatic credential redaction. Single Go binary; MIT.
 
-- **[OpenQodex](https://github.com/openqodex/openqodex)** `⭐ 1.6k` — Code review CLI for coding agents: `openqodex review` starts a separate reviewer process that checks the change the agent wrote, runs 22 built-in scanners, and can gate `git push` on the verdict. Also builds a code graph that agents query for callers and impact. Works with Claude Code, Codex, Cursor, and Cline. TypeScript, Apache-2.0.
+- **[OpenQodex](https://github.com/openqodex/openqodex)** `⭐ 1.7k` — Code review CLI for coding agents: `openqodex review` starts a separate reviewer process that checks the change the agent wrote, runs 22 built-in scanners, and can gate `git push` on the verdict. Also builds a code graph that agents query for callers and impact. Works with Claude Code, Codex, Cursor, and Cline. TypeScript, Apache-2.0.
 
 - **[OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)** `⭐ 1.3k` — Records a coding-agent run and replays it offline with the network off, or forks it from any checkpoint onto a different model. Capture sits below the harness — shell exit codes, per-turn file changes and MCP calls land on the same timeline as the model traffic — so it also records agents with no base URL to change, via TLS interception on a host allowlist.
 
@@ -807,7 +865,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Tracekit](https://github.com/Cygnux-Labs/Tracekit)** `⭐ 1k` — Hooks for Claude Code, Codex CLI, Cursor and Gemini CLI that send each tool call to a local signer before it runs; the signer allows it, blocks it or holds it for your approval, and signs it into a hash-chained log that `tracekit verify` checks offline. `tracekit init --dev --v2` sets it up. Dev mode runs the signer as you; tamper resistance needs it under another user, in a container or on another host. Python, MIT.
 
-- **[ThinkWatch Lite](https://github.com/ThinkWatchProject/ThinkWatch-Lite)** `⭐ 998` — Local gateway for coding agents, packaged as a desktop app for macOS, Windows and Linux: Claude Code, Codex, opencode, Aider, Qwen Code, Pi and others are pointed at it once, then upstreams change without editing agent configs. Converts between the Anthropic, OpenAI and Gemini APIs, records each request's route and cost, redacts API keys before requests leave, and cuts off dangerous tool calls mid-stream. The `twcore` gateway also runs headless on a Linux server. MIT.
+- **[ThinkWatch Lite](https://github.com/ThinkWatchProject/ThinkWatch-Lite)** `⭐ 957` — Local gateway for coding agents, packaged as a desktop app for macOS, Windows and Linux: Claude Code, Codex, opencode, Aider, Qwen Code, Pi and others are pointed at it once, then upstreams change without editing agent configs. Converts between the Anthropic, OpenAI and Gemini APIs, records each request's route and cost, redacts API keys before requests leave, and cuts off dangerous tool calls mid-stream. The `twcore` gateway also runs headless on a Linux server. MIT.
 
 - **[agent-qa](https://github.com/vostride/agent-qa)** `⭐ 839` — Self-improving QA harness for web and mobile workflows, with a CLI, dashboard, MCP and skills for coding agents, memory-backed self-healing, and sandboxed hooks for setup/teardown. FSL-1.1-ALv2.
 
@@ -815,15 +873,15 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Vestige](https://github.com/samvallad33/vestige)** `⭐ 666` — Local-first cognitive memory MCP server for coding agents; SQLite store, FSRS-6 retention, prediction-error gating, active forgetting, spreading activation, hybrid retrieval, and provenance/correction tools. Single Rust binary with a 3D dashboard. Works with Claude Code, Cursor, VS Code, Codex, Windsurf, and JetBrains. AGPL-3.0.
 
-- **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** `⭐ 643` — Local-first TypeScript agent runtime with persistent sessions, sandboxed tools, MCP integration, memory, credentials, audit logs, replay, and CLI/API/Console surfaces. Runs locally or self-hosted with Docker and Kubernetes; isolation depends on the configured provider, and the default local provider runs as your own OS user. Apache-2.0.
+- **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** `⭐ 641` — Local-first TypeScript agent runtime with persistent sessions, sandboxed tools, MCP integration, memory, credentials, audit logs, replay, and CLI/API/Console surfaces. Runs locally or self-hosted with Docker and Kubernetes; isolation depends on the configured provider, and the default local provider runs as your own OS user. Apache-2.0.
 
-- **[AgentBridge](https://github.com/raysonmeng/agent-bridge)** `⭐ 448` — CLI that keeps Claude Code and Codex as live peers in one session, with mid-turn review, task splitting, and handoff at quota boundaries; `abg claude` / `abg codex` over a localhost daemon. macOS and Linux. MIT.
+- **[AgentBridge](https://github.com/raysonmeng/agent-bridge)** `⭐ 449` — CLI that keeps Claude Code and Codex as live peers in one session, with mid-turn review, task splitting, and handoff at quota boundaries; `abg claude` / `abg codex` over a localhost daemon. macOS and Linux. MIT.
 
-- **[Coasts](https://github.com/coast-guard/coasts)** `⭐ 434` — Containerized host orchestration for git worktrees; isolates ports, networks, and services per environment using DinD/Sysbox/Podman. MIT.
+- **[Coasts](https://github.com/coast-guard/coasts)** `⭐ 435` — Containerized host orchestration for git worktrees; isolates ports, networks, and services per environment using DinD/Sysbox/Podman. MIT.
 
 - **[subtask](https://github.com/zippoxer/subtask)** `⭐ 338` — Claude Skill for delegating tasks with subagents in Git worktrees.
 
-- **[Browsentic](https://github.com/imshaikot/browsentic)** `⭐ 333` — Local Bridge daemon (npm CLI) plus a browser extension that runs Claude Code, Codex or Antigravity from a side panel in your own logged-in browser; the same browser tools also serve as an MCP server for any CLI agent. Apache-2.0.
+- **[Browsentic](https://github.com/imshaikot/browsentic)** `⭐ 335` — Local Bridge daemon (npm CLI) plus a browser extension that runs Claude Code, Codex or Antigravity from a side panel in your own logged-in browser; the same browser tools also serve as an MCP server for any CLI agent. Apache-2.0.
 
 - **[claude-cmd](https://github.com/kiliczsh/claude-cmd)** `⭐ 321` — Terminal wrapper for interacting with Claude models; often used as a building block in harness scripts.
 
@@ -831,21 +889,21 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[cc-router](https://github.com/finch-xu/cc-router)** `⭐ 302` — Local Anthropic-Messages-API proxy that bundles multiple provider subscriptions and API quotas (DeepSeek, Qwen, Kimi, GLM, MiniMax, Claude — 18+ providers) into virtual opus/sonnet/haiku slots with failover and load balancing for Claude Code, Claude Desktop, OpenClaw, and OpenCode. No relation to claude-code-router. Rust, MIT.
 
-- **[AutoMode](https://github.com/mralexivy/AutoMode)** `⭐ 278` — Claude Code plugin that picks the model (Haiku, Sonnet or Opus) and reasoning effort for every prompt, shows the route on a status bar, and checks prompt-cache cost before it switches models; `am:run` runs big jobs with specialized subagents. MIT.
+- **[AutoMode](https://github.com/mralexivy/AutoMode)** `⭐ 277` — Claude Code plugin that picks the model (Haiku, Sonnet or Opus) and reasoning effort for every prompt, shows the route on a status bar, and checks prompt-cache cost before it switches models; `am:run` runs big jobs with specialized subagents. MIT.
 
-- **[flameox](https://github.com/morluto/flameox)** `⭐ 253` — Local profiling and runtime-evidence toolkit for coding agents: a CLI plus MCP server that runs named profiling workloads, preserves each profiler's native artifacts with provenance, and compares runs across compiled services, GPU kernels, and inference stacks. Python, MIT.
+- **[flameox](https://github.com/morluto/flameox)** `⭐ 244` — Local profiling and runtime-evidence toolkit for coding agents: a CLI plus MCP server that runs named profiling workloads, preserves each profiler's native artifacts with provenance, and compares runs across compiled services, GPU kernels, and inference stacks. Python, MIT.
 
 - **[kasetto](https://github.com/pivoshenko/kasetto)** `⭐ 223` — A declarative AI agent environment manager, written in Rust.
 
 - **[repo-forensics](https://github.com/alexgreensh/repo-forensics)** `⭐ 217` — Offline security scanner for AI-agent repos, skills, plugins, and MCP servers; flags prompt injection, credential theft, and manifest drift before you install. Python + YARA, ships as a CLI and a GitHub Action. Source-available (PolyForm Noncommercial).
 
-- **[codex-profiles](https://github.com/Ducksss/codex-profiles)** `⭐ 199` — Bash CLI helper for switching OpenAI Codex CLI/Desktop accounts via isolated `CODEX_HOME` profiles; Homebrew install with `brew install Ducksss/tap/codex-profile`. MIT, no token copying.
+- **[codex-profiles](https://github.com/Ducksss/codex-profiles)** `⭐ 200` — Bash CLI helper for switching OpenAI Codex CLI/Desktop accounts via isolated `CODEX_HOME` profiles; Homebrew install with `brew install Ducksss/tap/codex-profile`. MIT, no token copying.
 
-- **[agent-lsp](https://github.com/blackwell-systems/agent-lsp)** `⭐ 194` — MCP server giving any CLI coding agent type-aware language intelligence: 50+ LSP tools, speculative execution (preview edits without touching disk), 21 skills, 30 CI-verified languages. Measured 5–34× token savings vs grep/read. Works with Claude Code, Codex, Gemini CLI, Goose, and any MCP client. Go, MIT.
+- **[agent-lsp](https://github.com/blackwell-systems/agent-lsp)** `⭐ 195` — MCP server giving any CLI coding agent type-aware language intelligence: 50+ LSP tools, speculative execution (preview edits without touching disk), 21 skills, 30 CI-verified languages. Measured 5–34× token savings vs grep/read. Works with Claude Code, Codex, Gemini CLI, Goose, and any MCP client. Go, MIT.
 
-- **[aisw](https://github.com/burakdede/aisw)** `⭐ 171` — Rust CLI that saves Claude Code, Codex CLI, Gemini CLI and Antigravity CLI logins as named profiles and switches accounts in one command; contexts switch every agent together and a shell-hook guard refuses to start an agent in a repo bound to another account. MIT.
+- **[aisw](https://github.com/burakdede/aisw)** `⭐ 172` — Rust CLI that saves Claude Code, Codex CLI, Gemini CLI and Antigravity CLI logins as named profiles and switches accounts in one command; contexts switch every agent together and a shell-hook guard refuses to start an agent in a repo bound to another account. MIT.
 
-- **[agenttrace](https://github.com/luoyuctl/agenttrace)** `⭐ 160` — Local-first Bubble Tea TUI for inspecting Claude Code, Codex CLI, Gemini CLI, Aider, Cursor, Hermes, OpenCode, Kimi, and Copilot-style session logs; surfaces cost, cache usage, failures, latency, anomalies, health gates, and diffs.
+- **[agenttrace](https://github.com/luoyuctl/agenttrace)** `⭐ 161` — Local-first Bubble Tea TUI for inspecting Claude Code, Codex CLI, Gemini CLI, Aider, Cursor, Hermes, OpenCode, Kimi, and Copilot-style session logs; surfaces cost, cache usage, failures, latency, anomalies, health gates, and diffs.
 
 - **[terminal-mcp](https://github.com/elleryfamilia/terminal-mcp)** `⭐ 149` — MCP server that gives AI assistants a shared view of your terminal session; debug CLIs and TUI apps in real-time or let agents drive terminal-based tools autonomously. TypeScript, MIT.
 
@@ -853,7 +911,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[ax](https://github.com/Necmttn/ax)** `⭐ 124` — Local-first agent telemetry and observability for Claude Code and Codex sessions.
 
-- **[ActPlane](https://github.com/eunomia-bpf/ActPlane)** `⭐ 118` — OS-level agent harness that compiles a policy DSL to an eBPF engine for labeled information-flow control at the syscall boundary, with corrective feedback. MIT.
+- **[ActPlane](https://github.com/eunomia-bpf/ActPlane)** `⭐ 119` — OS-level agent harness that compiles a policy DSL to an eBPF engine for labeled information-flow control at the syscall boundary, with corrective feedback. MIT.
 
 - **[Harness Starter Kit](https://github.com/harnessworks/harness-starter-kit)** `⭐ 115` — Prompt-first harness engineering starter kit for adding durable agent instructions, drift checks, failure memory, and evaluation loops to repositories. MIT.
 
@@ -869,6 +927,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[cliproxy-rs](https://github.com/vayungodara/cliproxy-rs)** `⭐ 96` — Local proxy that lets Codex CLI and Claude Code use DeepSeek, GLM, Kimi, OpenRouter and OpenCode Go: translates Codex's Responses API to Chat Completions (tool calls included), with multi-key failover on 429 and a built-in dashboard. Single Rust binary; a port of CLIProxyAPI. MIT.
 
+- **[Harbor](https://github.com/gethrbr/harbor)** `⭐ 92` — Local memory and guardrails for coding agents: `harbor local` hooks Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI and OpenCode, serves each prompt the rules that fit, so a correction taught to one agent reaches the rest, and blocks commands like `git push --force` before they run. Includes a macOS app to run the agents in one place. TypeScript, MIT.
+
 - **[AgentPlane](https://github.com/basilisk-labs/agentplane)** `⭐ 88` — Local CLI that wraps Claude Code, Codex, Cursor, and Aider work in an auditable Git-native workflow (task → plan → approve → implement → verify → finish). All state stays in `.agentplane/` inside the repo; no hosted runtime. MIT.
 
 - **[skill-optimizer](https://github.com/fastxyz/skill-optimizer)** `⭐ 87` — CLI tool that benchmarks SDK, CLI, and MCP guidance docs (SKILL.md) across multiple LLMs using static action + argument matching. Iteratively rewrites docs until every configured model meets a PASS/FAIL score floor. MIT.
@@ -881,7 +941,9 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[AgentLint](https://github.com/0xmariowu/AgentLint)** `⭐ 73` — 33 evidence-backed checks for AI-friendly repos. Scans file structure, instruction quality, build setup, session continuity, and security posture. Claude Code plugin with auto-fix. Your AI agent is only as good as your repo.
 
-- **[skillreaper](https://github.com/thousandflowers/skillreaper)** `⭐ 70` — CLI that reads real session transcripts to find skills, MCP servers, and agents loaded but never fired, then safely quarantines them in a reversible operation. Supports Claude Code, Codex CLI, Hermes, OpenCode, Cursor, and OpenClaw. Zero telemetry, single static binary, Homebrew and npm. MIT.
+- **[skillreaper](https://github.com/thousandflowers/skillreaper)** `⭐ 71` — CLI that reads real session transcripts to find skills, MCP servers, and agents loaded but never fired, then safely quarantines them in a reversible operation. Supports Claude Code, Codex CLI, Hermes, OpenCode, Cursor, and OpenClaw. Zero telemetry, single static binary, Homebrew and npm. MIT.
+
+- **[mq](https://github.com/muqsitnawaz/mq)** `⭐ 67` — Query language that lets coding agents read a document's structure first (Markdown, HTML, PDF, JSON, JSONL, YAML) and extract only the sections they need, with no embeddings or vector DB. Ships an agent skill. Go, MIT.
 
 - **[clausona](https://github.com/larcane97/clausona)** `⭐ 64` — CLI and TUI for multiple Claude Code and Codex CLI accounts on one machine. Skills, hooks, plugins and settings stay shared, and with shared history `claude --continue` picks up a conversation under another account. Dynamic routing starts each run on an account with 5-hour and weekly quota left, and an Extensions screen manages every account's skills, MCP servers and hooks. Lightweight: a shell hook and symlinks, no proxy. Fleet plugins spread parallel agents across those accounts, or API models such as DeepSeek, in Orca, Superset or herdr. MIT.
 
@@ -892,6 +954,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 - **[pi-reflect](https://github.com/jo-inc/pi-reflect)** `⭐ 58` — Self-improving behavioral files for coding agents; automated self-reviews that evolve AGENTS.md rules from actual mistakes. MIT.
 
 - **[pi-reflect](https://github.com/jo-inc/pi-reflect)** `⭐ 58` — Self-improving behavioral files for coding agents; automated self-reviews that evolve AGENTS.md rules from actual mistakes. MIT.
+
+- **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** `⭐ 54` — Context window monitor for Antigravity CLI (`agy`): a 1–2 line `/statusline` and a 4-tab TUI with token breakdown, cache hit rate and miss causes, compaction alerts, session cost and quota, plus an Antigravity 2.0 side panel and IDE extension. Reads local session files, so it adds no LLM tokens. MIT.
 
 - **[AgentDiff](https://github.com/codeprakhar25/agentdiff)** `⭐ 49` — Git-native provenance for AI-written code: hooks every CLI agent (Claude Code, Codex, Cursor, Gemini, OpenCode, Windsurf, Copilot) and records which agent wrote which line, reconciles it against each commit, and signs every attribution with ed25519. Records live in your own git refs (`agentdiff list/blame/report`); no server. Rust, MIT/Apache-2.0.
 
@@ -933,6 +997,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[grite](https://github.com/neul-labs/grite)** `⭐ 25` — Git-backed issue tracker with CRDT merging for AI coding agents. Issues live as an append-only event log in `refs/grite/wal`, sync via `git push`/`fetch`, and converge deterministically across agents — no server, no database, no merge conflicts. Stable `--json` output and a `grite install-skill` command for Claude Code. MIT.
 
+- **[cocomem](https://github.com/cocoindex-io/cocomem)** `⭐ 25` — Local search over the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor: indexes the logs the agents already write to disk into one SQLite FTS5 database, no model or embeddings, with read-only SQL over sessions, turns, file touches and commands. CLI (`cocomem search`, `read`, `brief`, `query`), stdio MCP server, Claude Code plugin with SessionStart and PostCompact hooks, Codex and Gemini CLI plugins; secrets redacted at index time. Python; Apache-2.0.
+
 - **[m1nd](https://github.com/maxkle1nz/m1nd)** `⭐ 24` — Local-first MCP server that gives a CLI coding agent a neuro-symbolic code graph over the repo: `impact`/`why`/change-reasoning across a call + cross-file-imports graph (10 languages), calibrated-trust retrieval that returns `abstain`/`insufficient_evidence` instead of guessing, and persistent agent memory. A SessionStart hook pre-orients the agent before its first turn. Works with Claude Code, Codex, Cursor, and any MCP client. Rust, MIT.
 
 - **[Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)** `⭐ 24` — Local-first Rust CLI for the coding-agent memory lifecycle: project-scoped SQLite recall, evidence-backed lessons, and consolidation of older memories into "rings" so context compresses instead of growing without bound. Remember, recall, audit, and consolidate subcommands over a three-crate workspace; signed prebuilt binaries for macOS and Linux. MIT.
@@ -942,6 +1008,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 - **[Unship](https://github.com/mbenhard/unship)** `⭐ 23` — Local CLI and browser picker for comparing temporary UI variants created by coding agents, then keeping one and cleaning up unused code. MIT.
 
 - **[Agentic Engineering Framework](https://github.com/DimitriGeelen/agentic-engineering-framework)** `⭐ 23` — Provider-neutral governance framework for CLI coding agents. Structural enforcement of task-driven workflows, context budget management, antifragile healing loops, and audit compliance. Works with Claude Code, Aider, Cursor, and any file-based agent.
+
+- **[Passlet](https://github.com/ParetoSecurity/passlet)** `⭐ 23` — GitHub tokens for coding agents, scoped to the repositories and permissions a task asks for and approved with Touch ID on a Mac; the agent gets a token that expires in hours, and Git and `gh` work through `passlet exec`. Claude Code and Codex plugins included. MIT.
 
 - **[TraceFold](https://github.com/TraceFold/tracefold)** `⭐ 21` — Constructs and checks an inverse for filesystem and git changes an AI coding agent makes before the change lands, signs each verdict as a DSSE-attested receipt appended to a tamper-evident log, and gates writes through a Cedar policy engine with four verdict states (admit, deny, escalate, policy-error). Rust, Apache-2.0.
 
@@ -1000,6 +1068,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 - **[yoink](https://github.com/MajidRaimi/yoink)** `⭐ 5` — Switches Claude Code, Codex, Kimi Code, Gemini and Copilot subscription logins, and writes one API-key provider (OpenAI, OpenRouter, DeepSeek, Ollama or any compatible endpoint) into the config files of 13 harnesses including pi, opencode, codex, Qwen Code and Droid. MIT.
 
 - **[linear-cli](https://github.com/phnx-labs/linear-cli)** `⭐ 5` — Single-file Python CLI for Linear (the issue tracker), zero dependencies. Designed for use as a subagent tool by Claude Code, Codex, Gemini, or Cursor; ships a SKILL.md for drop-in Claude Code integration. MIT.
+
+- **[browser-cli](https://github.com/phnx-labs/browser-cli)** `⭐ 5` — Lets Claude Code, Codex and Cursor drive the browsers you're already signed into (Chrome, Arc, Brave, Edge, Comet, Firefox), locally or over SSH, with each agent in its own tabs. npm `@phnx-labs/browser-cli`. Apache-2.0.
 
 - **[Hivelore](https://github.com/Doucs91/hivelore)** `⭐ 4` — Deterministic policy gate for agent-written code: a lesson captured via MCP (`mem_tried`) becomes a validated regex/AST/test guard that Git hooks and CI use to refuse any diff reintroducing the documented mistake; briefs any agent with the team's repo-specific rules over MCP. TypeScript CLI, npm (`@hivelore/cli`). Apache-2.0.
 
