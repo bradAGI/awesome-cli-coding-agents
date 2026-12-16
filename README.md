@@ -493,6 +493,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Verre](https://github.com/EveningStudy/verre)** `⭐ 177` — Thin ~14 MB Rust desktop and headless web (`verre serve`) session manager for 22 official coding-agent CLIs (Claude Code, Codex, Devin, Kiro, Antigravity, Gemini CLI, DeepSeek, OpenCode, Pi) plus custom stdio ACP commands; zero prompt/MCP injection (verifiable via raw JSON wire logs), read-only local history search, side-by-side linked child sessions (`codex exec`), and LAN/Tailscale mobile remote approvals. MIT.
 
+- **[Taskdesk](https://github.com/taskdeskdev/taskdesk)** `⭐ 172` — Self-hosted runner for background agent sessions: each task runs as a real Claude Code, Codex or Antigravity session (or another model) on your own computer or server, and after every stop an orchestrator decides whether to continue, answer the agent itself, or ask you with a card in one inbox on web, desktop (macOS/Windows/Linux) and phone apps. Logins come from your password manager without the agent seeing the secret. TypeScript, MIT.
+
 - **[amux](https://github.com/andyrewlee/amux)** `⭐ 171` — Terminal UI designed for running multiple coding agents in parallel.
 
 - **[Friday](https://github.com/splashxmoon/friday)** `⭐ 165` — Cross-platform desktop app (also starts from a terminal with `npx github:splashxmoon/friday`) that runs Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, OpenCode and other agent CLIs side by side on a shared task board; agents message each other, and a task hands to another agent with its progress when one hits its usage limit. Per-agent git worktrees and diff review. MIT.
