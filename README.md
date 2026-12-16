@@ -507,6 +507,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[ADHDev](https://github.com/vilmire/adhdev)** `⭐ 128` — Self-hosted daemon plus web dashboard for driving local CLI coding agents (Claude Code, Codex, Cursor CLI, Antigravity, Kimi) from a browser or phone: live session state, remote approvals carrying the command text, and exact session resume. Repo Mesh claims queued tasks into isolated git worktrees and the Refinery gates finished branches and fast-forwards them back to `main`. P2P-first over WebRTC, so code stays on your machine. npm `adhdev`, TypeScript, AGPL-3.0.
 
+- **[Goodboy](https://github.com/akhayam99/goodboy)** `⭐ 128` — Open source desktop app (macOS, Linux) that runs Claude Code, Codex, Cursor, Gemini and local models side by side, each in its own git worktree, with a Lead that splits the goal into steps and picks a light or heavy model per step. Nothing is pushed until you say so. MIT.
+
 - **[GridBash](https://github.com/jasonsuhari/gridbash)** `⭐ 123` — Cross-platform Rust terminal grid running Codex, Claude Code, Gemini CLI, and other real PTY-backed agents side by side; selected-pane input, optional git-worktree isolation, and nightly cross-platform binaries. MIT.
 
 - **[Helicon](https://github.com/HarjjotSinghh/helicon)** `⭐ 122` — Desktop and web GUI for Meta's Muse Code CLI: threads from every project in one sidebar, inline diffs, approvals, and cost tracking, plus a VS Code and Cursor extension. Tauri, MIT. Unofficial, not affiliated with Meta.
