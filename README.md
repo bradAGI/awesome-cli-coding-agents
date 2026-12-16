@@ -883,6 +883,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Browsentic](https://github.com/imshaikot/browsentic)** `⭐ 335` — Local Bridge daemon (npm CLI) plus a browser extension that runs Claude Code, Codex or Antigravity from a side panel in your own logged-in browser; the same browser tools also serve as an MCP server for any CLI agent. Apache-2.0.
 
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `⭐ 334` `[ClickHouse]` — Self-hosted memory, code index and document search shared by a team's CLI coding agents (Claude Code, Codex, Gemini CLI, any MCP client); lessons linked to code are flagged when that code changes. Apache-2.0.
+
 - **[claude-cmd](https://github.com/kiliczsh/claude-cmd)** `⭐ 321` — Terminal wrapper for interacting with Claude models; often used as a building block in harness scripts.
 
 - **[Emulo](https://github.com/ohad6k/emulo)** `⭐ 310` — Mines local Claude Code and Codex session logs into a you.md profile of the user's rules and preferences that the agent loads as a skill, a Codex AGENTS.md section or a one-tool MCP server. Extraction and redaction run locally; mining uses whichever model it is pointed at. MIT.
