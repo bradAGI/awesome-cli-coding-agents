@@ -375,6 +375,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[Muse Code](https://dev.meta.ai/docs/muse-code)** `[Meta]` — Meta's coding agent for the terminal and CI, built for Muse Spark; plans, edits files, and runs commands with approvals and an OS sandbox, interactively with `muse` or headless with `muse exec`.
 
+- **[VibeFree CLI](https://vibefree.dev)** `[VibeFree]` — Free, ad-supported terminal coding agent: interactive TUI plus headless `-p` mode with JSON and stream-json output, MCP servers, plugins, and sandbox/permission modes. No subscription or API key; short ads fund each turn (scripted runs are paid from a VibeBucks wallet instead). `npm install -g vibefree`.
+
 ---
 
 ## Harnesses & orchestration
