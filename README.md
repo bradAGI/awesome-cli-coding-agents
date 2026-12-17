@@ -693,6 +693,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[h5i](https://github.com/h5i-dev/h5i)** `⭐ 1.1k` — Runs several coding agents (Claude Code, Codex) on the same task in isolated sandboxes, has them peer-review each other, then a neutral verifier replays and tests each candidate and merges the one that passes. Run metadata is versioned in the repo under `refs/h5i/*`. Apache-2.0.
 
+- **[Mainplane](https://github.com/mainplane-ai/mainplane)** `⭐ 1.1k` — Open-source agent harness and multi-machine workspace: an orchestrator bot hands project work to subagents on your own Mac, Windows, and Linux machines, using your own Claude, Codex, or OpenCode Go subscriptions. Terminal UI, web UI, and phone.
+
 - **[CodeAF](https://github.com/Agent-Field/CodeAF)** `⭐ 951` `[AgentField]` — Open-source software factory for open models, in a single Go binary. One window for every project; a request turns into tasks that each run in their own copy of the repo and land on your branch once the project's checks pass. Built-in specialists for code changes, PR review and security audits, plus a headless `codeaf do --json` mode. DeepSeek, Qwen, GLM, Kimi, MiniMax, Ollama or any OpenAI-compatible endpoint. Apache-2.0.
 
 - **[Aeon](https://github.com/aeonfun/aeon)** `⭐ 807` — Autonomous agent framework that runs unattended on GitHub Actions; dispatches skills to six coding-agent harnesses behind one Claude-Code-shaped contract (Claude Code, Grok, Codex, Pi, Vibe, Kimi) on cron or reactive triggers, with quality scoring (1–5 via Haiku), git-persisted memory, a self-healing loop that rewrites underperforming skills, and an MCP server exposing every skill as a tool. 60+ skills across research, dev, crypto, and productivity. MIT.
