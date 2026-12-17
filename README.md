@@ -763,6 +763,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[ralph-harness](https://github.com/rxdt/py_ralph_frame)** `⭐ 30` — Minimal repo-local loop scaffold for Claude Code, Codex CLI, and Gemini CLI. Uses `PROMPT.md`, specs, fresh-context iterations, git hooks, CI verification, and hard iteration/time caps so agents make small gated commits instead of drifting in one long chat. MIT.
 
+- **[Mission Kit](https://github.com/mission-kit/agent-kit)** `⭐ 27` — CLI that installs backlog, review and release commands into a Git repository, then runs a written plan headless through the agent CLI already on the machine (local models included), one task after another with human gates before production. Its companion Night Shift works through the backlogs of several repositories overnight under a spend cap and leaves a morning report. TypeScript, Apache-2.0.
+
 - **[Atlas ADE](https://github.com/The-Anthropocene/atlas-ade)** `⭐ 24` — Meta-harness CLI (`ade`) that runs each change as a card through its own worktree, a build, a separate reviewer, graph-picked tests and a land, driving Claude Code, Codex, OpenCode, Pi, Grok Build or Antigravity CLI. MIT.
 
 - **[Kombinat](https://github.com/Danilqa/kombinat)** `⭐ 23` — Daemon and CLI that runs Claude Code, Codex or any other CLI agent on a schedule or webhook, from markdown routines in a git repo, on your own Mac or Linux machine. Local dashboard, run history, transcripts, timeouts and budgets. TypeScript, MIT.
