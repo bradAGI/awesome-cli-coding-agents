@@ -692,6 +692,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 - **[Loki Mode](https://github.com/asklokesh/loki-mode)** `⭐ 1.1k` — Spec-to-product autonomous loop with a built-in verification gate: a reason/act/reflect/verify closure plus a blind-review completion council that can veto "done", so it will not mark work complete until the evidence passes. Brownfield healing (`loki heal`), local-first BYO-keys, 26-tool MCP server, reads AGENTS.md. Source-available (BUSL-1.1).
 
 - **[h5i](https://github.com/h5i-dev/h5i)** `⭐ 1.1k` — Runs several coding agents (Claude Code, Codex) on the same task in isolated sandboxes, has them peer-review each other, then a neutral verifier replays and tests each candidate and merges the one that passes. Run metadata is versioned in the repo under `refs/h5i/*`. Apache-2.0.
+- **[Mainplane](https://github.com/mainplane-ai/mainplane)** `⭐ 1.1k` — Open-source agent harness and multi-machine workspace: an orchestrator bot hands project work to subagents on your own Mac, Windows, and Linux machines, using your own Claude, Codex, or OpenCode Go subscriptions. Terminal UI, web UI, and phone.
+
 
 - **[CodeAF](https://github.com/Agent-Field/CodeAF)** `⭐ 951` `[AgentField]` — Open-source software factory for open models, in a single Go binary. One window for every project; a request turns into tasks that each run in their own copy of the repo and land on your branch once the project's checks pass. Built-in specialists for code changes, PR review and security audits, plus a headless `codeaf do --json` mode. DeepSeek, Qwen, GLM, Kimi, MiniMax, Ollama or any OpenAI-compatible endpoint. Apache-2.0.
 
