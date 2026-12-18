@@ -1117,6 +1117,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[Fresh-State](https://github.com/nazeeh111/Fresh-State)** - Persistent Python workspace for coding agents that checks saved results against changing files before reuse and edits. MIT.
+
 ---
 
 ## Contributing
