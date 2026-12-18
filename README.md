@@ -289,6 +289,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Ferrum](https://github.com/ominiverdi/ferrum)** `⭐ 4` — Small Linux-only Rust-native coding agent with interactive and headless modes, ACP, safety-tiered native tools, durable JSONL sessions, Codex/ChatGPT OAuth, OpenAI-compatible providers, MCP, skills, and image input. MIT; primary development is on [Codeberg](https://codeberg.org/ominiverdi/ferrum).
 
+- **[LoopCode](https://github.com/getloopscale/loopzero/tree/main/apps/loopcode)** `⭐ 4` - Terminal coding agent built on the LoopZero framework: a TUI and a headless CLI over one agent core, 46 slash commands, resumable sessions, subagents, hooks, MCP servers and a review mode; reads Claude Code's `settings.json` and `.claude/` folder as they are. `npx lpzcode`. Apache-2.0.
+
 - **[MoCode](https://github.com/wanxunyang/mocode)** `⭐ 3` — Terminal coding agent (TypeScript) with durable lifecycle memory, hash-gated skill trust, and a built-in 61-task eval harness; drives any OpenAI-compatible backend (GLM, DeepSeek, Qwen, Ollama, vLLM) without a vendor key. npm `mocode-ai`. MIT.
 
 - **[ucode](https://github.com/omdixit23/ucode-agent)** `⭐ 3` — Free terminal coding agent that needs no API key or account (or runs on Ollama, offline): builds from a working starter, then opens and clicks the page to check its own work; type checks, language-server errors and related tests after every edit, `/undo` that also reverts what commands changed, MCP, plugins, skills and a headless `-p --json` mode. npm `@omdixit23/ucode`. AGPL-3.0.
