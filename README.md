@@ -449,6 +449,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[hcom](https://github.com/aannoo/hcom)** `⭐ 714` — Hooks Claude Code, Antigravity, Codex, OpenCode, Kilo, and Cursor into a shared messaging and event bus; agents message, observe, and spawn each other mid-turn without changing how you use them. TUI dashboard, collision detection, cross-device relay. Rust, MIT.
 
+- **[Kivio Desktop](https://github.com/kivio-app/kivio)** `⭐ 698` — Local-first Tauri 2 desktop workbench for running Claude Code, Codex, Gemini CLI, OpenCode, and a built-in Rust agent side by side. Features conversation branching with isolated git worktrees, auto-compaction with side-questions, remote MCP OAuth, and multi-device access via Kivio Link. Rust/Tauri, GPL-3.0.
+
 - **[AgentBox](https://github.com/madarco/agentbox)** `⭐ 600` — Run multiple coding agents in parallel, each teleported into its own sandboxed VM (local Docker, self-hosted, or cloud: Hetzner/Daytona/Vercel/E2B); sub-second checkpoints, per-box browser/VS Code/shells, git creds kept on the host. Works with Claude Code, Codex, and OpenCode. MIT.
 
 - **[amux](https://github.com/mixpeek/amux)** `⭐ 591` — Agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file, Python 3 + tmux. MIT.
