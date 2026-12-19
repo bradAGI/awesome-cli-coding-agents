@@ -481,6 +481,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[ReevesAgents](https://github.com/mertkayacs/reevesagents)** `⭐ 239` — Local workspace that runs coding CLIs (Claude Code, Codex, OpenCode, Hermes, Kimi, DeepSeek, Qwen, Pi, Aider, and more) side by side in tmux, driven from a TUI, a loopback Web UI, or a scriptable CLI. An opt-in MCP server (`reevesagents mcp`) lets one agent spawn, read, steer, and stop the others. TypeScript, Apache-2.0.
 
+- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift)** `⭐ 218` — Self-hosted runner for background agent sessions: each task runs as a real Claude Code, Codex or Antigravity session (or another model) on your own computer or server, and after every stop an orchestrator decides whether to continue, answer the agent itself, or ask you with a card in one inbox on web, desktop (macOS/Windows/Linux) and phone apps. Logins come from your password manager without the agent seeing the secret. TypeScript, MIT.
+
 - **[Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril)** `⭐ 208` — Desktop and web app for running CLI coding agents (Claude Code, Codex, Copilot, Gemini, OpenCode) in parallel isolated git worktrees, with diff review, approval, and automated verification gates before changes land. Source-available (FSL-1.1-ALv2).
 
 - **[Tempest](https://github.com/tempestai-dev/tempest)** `⭐ 203` — Tauri agentic development environment running Claude Code, Codex, Gemini, and other CLI agents in parallel; embedded xterm.js terminals, hook-based per-agent status detection, token-usage intelligence, isolated database branches, and multi-agent session management. Apache-2.0.
