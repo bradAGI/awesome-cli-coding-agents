@@ -907,6 +907,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[terminal-mcp](https://github.com/elleryfamilia/terminal-mcp)** `⭐ 149` — MCP server that gives AI assistants a shared view of your terminal session; debug CLIs and TUI apps in real-time or let agents drive terminal-based tools autonomously. TypeScript, MIT.
 
+- **[codex go](https://github.com/chongyangzhang92-hub/codex-go)** `⭐ 137` — Native ARM64 Android runtime for Codex CLI paired with an on-device Skydive-class background `VirtualDisplay` automation engine (Set-of-Mark visual grounding, 1-tap Shizuku/Wireless ADB, zero PC or cloud VM) and live BYOK multi-model switching. Kotlin/Rust, Apache-2.0.
+
 - **[KubeStellar kc-agent](https://github.com/kubestellar/console/tree/main/cmd/kc-agent)** `⭐ 127` — Local Go daemon from the KubeStellar Console that auto-detects installed coding agents (Claude CLI, Codex, Copilot CLI, Gemini CLI, goose) and gives them cluster-aware execution against your kubeconfig contexts — kubectl, Helm, and multi-cluster fan-out. Star count is the parent console repo. Apache-2.0.
 
 - **[ax](https://github.com/Necmttn/ax)** `⭐ 124` — Local-first agent telemetry and observability for Claude Code and Codex sessions.
