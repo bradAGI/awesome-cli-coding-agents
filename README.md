@@ -993,9 +993,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[aigent-os](https://github.com/wrg32786/aigent-os)** `⭐ 25` — Claude Code harness that refreshes context instead of compacting: at a threshold it writes a capsule, runs `/clear`, confirms the fresh session, and resumes. Memory is plain Markdown in git. Codex adapter included. MIT.
 
-- **[grite](https://github.com/neul-labs/grite)** `⭐ 25` — Git-backed issue tracker with CRDT merging for AI coding agents. Issues live as an append-only event log in `refs/grite/wal`, sync via `git push`/`fetch`, and converge deterministically across agents — no server, no database, no merge conflicts. Stable `--json` output and a `grite install-skill` command for Claude Code. MIT.
-
-- **[grite](https://github.com/neul-labs/grite)** `⭐ 25` — Git-backed issue tracker with CRDT merging for AI coding agents. Issues live as an append-only event log in `refs/grite/wal`, sync via `git push`/`fetch`, and converge deterministically across agents — no server, no database, no merge conflicts. Stable `--json` output and a `grite install-skill` command for Claude Code. MIT.
+- **[grite](https://github.com/tokenshore/grite)** `⭐ 25` — Git-backed issue tracker with CRDT merging for AI coding agents. Issues live as an append-only event log in `refs/grite/wal`, sync via `git push`/`fetch`, and converge deterministically across agents — no server, no database, no merge conflicts. Stable `--json` output and a `grite install-skill` command for Claude Code. MIT.
 
 - **[cocomem](https://github.com/cocoindex-io/cocomem)** `⭐ 25` — Local search over the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor: indexes the logs the agents already write to disk into one SQLite FTS5 database, no model or embeddings, with read-only SQL over sessions, turns, file touches and commands. CLI (`cocomem search`, `read`, `brief`, `query`), stdio MCP server, Claude Code plugin with SessionStart and PostCompact hooks, Codex and Gemini CLI plugins; secrets redacted at index time. Python; Apache-2.0.
 
