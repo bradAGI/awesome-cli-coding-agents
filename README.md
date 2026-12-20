@@ -719,6 +719,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[OMK](https://github.com/dmae97/open-multi-agent-kit)** `⭐ 157` — Provider-neutral CLI control plane for coding agents: routes runtimes, scopes MCP, runs DAG workers, and verifies evidence before completion. MIT.
 
+- **[Threebot](https://github.com/swk-tools/threebot)** `⭐ 148` — Self-hosted personal AI agents and meta-thread orchestrator built on T3 Code (`threebot up` CLI + web/mobile PWA); drives persistent Claude Code, Codex, and Gemini sessions on your existing subscriptions with plain Markdown memory, scheduled fresh-session routines with zero-token gate scripts, encrypted local vault, and MCP connectors. Node.js (macOS/Linux/Windows), MIT.
+
 - **[5dive](https://github.com/5dive-ai/5dive)** `⭐ 146` — Run a company of AI coding agents on a server you own: one-command spin-up of named agents (Claude Code, Codex, Grok, and more), cron + heartbeat scheduling, multi-agent orchestration, Telegram control, and a babysit + needs-you triage dashboard. Self-hosted. MIT.
 
 - **[kodo](https://github.com/ikamensh/kodo)** `⭐ 140` — Autonomous multi-agent coding orchestrator that directs Claude Code, Codex, and Gemini CLI through work cycles with independent architect and tester verification. SWE-bench verified.
