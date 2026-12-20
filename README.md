@@ -255,6 +255,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[QQCode](https://github.com/qnguyen3/qqcode)** `⭐ 54` — Lightweight CLI coding agent in Rust focused on speed, determinism, and developer control; supports skills.
 
+- **[Kit](https://github.com/speakeasy-api/kit)** `⭐ 48` — MIT-licensed Rust coding agent that runs in the terminal or over ACP. Compose tool calls in one turn and delegate tasks to reusable subagents.
+
 - **[Zap](https://github.com/zap-coding-agent/zap-coding-agent)** `⭐ 39` — Skill-first Rust TUI coding agent that injects only the context your task needs — no system prompt bloat. Single binary, no runtime. Supports Claude, Gemini, OpenAI, and local models via LM Studio; code-indexed via SQLite for fast symbol lookup; MCP support. MIT.
 
 - **[Grinta](https://github.com/josephsenior/Grinta-Coding-Agent)** `⭐ 35` — Local-first, provider-agnostic terminal coding agent built for long-horizon autonomous execution; durable state and recovery, context management, structured tool orchestration, LSP/DAP integration, and validation-gated completion. Python, MIT.
