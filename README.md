@@ -423,6 +423,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Codync](https://github.com/leepokai/Codync)** `⭐ 2.8k` — Runs Claude Code, Codex, Gemini, Cursor and other ACP agents as persistent named bots, each with its own folder, agent and approvals; message them from an iPhone app, a desktop app (macOS/Windows/Linux) or a ratatui terminal UI over SSH. Group chats where bots answer in turn, threads, bots asking each other for reviews, push notifications for approvals, end-to-end encrypted relay. Rust host, Apache-2.0.
 
+- **[CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)** `⭐ 2.7k` — Native Rust and Rune client for OpenCode V2 across Windows, macOS, Linux, Web, Android, and iOS: parallel sessions across multiple projects and Git worktrees, recurring autonomous Missions, built-in file/diff/web preview, and encrypted Remote Control from a phone without open ports or a VPN. 10 languages. Rust, MIT.
+
 - **[Agent Teams AI](https://github.com/777genius/agent-teams-ai)** `⭐ 2.7k` — Cross-platform desktop control plane with integrated terminals and a Kanban board for autonomous coding-agent teams; agents coordinate, message each other, and review work across Codex, Claude Code, OpenCode, Cursor, Grok, GitHub Copilot, Kiro, Z.AI, MiniMax, Kimi, and 75+ model providers. AGPL-3.0.
 
 - **[supacode](https://github.com/supabitapp/supacode)** `⭐ 2.4k` — Native macOS coding agent orchestrator.
