@@ -1117,6 +1117,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[AgentMemory](https://github.com/emirhannavdar/AgentMemory)** — Local-first SQLite/FTS5 project memory and Git Intelligence layer for CLI coding agents (Codex, Claude Code, Cursor): checks staged diffs for reintroduced dependencies or reverted blobs, maps package/module dependency cycles, tracks file-level historical risk, and shares worktree-scoped decisions and checkpoints over stdio MCP (`uvx agentmemory-local`) with a loopback dashboard. Python, MIT.
+
 ---
 
 ## Contributing
