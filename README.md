@@ -787,6 +787,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[DevPilot](https://github.com/geastham/devpilot)** `⭐ 2` — Fleet cockpit for Claude Code: a wave planner with critical-path and idle-runway warnings, plus a `session-runner` CLI that spawns and supervises real `claude -p` sessions across several repos at once. TypeScript, MIT.
 
+- **[Piⁿ](https://github.com/zhexusun10/Pi-n)** `⭐ 2` — Run one Pi coding session in the terminal with `npm run pi` from a configured checkout. For parallel work, select Compile in the desktop app or through T3 Code over ACP. Rust schedules independent Pi sessions and passes Git workspace changes to downstream tasks. MIT.
+
 - **[the-perfect-orchestrator](https://github.com/daman8271/the-perfect-orchestrator)** `⭐ 1` — One lead Claude Code session commands N autonomous workers in tmux panes — spawn, brief, monitor, then adversarially verify results. Pure bash + tmux, zero daemons, coordination via plain files. Also a Claude Code plugin shipping the `/orch` skill. MIT.
 
 - **[Code-Crafter](https://github.com/anandgupta193/code-crafter)** `⭐ 1` — Self-hosted Slack/Jira → pull-request loop: each ticket gets a disposable Docker container running Claude Code headless, a Neo4j architecture graph (Graph RAG + read-only MCP) briefs the agent, and review comments and CI failures are routed back to it until a human merges. TypeScript, MIT.
