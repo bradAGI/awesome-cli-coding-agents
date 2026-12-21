@@ -1119,6 +1119,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 ---
 
+- **[claude-code-relay-doctor](https://github.com/97wow/claude-code-relay-doctor)** — Zero-dependency Node.js CLI to diagnose 401/403/404/429, proxy/TLS issues, and SSE stream-stall TTFT for Claude Code, Cline, Roo Code, and Codex CLI endpoints (Anthropic `/v1/messages` & OpenAI `/v1/chat/completions`). MIT.
+
 ## Contributing
 
 PRs welcome! To add an entry, please ensure it meets these criteria:
