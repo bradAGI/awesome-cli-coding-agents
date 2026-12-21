@@ -717,6 +717,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[ORCH](https://github.com/oxgeneral/ORCH)** `⭐ 185` — CLI orchestrator that manages Claude Code, Codex, and Cursor as a typed task queue with state machine (todo→in_progress→review→done), auto-retry, inter-agent messaging, and TUI dashboard.
 
+- **[Forge Orchestrator](https://github.com/nxtg-ai/forge-orchestrator)** `⭐ 168` — Rust CLI and MCP server that coordinates Claude Code, with Codex CLI and Antigravity CLI as task runners, on one repository: plans tasks from a spec, tracks them on a dependency-aware board, and locks the files each task touches. Alpha. Apache-2.0.
+
 - **[OMK](https://github.com/dmae97/open-multi-agent-kit)** `⭐ 157` — Provider-neutral CLI control plane for coding agents: routes runtimes, scopes MCP, runs DAG workers, and verifies evidence before completion. MIT.
 
 - **[5dive](https://github.com/5dive-ai/5dive)** `⭐ 147` — Run a company of AI coding agents on a server you own: one-command spin-up of named agents (Claude Code, Codex, Grok, and more), cron + heartbeat scheduling, multi-agent orchestration, Telegram control, and a babysit + needs-you triage dashboard. Self-hosted. MIT.
