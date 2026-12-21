@@ -765,6 +765,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Atlas ADE](https://github.com/The-Anthropocene/atlas-ade)** `⭐ 27` — Meta-harness CLI (`ade`) that runs each change as a card through its own worktree, a build, a separate reviewer, graph-picked tests and a land, driving Claude Code, Codex, OpenCode, Pi, Grok Build or Antigravity CLI. MIT.
 
+- **[FoxSwarm](https://github.com/YanisYK/foxswarm)** `⭐ 23` - Multi-stage agent swarm plugin and stdio MCP App for Google Antigravity (works with `agy` CLI and desktop plugins): Stage 1 Reframe & Sharpen, adaptive Focused Mode (1 specialist + 2 judges) up to 2 to 50+ parallel specialists in disjoint owned scopes with hierarchical group synthesis, 0-token local preflight probes (syntax, cross-module contract drift, secret/path hygiene, optional Playwright and FFmpeg), independent Jury scoring with surgical self-correction, Git tree rollback checkpoints, and a live 4-tab monitor (`--standalone` CLI HTTP mode + stdio MCP App). Python + Node.js, MIT.
+
 - **[Kombinat](https://github.com/Danilqa/kombinat)** `⭐ 23` — Daemon and CLI that runs Claude Code, Codex or any other CLI agent on a schedule or webhook, from markdown routines in a git repo, on your own Mac or Linux machine. Local dashboard, run history, transcripts, timeouts and budgets. TypeScript, MIT.
 
 - **[Galley](https://github.com/shinpr/galley)** `⭐ 21` — Local-first runtime for supervised AI coding tasks: isolated git worktrees, supervisor review against acceptance criteria, retry/escalate loops, on-disk run evidence, and PR handoff. Supports Codex CLI and Claude Code. Go, MIT.
