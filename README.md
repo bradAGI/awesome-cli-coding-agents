@@ -1109,6 +1109,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Nanotea](https://github.com/gileshall/nanotea)** `⭐ 1` — Self-hosted messaging app where Claude Code, Codex, Gemini CLI and other MCP harnesses report and ask over MCP and you answer by typing, tapping or recording, so you can direct many coding-agent sessions without living in their terminals. Replies reach each agent at its next tool call. Python, MIT.
 
+- **[ModelWarden](https://github.com/modelwarden/modelwarden-ce)** `⭐ 1` — Local Rust safety proxy (`127.0.0.1:3758`) sharing one shell/Python AST rule set across Claude Code, Codex CLI, OpenCode, Pi, Vibe, ZCode, Antigravity, and stdio/HTTP MCP servers while leaving native logins untouched. Clears routine calls locally (`247 µs` p50), inspects referenced local scripts read-only with a pre-`Allow` SHA-256 re-check, pins MCP schemas against rug-pulls, and supports local CLI approvals (`mw-proxy approvals`) or optional Ollama/API judge review. Rust, source-available (FSL-1.1-ALv2).
+
 - **[claude-northstar](https://github.com/Nisarg38/claude-northstar)** `⭐ 0` — Transforms CLI agents from task executors into autonomous project partners.
 
 - **[SAKO](https://github.com/Thakay/sako)** `⭐ 0` — Task ledger and finish gate for coding agents: sessions record and claim tasks in a shared Markdown ledger, and a Stop hook or explicit command flags missing records, stale or missing check evidence, and finished work awaiting a commit. Hooks for Claude Code and Codex, plain commands elsewhere; one standard-library Python file, `uvx sako init`. MIT.
