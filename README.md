@@ -807,6 +807,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[agent-browser](https://github.com/vercel-labs/agent-browser)** `⭐ 56.3k` — Headless browser automation CLI for agents (useful as a tool plugin for coding agents).
 
+- **[CleanTranscript](https://github.com/zhaolinnan12/youtube-transcript-toolkit)** — Zero-dependency MIT CLI & free stateless Streamable HTTP Remote MCP server (`https://cleantranscript.com/mcp`) for extracting clean, timestamp-free YouTube & Shorts transcripts, keyword search, and Obsidian Markdown (cuts LLM input tokens by 40–60%).
+
 - **[OpenViking](https://github.com/volcengine/OpenViking)** `⭐ 43.7k` `[ByteDance]` — Context database for AI agents: memories, resources, and skills stored as one virtual filesystem under a `viking://` protocol, so any agent reads and writes context the same way. `ov` CLI plus an MCP server and a browser studio. AGPL-3.0.
 
 - **[claude-code-router](https://github.com/musistudio/claude-code-router)** `⭐ 38.6k` — Use Claude Code as a foundation while routing to alternative providers/endpoints.
