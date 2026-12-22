@@ -795,6 +795,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Dev Agent Autopilot](https://github.com/iammurtaza53/dev-agent-autopilot)** `⭐ 0` — One-command task-to-PR loop over your existing `claude`, `codex` and `gh` logins: Codex plans read-only, Claude Code implements in a background session and runs your checks, native `codex review` reviews under a git-diff-based round budget, then Claude opens the PR, fixes task-related CI failures and stops before merge. Its LeanLoop layer keeps agent context small with hash-verified context capsules, delta resume and quiet check logs. Node.js, MIT.
 
+- **[Ensemble](https://github.com/denorath-sys/ensemble)** `⭐ 0` — Desktop app that runs Claude Code, Codex, Antigravity, OpenCode, and local models (LM Studio, Ollama) as one team, each with its own sign-in: a manager agent splits up a request, agents work in separate git worktrees and hand tasks on, and every merged step is a checkpoint. macOS, Windows, and Linux; early unsigned release. GPL-3.0.
+
 - **[Wayari](https://wayari.com/)** — Local CLI and MCP orchestrator for Claude Code and Codex, running coding agents in isolated git worktrees and handing back a pull request after checks and independent review. Closed source; paid with a seven-day trial.
 
 ### Agent infrastructure
