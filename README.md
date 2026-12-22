@@ -783,6 +783,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[baya-cli](https://github.com/dephelion/baya-cli)** `⭐ 5` — One command turns a plain-text task list (Markdown, `TODO.txt`, YAML) into an LLM-planned DAG and runs it across the coding-agent CLIs you already have (`codex`, `claude`, `copilot`, `opencode`, etc.) — parallel, model-per-task, with context handoff and checkpoint/resume. No API keys. MIT.
 
+- **[i247](https://github.com/maddevsio/i247)** `⭐ 5` — CLI and software-factory harness inside an agent development environment (T3 Code; Orca in pilot): developers set goals, react to blockers, and refine rules and process; the factory breaks goals into tasks and assigns coding agents (Claude, Codex, OpenCode, Kimi) to read and write code and run commands, then delivers after an independent reviewer approves with GitHub issues and PRs as its ledger, while the `i247` CLI validates transitions and publishes evidence. MIT.
+
 - **[workkit](https://github.com/ITW-Creative-Works/workkit)** `⭐ 4` — Claude Code plugin that runs GitHub Issues as the work pipeline: a lead session hands each specced issue to worker subagents for code and tests and a verifier that reviews both blind, and hooks block a commit until the full test suite passes. Source-available (FSL-1.1-MIT).
 
 - **[DevPilot](https://github.com/geastham/devpilot)** `⭐ 2` — Fleet cockpit for Claude Code: a wave planner with critical-path and idle-runway warnings, plus a `session-runner` CLI that spawns and supervises real `claude -p` sessions across several repos at once. TypeScript, MIT.
