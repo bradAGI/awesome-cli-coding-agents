@@ -627,6 +627,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[clisweave](https://github.com/uhuntu/clisweave)** `⭐ 0` — Tiny, dependency-free CLI wrapper unifying Claude Code, Codex CLI, and Kimi CLI: normalizes flags across the three tools, plus a cross-tool numbered session list, resume-by-row-number, and an LLM-judged topic search that finds relevant past sessions by content, not just exact keyword match. Single Python package, no daemon. MIT.
 
+- **[Tabline](https://github.com/tabline-dev/tabline)** `⭐ 0` — Local web workbench for many Claude Code sessions across projects, each running in tmux next to its task's plan of steps, notes and files, edited by both Claude and the user and kept after the sessions end. Through hooks and a skill, Claude checks off steps, links to them in replies, asks its questions on the card and shares files that open in the board; steps go from the plan to the session. Each session shows whether it is working, waiting for an answer or done, and sessions started with plain `claude` get a card too. Remote access via a self-hosted relay, a Telegram bot per session, voice input and a mobile layout. Runs on 127.0.0.1 with no account; Linux, macOS and WSL 2, Node 24.
+
 - **[PATAPIM](https://patapim.ai)** — Terminal IDE with a 9-terminal grid for running multiple CLI coding agents simultaneously; features AI state detection, built-in Whisper voice dictation, LAN remote access, and an embedded MCP browser. Built with Electron and node-pty. Freemium.
 
 - **[Bwee](https://bwee.app)** — Desktop app for CLI coding agents where users build their own views (BYOUI) — custom tools and dashboards that live alongside the terminal. Persistent sessions and task management. macOS.
