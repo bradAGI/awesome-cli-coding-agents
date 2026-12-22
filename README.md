@@ -857,6 +857,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[OpenQodex](https://github.com/openqodex/openqodex)** `⭐ 1.7k` — Code review CLI for coding agents: `openqodex review` starts a separate reviewer process that checks the change the agent wrote, runs 22 built-in scanners, and can gate `git push` on the verdict. Also builds a code graph that agents query for callers and impact. Works with Claude Code, Codex, Cursor, and Cline. TypeScript, Apache-2.0.
 
+- **[ConnectOnion](https://github.com/openonion/connectonion)** `⭐ 1.6k` — Agent CLI harness (`co`) that lets coding agents reach Gmail, Outlook, chat apps, a logged-in browser, and files from the shell, so tool use stays in ordinary commands instead of a separate MCP server. Apache-2.0.
+
 - **[OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)** `⭐ 1.2k` — Records a coding-agent run and replays it offline with the network off, or forks it from any checkpoint onto a different model. Capture sits below the harness — shell exit codes, per-turn file changes and MCP calls land on the same timeline as the model traffic — so it also records agents with no base URL to change, via TLS interception on a host allowlist.
 
 - **[numbat](https://github.com/perplexityai/numbat)** `⭐ 1.2k` `[Perplexity]` — Endpoint visibility into AI coding agent activity. Local hooks, generated plugins, and OTLP logs feed a CEL rule engine for on-device detection, opt-in pre-action blocking, and forensic reconstruction from on-disk session artifacts. Single Go binary; covers Claude Code, Codex, Gemini CLI, Cursor, Copilot CLI, OpenCode, OpenClaw, Crush, Goose, and 15+ more. Apache-2.0.
