@@ -211,6 +211,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Autopilot](https://github.com/directionally-local/autopilot)** `⭐ 223` — Terminal coding agent and SDK, bring your own key for 25+ providers or a local model through Ollama or LM Studio. Can fan subagents out into separate Hotcell sandboxes so several tasks run in parallel without touching your machine. TypeScript, MIT.
 
+- **[LocalCode](https://github.com/mjwsolo/localcode)** `⭐ 219` — Terminal coding agent for Apple Silicon Macs with its own llama.cpp server: picks and sizes an open model for your memory, runs commands in the macOS Seatbelt sandbox, and needs no API key. Built on OpenCode; also an MCP server for other agents. Apache-2.0.
+
 - **[VibePod](https://github.com/VibePod/vibepod-cli)** `⭐ 208` — Unified CLI for running AI coding agents in isolated Docker containers; zero-config setup, local metrics, HTTP traffic tracking, and an analytics dashboard for side-by-side comparison.
 
 - **[nori-cli](https://github.com/tilework-tech/nori-cli)** `⭐ 200` — Multi-provider CLI built on Codex CLI; switch between Claude, Gemini, and Codex from the same native terminal.
