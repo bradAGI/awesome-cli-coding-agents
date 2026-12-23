@@ -783,6 +783,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[baya-cli](https://github.com/dephelion/baya-cli)** `⭐ 5` — One command turns a plain-text task list (Markdown, `TODO.txt`, YAML) into an LLM-planned DAG and runs it across the coding-agent CLIs you already have (`codex`, `claude`, `copilot`, `opencode`, etc.) — parallel, model-per-task, with context handoff and checkpoint/resume. No API keys. MIT.
 
+- **[swarmloop](https://github.com/swarmloop/swarmloop)** `⭐ 5` — Self-hosted server that works through a backlog or Jira tickets for days with Claude Code, Codex, or Cursor, each agent in its own container. Plain code decides the order of steps, and every change passes your checks, three reviewers, and your CI before it merges. TypeScript, Apache-2.0.
+
 - **[workkit](https://github.com/ITW-Creative-Works/workkit)** `⭐ 4` — Claude Code plugin that runs GitHub Issues as the work pipeline: a lead session hands each specced issue to worker subagents for code and tests and a verifier that reviews both blind, and hooks block a commit until the full test suite passes. Source-available (FSL-1.1-MIT).
 
 - **[DevPilot](https://github.com/geastham/devpilot)** `⭐ 2` — Fleet cockpit for Claude Code: a wave planner with critical-path and idle-runway warnings, plus a `session-runner` CLI that spawns and supervises real `claude -p` sessions across several repos at once. TypeScript, MIT.
