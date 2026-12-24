@@ -469,6 +469,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[ReevesAgents](https://github.com/mertkayacs/reevesagents)** `⭐ 412` — Local workspace that runs coding CLIs (Claude Code, Codex, OpenCode, Hermes, Kimi, DeepSeek, Qwen, Pi, Aider, and more) side by side in tmux, driven from a TUI, a loopback Web UI, or a scriptable CLI. An opt-in MCP server (`reevesagents mcp`) lets one agent spawn, read, steer, and stop the others. TypeScript, Apache-2.0.
 
+- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift)** `⭐ 409` — Self-hosted runner for background agent sessions: each task runs as a real Claude Code, Codex or Antigravity session (or another model) on your own computer or server, and after every stop an orchestrator decides whether to continue, answer the agent itself, or ask you with a card in one inbox on web, desktop (macOS/Windows/Linux) and phone apps. Logins come from your password manager without the agent seeing the secret. TypeScript, MIT.
+
 - **[Calyx](https://github.com/yuuichieguchi/Calyx)** `⭐ 376` — Native macOS terminal built on libghostty for supervising coding agents in parallel: one approval inbox for Claude Code and Codex permission prompts and Grok and pi tool calls, a working/blocked/idle/done sidebar, in-terminal diff review, and MCP tools for agents. Swift, MIT.
 
 - **[agentglass](https://github.com/SirAllap/agentglass)** `⭐ 351` — Linux desktop app that puts Claude Code, Codex, Gemini CLI, and OpenCode sessions on one screen: live cost, tokens, and tool calls; dangerous tool calls are held until you approve. tmux terminal tabs, a built-in browser agents drive through a CLI and MCP server, an Android companion app, and sandboxed plugins. MIT.
