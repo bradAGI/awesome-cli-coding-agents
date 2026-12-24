@@ -359,6 +359,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[FetchCoder](https://github.com/fetchai/fetchcoder-releases)** `⭐ 2` `[Fetch.ai]` — Terminal coding agent powered by ASI1, with interactive TUI, CLI, and API server modes plus MCP integration.
 
+- **[Mr. Code](https://github.com/CULTUREYES-stack/mr-code)** `⭐ 0` `[CULTUREYES]` — Terminal coding agent that sends one approved plan to every model on every turn and closes a task only when its check passes; hosted models or local ones through Ollama. Source-available (PolyForm Noncommercial).
+
 - **[Amp](https://sourcegraph.com/amp)** `[Sourcegraph]` — Sourcegraph's AI coding agent with a CLI for implementing tasks across real codebases.
 
 - **[Junie CLI](https://junie.jetbrains.com)** `[JetBrains]` — JetBrains' LLM-agnostic CLI coding agent (EAP); supports GPT-5, Claude, Gemini, Grok with plan mode and CI/CD headless usage.
