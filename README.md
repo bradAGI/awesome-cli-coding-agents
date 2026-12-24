@@ -36,6 +36,8 @@ A CLI coding agent is an AI-powered tool that runs in your terminal and can auto
 - [Contributing](#contributing)
 
 ---
+- **[CrewBee](https://github.com/CrewBeeLab/CrewBee)** `⭐ 25` — Agent Team definition and task execution system (`npx crewbee`, OpenCode 1.x & 2.x): defines multi-agent collaboration topologies as reusable 4-file Team assets with partial overrides, running isolated agent contexts in parallel across exploration, research, build, and multi-angle independent review to trade tokens for higher project quality. TypeScript, MIT.
+
 
 ## Terminal-native coding agents
 
