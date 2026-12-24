@@ -617,6 +617,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Agent CLI Menu](https://github.com/roypadina/AgentCliMenu)** `⭐ 3` — macOS TUI and menu-bar app to start or resume Claude Code and Codex sessions; frecency project launcher plus full-transcript fuzzy search across past sessions, with a working-directory confidence gate. MIT.
 
+- **[EdgeDock](https://github.com/z5396120-maker/edgedock)** `⭐ 3` — macOS screen-edge rail for Claude Code, Codex and Antigravity sessions you run in their own apps: shows which are working, done or waiting for you, lets you allow or deny Claude Code and Codex requests, tracks quotas, and lets one session hand work to the other vendors' agents. Includes an MCP server. Apple silicon. Rust and Swift, MIT.
+
 - **[tring](https://github.com/matogen/tring.chat)** `⭐ 2` — Browser-based terminal deck that runs up to 16 Claude Code, other agent, or plain shell sessions per project from a local Node daemon; one session fills the center of the screen while the rest render as live thumbnails, and a tile turns green when its session finishes and is waiting for input (quiet output, OSC 133 prompt, bell, or a Claude Code Stop hook). Ctrl+Space then a digit jumps to a fixed slot. npm `tring-chat`. MIT.
 
 - **[Peekumi](https://github.com/tee-jagz/peekumi)** `⭐ 2` — Mobile-first interface for reviewing agent implementations from repository level down to code, with support for Codex and Claude Code. A self-hosted server sends your instructions to the agents as tasks in separate Git worktrees, and you review, approve and merge their changes from a phone. Rust, Apache-2.0.
