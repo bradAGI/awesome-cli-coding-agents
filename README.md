@@ -377,6 +377,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 ---
 
+[SeedAgent](https://github.com/DemePS/CodeAgent) ⭐ 70 — Python coding-and-document agent (`pip install seedagent`): terminal + library, 47 built-in tools (files, Excel/PDF, web, mail, skills), MCP, memory, retries, and human-in-the-loop approvals _before_ every change. Works with Claude, DeepSeek, and Azure AI Foundry; built to be embeddable in your own product. MIT.
+
 ## Harnesses & orchestration
 
 ### Session managers & parallel runners
