@@ -687,6 +687,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS)** `⭐ 1.4k` — Agent OS for Claude Code, Codex, and Cursor (formerly Hephaestus) with a meta-agent builder, A2A Hub routing, local ontology, and memory/security gates; core is Apache-2.0 with a hosted cloud offering.
 
+- **[CCCC](https://github.com/ChesterRa/cccc)** `⭐ 1.4k` — Local-first group chat where coding agents share one Group on a single daemon: Claude Code, Codex, Pi, and OpenCode sessions you already run, or runtimes CCCC manages, split work and review each other with an append-only ledger, delivered/read/replied tracking, a Waiting queue for human decisions, and Telegram/Slack/Discord bridges. Web UI, CLI, and MCP tools. Apache-2.0.
+
 - **[Bernstein](https://github.com/chernistry/bernstein)** `⭐ 1.2k` — Deterministic Python orchestrator — spawns parallel AI coding agents (Claude Code, Codex CLI, Gemini CLI), verifies with tests, auto-commits.
 
 - **[Loki Mode](https://github.com/asklokesh/loki-mode)** `⭐ 1.1k` — Spec-to-product autonomous loop with a built-in verification gate: a reason/act/reflect/verify closure plus a blind-review completion council that can veto "done", so it will not mark work complete until the evidence passes. Brownfield healing (`loki heal`), local-first BYO-keys, 26-tool MCP server, reads AGENTS.md. Source-available (BUSL-1.1).
