@@ -1119,6 +1119,10 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 ---
 
+- **[Tbench Redbox](https://github.com/Tbench-AI/redbox)** `⭐ 4` — Zero-dependency Apache-2.0 CLI and bidirectional stdio JSON-RPC firewall (`redbox proxy`) that pins MCP tool schemas in `redbox.lock` to stop Turn-2 rug pulls, audits repo/`.mcp.json` configs with SARIF 2.1.0 output, and benchmarks coding-agent containment across 8 OWASP ASI vectors.
+
+- **[Tbench RelayBench](https://github.com/Tbench-AI/relaybench)** `⭐ 3` — Zero-dependency Apache-2.0 CLI and multi-stage coding handoff benchmark: lints and scores `HANDOFF.md` notes against live repo paths, verifies formal handoff contracts, routes 45 frontier and open-weight models under strict budgets, and grades cross-shift retention in `--network none` Docker suites.
+
 ## Contributing
 
 PRs welcome! To add an entry, please ensure it meets these criteria:
