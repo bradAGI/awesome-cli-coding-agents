@@ -1108,6 +1108,7 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 - **[CodeVetter](https://github.com/Codevetter/codevetter)** `⭐ 1` — Execution-backed verification for AI-written changes: proves a change satisfies its requested task by running the evidence checks locally and recording inspectable, source-bound receipts. macOS app, CLI, read-only MCP. MIT.
 
 - **[Nanotea](https://github.com/gileshall/nanotea)** `⭐ 1` — Self-hosted messaging app where Claude Code, Codex, Gemini CLI and other MCP harnesses report and ask over MCP and you answer by typing, tapping or recording, so you can direct many coding-agent sessions without living in their terminals. Replies reach each agent at its next tool call. Python, MIT.
+- **[vars](https://github.com/helpvarsai-alt/vars)** `⭐ 1` — Local safety guard for AI coding agents: snapshots the working tree, enforces a spend or time cap, restores files with undo, and scrubs secrets from logs. Rust, MIT.
 
 - **[claude-northstar](https://github.com/Nisarg38/claude-northstar)** `⭐ 0` — Transforms CLI agents from task executors into autonomous project partners.
 
