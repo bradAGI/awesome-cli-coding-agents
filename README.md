@@ -433,6 +433,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[mux](https://github.com/coder/mux)** `⭐ 2.1k` — Desktop application for isolated, parallel agentic development.
 
+- **[Lody](https://github.com/LodyAI/Lody)** `⭐ 2.1k` — Open-source local-first workspace and `lody` CLI for running Claude Code, Codex, Antigravity, OpenCode, and other ACP coding agents in parallel Git worktrees across macOS, Windows, Linux, iOS, Android, and web, with live team session sharing and MCP support. Apache-2.0.
+
 - **[CLI Agent Orchestrator (CAO)](https://github.com/awslabs/cli-agent-orchestrator)** `⭐ 2k` — AWS's hierarchical multi-agent orchestration via tmux with intelligent task delegation patterns.
 
 - **[jean](https://github.com/coollabsio/jean)** `⭐ 1.5k` — Administer multiple projects, worktrees, and sessions with Claude CLI.
