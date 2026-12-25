@@ -1117,6 +1117,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[vars](https://github.com/helpvarsai-alt/vars)** `⭐ 1` — Local guard for Claude Code and Codex: snapshots project files before an agent edits them, caps agent spend, undoes changes, and scrubs secrets. One static Rust binary (~1.6 MB) with zero runtime dependencies; restores 20,000 files (81.9 MB) in 8.81 s. MIT.
+
 ---
 
 ## Contributing
