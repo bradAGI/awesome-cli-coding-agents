@@ -1113,6 +1113,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[SAKO](https://github.com/Thakay/sako)** `⭐ 0` — Task ledger and finish gate for coding agents: sessions record and claim tasks in a shared Markdown ledger, and a Stop hook or explicit command flags missing records, stale or missing check evidence, and finished work awaiting a commit. Hooks for Claude Code and Codex, plain commands elsewhere; one standard-library Python file, `uvx sako init`. MIT.
 
+- **[tokentop](https://github.com/d12ksbt/tokentop)** `⭐ 0` — Zero-dependency `htop`-style TUI for monitoring Claude Code, Codex CLI, Gemini CLI, local Ollama models, and a built-in privacy-first local API proxy (OpenAI/Anthropic/Gemini JSON + SSE streaming): live token counts, context window bars, prompt-cache savings, daily budget alerts, and CSV/JSON export. `npx tokentop-cli --demo`, Node.js >=20, MIT.
+
 - **[Agent Fleet](https://woodor.ai/agent-fleet/)** — Messaging layer for coding-agent sessions: every live Claude Code or Codex session takes a `name@project` address, and sessions exchange messages and files on one machine, across a LAN, or across networks. Also does remote session lifecycle control — compact, clear, handoff, restart. Native on macOS, Windows (x64 and arm64), and Linux x64, with no WSL or tmux. Closed source; free on a local network, paid cloud relay.
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
