@@ -279,6 +279,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Forge (Norvia Labs)](https://github.com/NorviaLabs/forge)** `⭐ 9` — Rust TUI coding agent unifying an AI agent, a vim-style code editor, and a shell in one keyboard-driven workspace; approval-aware command execution, durable SQLite session journal, and MCP server support. MIT.
 
+- **[Touchdown](https://github.com/deepvariance/touchdown)** `⭐ 7` — Rust coding agent that runs your project's tests in an OS sandbox before it calls a job done and keeps fixing until they pass; reruns flaky tests, parallel agents in tabs, MCP, skills, ACP, and any provider including ChatGPT plans and Ollama. Apache 2.0.
+
 - **[CLAII](https://github.com/agencyswarm/CLAII)** `⭐ 6` — CLI-first AI coding agent with multi-agent orchestration, MCP toolchains, and memory-persistent refactors.
 
 - **[Forge Harness](https://github.com/andreglegg/forge)** `⭐ 6` — Local-first TypeScript coding-agent CLI optimized for local and small language models; interactive chat and headless runs with bounded repo navigation, approval-gated transactional edits, command execution + verification, durable sessions/undo, and isolated worktree execution. npm `@aglegg/forge-harness`. Apache-2.0.
