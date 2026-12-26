@@ -797,6 +797,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Wayari](https://wayari.com/)** — Local CLI and MCP orchestrator for Claude Code and Codex, running coding agents in isolated git worktrees and handing back a pull request after checks and independent review. Closed source; paid with a seven-day trial.
 
+- **[Founden](https://founden.ai/desktop)** `[Founden]` - Local Mac autonomous build harness and CLI/MCP workspace ([plugin](https://github.com/founden-bot/founden-claude-plugin)) that runs Claude Code or OpenAI Codex on your own AI plan with auth, Postgres, Stripe checkout, and custom-domain email wired in.
+
 ### Agent infrastructure
 
 Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by GitHub stars.
