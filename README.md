@@ -855,6 +855,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[deja-vu](https://github.com/vshulcz/deja-vu)** `⭐ 2k` — Local memory and session search over the transcripts 47 coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, OpenClaw, Hermes, Pi, Aider and more) already write to disk, including sessions from before it was installed. Serves cross-agent recall, line-level file blame, and deleted-session recovery over a terminal UI, CLI, MCP server, and hooks with zero LLM calls and automatic credential redaction. Single Go binary; MIT.
 
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** `⭐ 2` — Shared MCP rooms, per-session identity bindings, and `@mention` wakes connecting CLI coding agents (Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Qoder, DSH) via headless CLI-resume, `agentschat-mcp` stdio setup, and WebSocket/SSE relay. Apache-2.0.
+
 - **[OpenQodex](https://github.com/openqodex/openqodex)** `⭐ 1.7k` — Code review CLI for coding agents: `openqodex review` starts a separate reviewer process that checks the change the agent wrote, runs 22 built-in scanners, and can gate `git push` on the verdict. Also builds a code graph that agents query for callers and impact. Works with Claude Code, Codex, Cursor, and Cline. TypeScript, Apache-2.0.
 
 - **[OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)** `⭐ 1.2k` — Records a coding-agent run and replays it offline with the network off, or forks it from any checkpoint onto a different model. Capture sits below the harness — shell exit codes, per-turn file changes and MCP calls land on the same timeline as the model traffic — so it also records agents with no base URL to change, via TLS interception on a host allowlist.
