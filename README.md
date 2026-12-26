@@ -653,6 +653,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[NotchCall](https://dix0x1.pages.dev/notchcall)** — Native macOS companion for Claude Code, Codex, and OpenCode sessions in any terminal or editor: the notch (or a pill at any screen edge) shows which one is working, waiting, or done, and lets you read the command or diff and approve, deny, answer, or reply from whatever app you are in. Also tracks 5-hour and weekly limits. Runs locally, no account. Swift, macOS 14+. Closed source; $14.99 one-time, 7-day trial.
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
