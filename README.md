@@ -713,6 +713,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[outsourcerer](https://github.com/alexgreensh/outsourcerer)** `⭐ 227` — Delegates coding grunt-work to the cheapest harness or model you already pay for while your main session stays the orchestrator, carrying your skills, plugins, and MCP servers onto whichever engine runs the job. Works across Claude Code, Codex, Cursor, Droid, Hermes, and Cline. Source-available (PolyForm Noncommercial).
 
+- **[Plex AI](https://github.com/pnetcloud/plex-ai)** `⭐ 187` — Coordinates specialist coding agents with role-specific model profiles and validated task handoffs. MIT.
+
 - **[LoopTroop](https://github.com/looptroop-ai/LoopTroop)** `⭐ 186` — Local, open-source GUI orchestrator for AI coding agents. An LLM Council plans, atomic "beads" execute in isolated git worktrees, and a "Ralph Loop" retries failures with fresh context to fight context rot. Built on OpenCode. MIT.
 
 - **[ORCH](https://github.com/oxgeneral/ORCH)** `⭐ 185` — CLI orchestrator that manages Claude Code, Codex, and Cursor as a typed task queue with state machine (todo→in_progress→review→done), auto-retry, inter-agent messaging, and TUI dashboard.
