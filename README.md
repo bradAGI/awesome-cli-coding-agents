@@ -307,6 +307,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[agentty](https://github.com/1ay1/agentty)** `⭐ 0` — Native C++26 terminal coding agent and drop-in claude-code alternative; single ~13.6 MB static binary with sub-millisecond cold start and zero runtime deps (no Node/Python/Electron). Sandboxed by default (Bubblewrap/`sandbox-exec`), model-agnostic (Claude, OpenAI, Groq, OpenRouter, Together, Cerebras, local Ollama), runs inside Zed over ACP, and drives air-gapped hosts over SSH. Linux/macOS/Windows/Termux. MIT.
 
+- **[code-runner](https://github.com/yu444/code-runner)** `⭐ 0` — Small Python coding agent for your own OpenAI-compatible key; in chat it shows diffs and asks before edits or shell commands (tests run without asking; its one-shot `run` mode does not ask). MIT, tested on Windows only.
+
 ### OpenClaw ecosystem
 
 Projects built on, forked from, or inspired by [OpenClaw](https://github.com/openclaw/openclaw) — the open-source personal AI assistant. Sorted by GitHub stars.
