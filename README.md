@@ -1109,6 +1109,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Nanotea](https://github.com/gileshall/nanotea)** `⭐ 1` — Self-hosted messaging app where Claude Code, Codex, Gemini CLI and other MCP harnesses report and ask over MCP and you answer by typing, tapping or recording, so you can direct many coding-agent sessions without living in their terminals. Replies reach each agent at its next tool call. Python, MIT.
 
+- **[Context Workspace](https://github.com/anshul-verma-creator/global-context-workspace)** `⭐ 1` — Shared memory and file reservations for coding agents on one computer: each file is reserved for the agent that is changing it, and all of them see the same tasks, plans, decisions and unfinished work. Hooks check edits in Claude Code, VS Code (Copilot), OpenCode and Antigravity; Cursor and Codex share the memory and reserve files themselves. `context` CLI, MCP server and a live view in the browser; npm `context-workspace`. TypeScript, MIT.
+
 - **[claude-northstar](https://github.com/Nisarg38/claude-northstar)** `⭐ 0` — Transforms CLI agents from task executors into autonomous project partners.
 
 - **[SAKO](https://github.com/Thakay/sako)** `⭐ 0` — Task ledger and finish gate for coding agents: sessions record and claim tasks in a shared Markdown ledger, and a Stop hook or explicit command flags missing records, stale or missing check evidence, and finished work awaiting a commit. Hooks for Claude Code and Codex, plain commands elsewhere; one standard-library Python file, `uvx sako init`. MIT.
