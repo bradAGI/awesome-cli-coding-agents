@@ -539,6 +539,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Caprock](https://github.com/dspv/caprock)** `⭐ 68` — Desktop app (macOS, Windows, Linux) that runs Claude Code, Codex, OpenCode and Gemini CLI in tabs and split panes across projects and worktrees. Picks up sessions started in your own terminal, shows token cost per repository, live Claude and Codex plan limits, loop alerts and history kept past Claude Code's 30-day cleanup; a paired phone answers prompts over your Wi-Fi or Tailscale. Local-only, no account, no telemetry. Apache-2.0.
 
+- **[Orchbee](https://github.com/i-need-token/orchbee)** `⭐ 68` — Runs Claude Code, Codex, Antigravity CLI and other agent CLIs side by side in Sessions that a desktop app, a TUI and a CLI share. Agents can start and direct each other, and keep running when the window closes. Rust, MIT.
+
 - **[run-kit](https://github.com/sahil87/run-kit)** `⭐ 64` — Remote, phone-first web console for tmux: spawn and watch coding agents in parallel git worktrees, agent-agnostic and no database, with push notifications and local-port proxying to your browser. Go, MIT.
 
 - **[Podium ADE](https://github.com/madeinorbit/podium)** `⭐ 60` — Open-source agent development environment with a shared task system that Claude Code, Codex, Grok, OpenCode, and Cursor agents operate themselves, delegating to and messaging each other while you follow progress and redirect the work. Desktop (Tauri), web, and CLI; local or on a VPS. Apache-2.0.
