@@ -425,6 +425,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Agent Teams AI](https://github.com/777genius/agent-teams-ai)** `⭐ 2.8k` — Cross-platform desktop control plane with integrated terminals and a Kanban board for autonomous coding-agent teams; agents coordinate, message each other, and review work across Codex, Claude Code, OpenCode, Cursor, Grok, GitHub Copilot, Kiro, Z.AI, MiniMax, Kimi, and 75+ model providers. AGPL-3.0.
 
+- **[CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)** `⭐ 2.7k` — Native Rust client (zero Electron) for OpenCode V2 across Windows, macOS, Linux, Web, Android, and iOS: parallel sessions across multiple projects and Git worktrees, recurring autonomous Missions, built-in file/diff/web preview, and encrypted Remote Control from a phone without open ports or a VPN. 11 languages. Rust, MIT.
+
 - **[supacode](https://github.com/supabitapp/supacode)** `⭐ 2.4k` — Native macOS coding agent orchestrator.
 
 - **[Cate](https://github.com/0-AI-UG/cate)** `⭐ 2.3k` — Desktop app that runs terminals, Claude Code agent panels, editors, and browsers on an infinite zoomable canvas; multiple agent sessions sit side by side and panels can dock into tabs or detach into separate windows. Built with Electron and node-pty. MIT.
