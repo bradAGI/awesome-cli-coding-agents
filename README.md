@@ -1063,6 +1063,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[context-bridge](https://github.com/serdardb/context-bridge)** `⭐ 6` — Hands a live coding session from one CLI agent to another without losing the thread: each agent keeps its own native session and the bridge transfers only the delta the next one is missing, via `/bridge codex` inside Claude Code or `$bridge claude` elsewhere. Covers Claude Code, Codex, Grok, Antigravity, and OpenCode; no API keys — it drives the subscription-authenticated CLIs already installed. Node, npm `@serdardb/context-bridge`, MIT.
 
+- **[keelboard](https://github.com/innovestrum/keelboard)** `⭐ 6` — Small board on your own computer where your coding agents ask and you decide: the questions of all your Claude Code sessions wait on one local page, you answer there or in the chat, and the agent goes on. Claude Code plugin, `keelboard` CLI and stdio MCP server; macOS and Linux. Rust, MIT.
+
 - **[OSOP](https://github.com/Archie0125/osop-agent-rules)** `⭐ 5` — Universal workflow logging protocol for CLI coding agents; produces `.osop` workflow definitions and `.osoplog.yaml` execution records. Supports Claude Code, Codex, Cursor, Windsurf, Aider, Cline, Roo Code, Devin, and OpenClaw. Includes a [visual editor](https://osop-editor.vercel.app) and [spec](https://github.com/Archie0125/osop-spec).
 
 - **[yoink](https://github.com/MajidRaimi/yoink)** `⭐ 5` — Switches Claude Code, Codex, Kimi Code, Gemini and Copilot subscription logins, and writes one API-key provider (OpenAI, OpenRouter, DeepSeek, Ollama or any compatible endpoint) into the config files of 13 harnesses including pi, opencode, codex, Qwen Code and Droid. MIT.
