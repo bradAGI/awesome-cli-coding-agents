@@ -1089,6 +1089,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[distro-rig-vps](https://github.com/shafir-info/distro-rig-vps)** `⭐ 2` — Disposable real-boot Linux VMs for coding agents that need guest root, without host sudo/KVM/libvirt access. Deny-by-default egress and clean recreate. GPL-3.0.
 
+- **[Mnemosyne](https://github.com/malkafen/mnemosyne)** `⭐ 2` — CLI for running tests in disposable Linux VMs on your own KVM host. The `sandbox agent` command on `main` runs Codex or Claude Code inside a guest and streams the result.
+
 - **[stratless](https://github.com/stratless-ai/stratless)** `⭐ 2` — Derives Claude Code and Codex skills from your own session history: clusters recurring moments locally, has your own assistant name them, and cites the evidence count behind every proposed skill before installing to `~/.claude/skills`. Zero runtime dependencies, nothing leaves the machine. npm `stratless`, TypeScript. MIT.
 
 - **[saver-audit](https://github.com/VladUZH/saver-audit)** `⭐ 2` — Offline cost audit for Claude Code and Codex session logs: prices tokens with prompt-cache reads and writes, then replays recorded tool output through the token savers installed locally (rtk, headroom, lean-ctx, token-saver, caveman) to show what each would cut. Each saver result is labeled replayed, modeled or upper bound. `npx saver-audit`. MIT.
