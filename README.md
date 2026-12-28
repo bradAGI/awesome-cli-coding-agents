@@ -663,6 +663,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Symphony](https://github.com/openai/symphony)** `⭐ 28.7k` `[OpenAI]` — Turns tracker issues into isolated autonomous implementation runs: polls Linear, GitHub Issues, Jira, Asana, or GitLab, creates a workspace per issue, launches Codex in App Server mode, and keeps it working until the task lands with proof of work (CI status, PR review, walkthrough video). Ships as a spec plus an Elixir reference implementation with an escript CLI. Apache-2.0.
 
+- **[swarm-it](https://github.com/B1lli/swarm-it)** `⭐ 2` - Pure Python 3.9+ stdlib CLI and 1.7 KB Agent Skill for scheduling parallel Codex CLI, Gemini CLI, and Claude Code tasks on real backlogs with disjoint write-scope locking, separate CPU/RAM and disk headroom checks, gentle 0.8x 429 backoff, 50m prompt-cache polling clamp, and a 0-token offline evaluator. MIT.
+
 - **[gastown](https://github.com/steveyegge/gastown)** `⭐ 19.2k` — Multi-agent orchestration with persistent work tracking.
 
 - **[Omnigent](https://github.com/omnigent-ai/omnigent)** `⭐ 12k` `[Databricks]` — Meta-harness giving one orchestration layer over Claude Code, Codex, Cursor, OpenCode, Hermes, Kiro, and Pi: mix harnesses inside a single session, wrap each agent terminal in a bwrap/seatbelt or cloud sandbox, and enforce approval, spend, and tool policies. YAML-defined agents include a tech-lead orchestrator that delegates to coding sub-agents in parallel git worktrees. Apache-2.0.
