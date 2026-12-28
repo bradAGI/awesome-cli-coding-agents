@@ -263,6 +263,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Hazzel](https://github.com/mukundzha/hazzel)** `⭐ 32` — Approval-first Python coding agent where lookup-shaped asks ("find all *.py files") are answered locally with no model round trip, and `/usage`/`/budget` report provider-billed dollars rather than estimates. Every write is a diff you approve, and `/undo` reverts only the agent's hunks while keeping edits you made afterwards. ~10k lines readable end to end, 8 bring-your-own-key providers including Ollama, MCP client, Apache-2.0.
 
+- **[Dial](https://github.com/KiidxAtlas/dial)** `⭐ 25` — Rust terminal coding agent ([dial.rootatlas.dev](https://dial.rootatlas.dev)) that checkpoints its edits for per-file keep or revert and shows the test commands and results behind a change. Runs local models (MLX, llama.cpp, Ollama, LM Studio) or hosted ones; optional desktop app. MIT.
+
 - **[Vis](https://github.com/Blockether/vis)** `⭐ 24` — Coding agent that you adapt to your tools and measure on your own tasks: a folder of tasks and a score. The model works in a Python sandbox, folds its own context and gets project tools from extensions. Same sessions in terminal, browser, desktop and phone. Apache-2.0.
 
 - **[opencode-rust](https://github.com/vakandi/opencode-rust)** `⭐ 23` — Independent Rust reimplementation of OpenCode, not affiliated with the OpenCode team: CLI, TUI and HTTP server for local AI agents across 21 crates, no Docker required. npm `opencode-rust`, or `brew install vakandi/tap/opencode-rust` for the `opr` binary. MIT.
