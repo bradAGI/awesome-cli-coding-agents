@@ -261,6 +261,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[Nausicaa](https://github.com/jackispm/nausicaa-harness)** `⭐ 35` — TypeScript CLI/runtime for general-purpose agent tasks with addressable Lanes, an optional Teto observer lane, durable Run ledgers, daemon/worker lifecycle, and cross-Run A2A. npm `nausicaa-harness`, MIT.
 
+- **[Praxi-Bot](https://github.com/emreocell/Praxi-Bot)** `⭐ 32` — Local-first, open-source AI agent platform built with Rust and Tauri, used from a desktop app, the `bot` command line or Telegram; bots can read and edit files and run commands, and actions that change something ask for approval first.
+
 - **[Hazzel](https://github.com/mukundzha/hazzel)** `⭐ 32` — Approval-first Python coding agent where lookup-shaped asks ("find all *.py files") are answered locally with no model round trip, and `/usage`/`/budget` report provider-billed dollars rather than estimates. Every write is a diff you approve, and `/undo` reverts only the agent's hunks while keeping edits you made afterwards. ~10k lines readable end to end, 8 bring-your-own-key providers including Ollama, MCP client, Apache-2.0.
 
 - **[opencode-rust](https://github.com/vakandi/opencode-rust)** `⭐ 25` — Independent Rust reimplementation of OpenCode, not affiliated with the OpenCode team: CLI, TUI and HTTP server for local AI agents across 21 crates, no Docker required. npm `opencode-rust`, or `brew install vakandi/tap/opencode-rust` for the `opr` binary. MIT.
