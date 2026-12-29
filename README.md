@@ -1099,6 +1099,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[isitdone](https://github.com/raimondasl/isitdone)** `⭐ 2` — Stop hook and CLI that blocks a coding agent's "done" until the repo's real test, typecheck and lint commands pass on the exact working tree; scans the diff for weakened tests and leaves a git-bound PASS/FAIL/STALE receipt. One `init` command per host for Claude Code, Codex CLI, Cursor, Gemini CLI, Copilot CLI, Qwen Code, Goose, Droid, Devin, Auggie, OpenCode and Junie, plus an MCP server for agents without hooks. Zero LLM calls, zero dependencies. npm `isitdone`. MIT.
 
+- **[Swarmail](https://github.com/bompus/swarmail)** `⭐ 2` — Mail between coding-agent sessions on one machine or across machines: named agents per repository, a threaded inbox with full-text search, advisory file reservations and wake-on-mail, as an MCP server and CLI. Claude Code, Codex, Cursor, Grok, Antigravity, Devin and OpenCode. One Bun binary with SQLite. MIT.
+
 - **[UACOS](https://github.com/caotiensinh/uacos)** `⭐ 1` — Local-first code intelligence and orchestration toolkit: dependency-graph impact analysis, context compression, patch-scope safety gates, transaction rollback, and a job-based runtime for coding agents. No cloud dependency. Python, MIT.
 
 - **[llm-panel](https://github.com/musharna/llm-panel)** `⭐ 1` — Put one question or diff to several LLM CLIs in parallel (codex, claude, opencode/OpenRouter, ollama); every answer shown in full, an anonymized rebuttal round, cost accounting, a GitHub Action, and a measured miss rate on AACR-Bench. Python, PyPI `llm-panel`. MIT.
