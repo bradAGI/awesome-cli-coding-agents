@@ -1117,6 +1117,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[podway](https://podway.io)** — Always-on cloud computer for Claude Code: the session keeps running in its own pod when your laptop is closed, and you open it from the official Claude desktop, phone or web apps via Remote Control, with a browser terminal as well. Runs the official Claude Code CLI on your own Claude Pro/Max plan (required). Source-available (BSL 1.1); free to start.
 
+- **[TestMu Embody](https://www.testmuai.com/embody/)** `[TestMu AI]` — Agent sandbox that leases real machines to coding agents by the minute: macOS with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phones and real iPhones. The agent looks at the screen, taps, types, installs builds and reads device logs through one hosted MCP server, and runs commands on macOS, Linux and the emulator; `npx @testmuai/embody` adds it to Claude Code, Codex CLI, Gemini CLI, Cursor and VS Code. Closed source; free tier, then usage-based.
+
 ---
 
 ## Contributing
