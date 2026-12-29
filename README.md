@@ -1099,6 +1099,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[isitdone](https://github.com/raimondasl/isitdone)** `⭐ 2` — Stop hook and CLI that blocks a coding agent's "done" until the repo's real test, typecheck and lint commands pass on the exact working tree; scans the diff for weakened tests and leaves a git-bound PASS/FAIL/STALE receipt. One `init` command per host for Claude Code, Codex CLI, Cursor, Gemini CLI, Copilot CLI, Qwen Code, Goose, Droid, Devin, Auggie, OpenCode and Junie, plus an MCP server for agents without hooks. Zero LLM calls, zero dependencies. npm `isitdone`. MIT.
 
+- **[drybag](https://github.com/dry-bag/drybag)** `⭐ 2` — Private layers for coding agents: your hooks, skills, rules, allow rules and notes live in a private overlay repository and are delivered into each project's sessions with nothing tracked in the project. A Claude Code plugin and a Python package with no runtime dependencies (`uv tool install drybag`). Pre-1.0. MIT.
+
 - **[UACOS](https://github.com/caotiensinh/uacos)** `⭐ 1` — Local-first code intelligence and orchestration toolkit: dependency-graph impact analysis, context compression, patch-scope safety gates, transaction rollback, and a job-based runtime for coding agents. No cloud dependency. Python, MIT.
 
 - **[llm-panel](https://github.com/musharna/llm-panel)** `⭐ 1` — Put one question or diff to several LLM CLIs in parallel (codex, claude, opencode/OpenRouter, ollama); every answer shown in full, an anonymized rebuttal round, cost accounting, a GitHub Action, and a measured miss rate on AACR-Bench. Python, PyPI `llm-panel`. MIT.
