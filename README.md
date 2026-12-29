@@ -721,6 +721,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[5dive](https://github.com/5dive-ai/5dive)** `⭐ 152` — Run a company of AI coding agents on a server you own: one-command spin-up of named agents (Claude Code, Codex, Grok, and more), cron + heartbeat scheduling, multi-agent orchestration, Telegram control, and a babysit + needs-you triage dashboard. Self-hosted. MIT.
 
+- **[Vespin](https://github.com/ReviewStage/vespin)** `⭐ 150` — A Slack-style workspace and decision inbox (macOS, web, iOS) with a Chief of Staff bot that delegates your work to a team of agents. Claude Code, Codex, Antigravity. Apache-2.0.
+
 - **[Software Factory](https://github.com/agentrail-co/software-factory)** `⭐ 146` — Local CLI for teams running Claude Code, Codex, or Gemini CLI on issues. It tests the changes in a fresh offline container before a reviewer approves the commit. Apache-2.0.
 
 - **[kodo](https://github.com/ikamensh/kodo)** `⭐ 140` — Autonomous multi-agent coding orchestrator that directs Claude Code, Codex, and Gemini CLI through work cycles with independent architect and tester verification. SWE-bench verified.
