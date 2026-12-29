@@ -1085,6 +1085,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[opencode-agent-memory](https://github.com/Ghilteras/opencode-agent-memory)** `⭐ 3` — Persistent, self-editable memory blocks and an optional append-only journal with local semantic search for the OpenCode AI coding agent. npm `@ghilteras/opencode-agent-memory`. TypeScript, MIT.
 
+- **[shuntman](https://github.com/shuntman/shuntman)** `⭐ 3` — Self-hosted GitHub Actions runners for a personal account's private repos on the Macs, Linux machines and Windows PCs (WSL2) you already own, so the CI that agents' pull requests trigger runs locally: one throwaway container per job, no token in the repo, and a fallback to GitHub-hosted runners when no machine is awake. Ships an Agent Skill for setting it up. Go, MIT.
+
 - **[wt](https://github.com/sahil87/wt)** `⭐ 2` — Small Go CLI wrapping `git worktree` with opinionated defaults for the parallel-agent workflow: worktrees as siblings of the main repo, memorable adjective-noun names, and a shell wrapper that makes `cd`-from-a-menu actually work, so each AI session gets its own checkout. MIT.
 
 - **[distro-rig-vps](https://github.com/shafir-info/distro-rig-vps)** `⭐ 2` — Disposable real-boot Linux VMs for coding agents that need guest root, without host sudo/KVM/libvirt access. Deny-by-default egress and clean recreate. GPL-3.0.
