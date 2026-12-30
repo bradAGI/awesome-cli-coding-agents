@@ -245,6 +245,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[OB-1](https://github.com/Overbrilliant/ob-1)** `⭐ 75` — Terminal coding agent that runs with no account, API key, or card against a free-model catalog. Persistent project memory builds a fact and relationship graph from real work and surfaces it with `/memory`. npm `ob1`. Apache-2.0.
 
+- **[Zpi](https://github.com/syuchua/zpi)** `⭐ 70` — Native Zig coding agent for interactive terminal sessions and headless Linux CI. Indexes large tool outputs for symbol search and line retrieval, and restores file checkpoints with `/rewind`. MIT.
+
 - **[AgentForge](https://github.com/MohitGoyal09/AgentForge)** `⭐ 68` — Python terminal coding agent with MCP client, skills, subagents, checkpoints and approval gates. MIT.
 
 - **[picocode](https://github.com/jondot/picocode)** `⭐ 64` — Minimal Rust-based coding agent focused on CI workflows and small codemods; multi-LLM with personas.
