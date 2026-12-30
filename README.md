@@ -215,6 +215,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[nori-cli](https://github.com/tilework-tech/nori-cli)** `⭐ 201` — Multi-provider CLI built on Codex CLI; switch between Claude, Gemini, and Codex from the same native terminal.
 
+- **[swift-coding-agent](https://github.com/ivan-magda/swift-coding-agent)** `⭐ 188` — A small coding agent in Swift that runs bash commands and edits files, for people who want to see how one works. It was built in nine stages, each with its own git tag. Uses the Anthropic API. MIT.
+
 - **[SpineCodex](https://github.com/GhabiX/SpineCodex)** `⭐ 166` — Open-source distribution of OpenAI Codex CLI (`npm install -g @spinejit/spine-codex`) with built-in subtask-tree context compilation (`Open`, `Close`, `Next`, `Spawn`): folds completed subtasks into returned memories at the active suffix while keeping parent context byte-for-byte intact for prompt-cache reuse (the authors report 32%–74% lower cost on SWE-Milestone, [arXiv:2610.37224](https://arxiv.org/abs/2610.37224)). Rust & TypeScript, Apache-2.0.
 
 - **[AgenC Core](https://github.com/tetsuo-ai/agenc-core)** `⭐ 149` — Open source terminal coding agent that works with any model provider, including local models through Ollama and LM Studio. TUI, headless mode, background agents, MCP. Self-reported 76.2% on Terminal-Bench 2.1 for $34 with DeepSeek V4.1 Flash. MIT.
