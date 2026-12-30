@@ -963,6 +963,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[AgentManager](https://github.com/kevinelliott/agentmanager)** `⭐ 48` — Lightweight CLI for managing multiple agent runs/sessions and workflows.
 
+- **[aheno](https://github.com/farilyaz/ahenobarbus)** `⭐ 48` — Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and other CLI agents take turns, and the newest jobs slow or pause when a Mac gets hot or runs out of memory. Nothing is ever killed. MIT.
+
 - **[Wit](https://github.com/amaar-mc/wit)** `⭐ 46` — Coordination protocol that prevents merge conflicts between parallel AI agents. Locks specific functions (not files) via Tree-sitter AST parsing; agents declare intents, acquire symbol-level locks, and get conflict warnings before writing code. JSON-RPC daemon. MIT.
 
 - **[AgentTier](https://github.com/agenttier/agenttier)** `⭐ 44` — Kubernetes-native sandbox runtime for AI coding agents. A `Sandbox` CRD provisions a Pod + PVC + NetworkPolicy with optional gVisor isolation; the `agenttier` Go CLI runs agent invocations that stream stdout/stderr/exit as SSE. Ships reference templates for Claude Code + Bedrock and LangGraph. Apache-2.0.
