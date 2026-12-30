@@ -751,6 +751,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[Aixle Flow](https://github.com/AixleHQ/flow)** `⭐ 55` — Self-hosted Kanban board that runs CLI coding agents (Claude Code, Codex, Cursor CLI, Gemini CLI, Grok CLI, Kiro CLI, Antigravity CLI) for a team: each card starts a durable Temporal workflow, every step runs in its own container, and each run records its log, tokens and cost. Apache-2.0.
 
+- **[Obsidian AgentMesh](https://github.com/AlanWPY/obsidian-agent-mesh)** `⭐ 53` — Local-first Obsidian multi-agent mission control & session orchestrator for Claude Code, Codex CLI (with automatic `codex queue` active-writer fallback), Gemini CLI, Aider, and OpenCode, featuring dynamic milestone progress, clickable drill-down inspection, and a 26-week GitHub-style token heatmap (`MIT`, zero external dependencies).
+
 - **[Delegatus](https://github.com/Latand/delegatus)** `⭐ 46` — Local web board started from the `delegatus` CLI: you message one orchestrator agent per project, it turns requests into tasks and runs each through build and fresh read-only review stages in its own git worktree until a pull request is ready, and brings decisions to you in the browser, on your phone or in Telegram. Claude Code and Codex, plus Copilot for single agents. MIT.
 
 - **[TeDDy](https://github.com/atte500/TeDDy)** `⭐ 36` — An opinionated coding harness that prevents code slop by embedding TDD, Hexagonal Architecture, and vertical slicing into a Markdown-driven workflow. Python, AGPL-3.0.
