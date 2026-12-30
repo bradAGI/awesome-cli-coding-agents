@@ -307,6 +307,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[agentty](https://github.com/1ay1/agentty)** `⭐ 0` — Native C++26 terminal coding agent and drop-in claude-code alternative; single ~13.6 MB static binary with sub-millisecond cold start and zero runtime deps (no Node/Python/Electron). Sandboxed by default (Bubblewrap/`sandbox-exec`), model-agnostic (Claude, OpenAI, Groq, OpenRouter, Together, Cerebras, local Ollama), runs inside Zed over ACP, and drives air-gapped hosts over SSH. Linux/macOS/Windows/Termux. MIT.
 
+- **[Agora](https://github.com/yoyo636/agora)** `⭐ 0` — Open-source MIT terminal coding agent in Python (zero core dependencies) that forges missing tools on demand and promotes self-tested, regression-passing tools and lessons into reusable assets. Adapts mounted tool schemas, temperature and nudging budgets to model capability tiers (`--model-tier auto`), supports Ollama and OpenAI-compatible endpoints, and ships backend, Blender and Godot task profiles. Publishes same-model A/B benchmarks vs Claude Code (wins and losses). MIT.
+
 ### OpenClaw ecosystem
 
 Projects built on, forked from, or inspired by [OpenClaw](https://github.com/openclaw/openclaw) — the open-source personal AI assistant. Sorted by GitHub stars.
