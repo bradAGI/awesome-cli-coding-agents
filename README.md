@@ -292,6 +292,7 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 - **[MoCode](https://github.com/wanxunyang/mocode)** `⭐ 3` — Terminal coding agent (TypeScript) with durable lifecycle memory, hash-gated skill trust, and a built-in 61-task eval harness; drives any OpenAI-compatible backend (GLM, DeepSeek, Qwen, Ollama, vLLM) without a vendor key. npm `mocode-ai`. MIT.
 
 - **[ucode](https://github.com/omdixit23/ucode-agent)** `⭐ 3` — Free terminal coding agent that needs no API key or account (or runs on Ollama, offline): builds from a working starter, then opens and clicks the page to check its own work; type checks, language-server errors and related tests after every edit, `/undo` that also reverts what commands changed, MCP, plugins, skills and a headless `-p --json` mode. npm `@omdixit23/ucode`. AGPL-3.0.
+- **[term2](https://github.com/qduc/term2)** `⭐ 3` — Terminal coding agent with durable goals that survive resume and `/clear`, persistent memory across sessions, and an `unattended` mode where an AI reviewer approves commands and the workspace is snapshotted before the turn. Also runs headless, in a local browser UI, or from ACP editors. Bring your own model. npm `@qduc/term2`. MIT.
 
 - **[WorkGround2](https://github.com/KiddPhenix/WorkGround2)** `⭐ 2` — Local-first AI engineering workbench: one Go agent kernel behind CLI/TUI, web `serve`, a Wails desktop app, and IM bots (Feishu/WeCom/QQ), with multi-model providers, MCP + plugins, project memory, sandboxed/approved execution, and checkpoints + `/rewind`. MIT.
 
