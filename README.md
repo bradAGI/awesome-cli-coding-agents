@@ -473,6 +473,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[agentglass](https://github.com/SirAllap/agentglass)** `⭐ 351` — Linux desktop app that puts Claude Code, Codex, Gemini CLI, and OpenCode sessions on one screen: live cost, tokens, and tool calls; dangerous tool calls are held until you approve. tmux terminal tabs, a built-in browser agents drive through a CLI and MCP server, an Android companion app, and sandboxed plugins. MIT.
 
+- **[Kanban Code](https://github.com/langwatch/kanban-code)** `⭐ 350` — Kanban board for running several Claude Code sessions in parallel on macOS and Windows; each card links a session to its tmux terminals, git worktree, and GitHub PR. A `kanban` CLI lists cards, reads terminal output, and sends prompts to running sessions. Apache-2.0.
+
 - **[iCode Workbench](https://github.com/icodehq/icode-workbench)** `⭐ 322` — Local-first desktop workbench for a fleet of CLI coding agents: each task gets its own git worktree and branch, a durable queue tracks states and retries, and review happens in the session checkout with a decision separate from process exit. 44 launchable agents, 21 with managed status hooks. AGPL-3.0; Windows, Linux, macOS.
 
 - **[Pi GPUI](https://github.com/bytesbay/pi-gpui)** `⭐ 315` — Native desktop app for the Pi coding agent, written in Rust with GPUI; macOS for now, Linux planned. Runs your installed `pi` over RPC with one process per open session, so extensions, skills and sessions carry over; session tree with forks, extension questions answered inline, plugins in any language. `/gpui` (npm `pi-gpui`) moves a terminal session into the app. MIT.
