@@ -941,6 +941,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[AgentLint](https://github.com/0xmariowu/AgentLint)** `⭐ 77` — 33 evidence-backed checks for AI-friendly repos. Scans file structure, instruction quality, build setup, session continuity, and security posture. Claude Code plugin with auto-fix. Your AI agent is only as good as your repo.
 
+- **[BatchIn CLI](https://github.com/aw3703/batchin-public)** `⭐ 73` — Open-source CLI and local resilience suite for terminal coding agents: deterministic zero-token JSON repair, local secret/PII prompt redaction, offline Batch JSONL validator and cost estimator, hedged TTFT stream racing, and offline Ed25519 receipt verification. Apache-2.0.
+
 - **[skillreaper](https://github.com/thousandflowers/skillreaper)** `⭐ 71` — CLI that reads real session transcripts to find skills, MCP servers, and agents loaded but never fired, then safely quarantines them in a reversible operation. Supports Claude Code, Codex CLI, Hermes, OpenCode, Cursor, and OpenClaw. Zero telemetry, single static binary, Homebrew and npm. MIT.
 
 - **[mq](https://github.com/muqsitnawaz/mq)** `⭐ 67` — Query language that lets coding agents read a document's structure first (Markdown, HTML, PDF, JSON, JSONL, YAML) and extract only the sections they need, with no embeddings or vector DB. Ships an agent skill. Go, MIT.
