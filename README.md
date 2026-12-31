@@ -1027,6 +1027,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[Sabi](https://github.com/vizuh/sabi)** `⭐ 18` — Adaptive per-round model routing for coding agents: a local OpenAI-compatible proxy between the harness and its providers that routes each inference round, not each session, by trajectory state — failure evidence to a strong tier, exploration to a cheap one — with an optional fail-open semantic judge for rounds the policy can't classify. Adapters for Claude Code, Codex, OpenCode, Cline and others; `sabi setup`, `sabi serve`. npm `@vizuh/sabi-controller`. MIT.
 
+- **[Gold VM Manager](https://github.com/wbw20000/gold-vm-manager)** `⭐ 18` — CLI and VM isolation harness (`v1.7.20`) that runs Claude Code and terminal coding agents inside dedicated Debian/macOS guest VMs on Apple Silicon Mac and Windows (WHPX), enforcing a proxy egress fence and isolated Git branch handoff so agents never touch host credentials. MIT.
+
 - **[lifeos-cli](https://github.com/liujuanjuan1984/lifeos-cli)** `⭐ 17` — Terminal-native LifeOS for managing intentions, habits, and timelogs; provides structured persistent context for agentic workflows.
 
 - **[cowork-to-code-bridge](https://github.com/abhinaykrupa/cowork-to-code-bridge)** `⭐ 16` — Async file-based bridge that lets a sandboxed/cloud agent (Claude Cowork, CrewAI, AutoGen, LlamaIndex) delegate work to Claude Code running on your real macOS/Linux machine. A local daemon picks tasks off a shared bind-mounted directory, runs them through `run_claude.sh` (per-task model routing + budget caps + permission scoping), and returns results — no inbound network, no HTTPS tunnel. Ships a Claude Code skill, MCP audit, and selfcheck. MIT.
