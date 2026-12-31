@@ -529,6 +529,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Shelly](https://github.com/RYOITABASHI/Shelly)** `⭐ 81` — AI terminal and agent runtime for Android: native PTY terminal with bash/git/Python/Node bundled in the APK (no Termux, no PC), the Codex CLI built in, scheduled on-device agents, local LLMs and an MCP server. TypeScript/Kotlin, GPL-3.0.
 
+- **[Kuvo](https://github.com/serhatandic/kuvo)** `⭐ 79` — Native desktop app (macOS, Windows, Linux) that runs Claude Code, Codex, Grok Build, Antigravity and OpenCode on all your computers from one window, with a terminal beside each session. Bots hand out work on a schedule and check what comes back; a session can move to another computer or continue with another agent. Rust/GPUI. Source-available (PolyForm Noncommercial).
+
 - **[showagent](https://github.com/aytzey/showagent)** `⭐ 75` — Bubble Tea TUI that unifies the local session stores of Claude Code, Codex, Gemini CLI, and OpenCode: fuzzy search grouped by workspace, resume via each agent's own CLI, branch local copies, and cross-agent transcript conversion into the target's native format. Scriptable (`list --json`), fully local, single Go binary. MIT.
 
 - **[summon](https://github.com/juan294/summon)** `⭐ 72` — macOS CLI that opens a project's workspace with one command: coding agents (Claude Code, Codex or any CLI agent), a git UI, a dev server and a shell side by side, as native Ghostty splits or one Rex session. Running it again switches back to the live workspace. MIT.
