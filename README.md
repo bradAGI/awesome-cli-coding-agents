@@ -375,6 +375,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[Muse Code](https://dev.meta.ai/docs/muse-code)** `[Meta]` — Meta's coding agent for the terminal and CI, built for Muse Spark; plans, edits files, and runs commands with approvals and an OS sandbox, interactively with `muse` or headless with `muse exec`.
 
+- **[lexa](https://lexacli.asia/)** — Uncensored terminal coding agent on DeepSeek Ultra Fast · Uncensored: 1,048,000-token context, autonomous `/goal` runs across unlimited turns, a built-in browser with captcha handling and Tor (`.onion`), and 1.5M free tokens per day. Windows and Linux, licence key per device; proprietary.
+
 ---
 
 ## Harnesses & orchestration
