@@ -653,6 +653,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[harnsy](https://harnsy.dev)** — Team layer for Claude Code, Codex and OpenCode sessions on one machine: each agent holds a role under a lead, agents message each other straight into the running session, work moves as tasks with evidence and review, and a fresh agent takes over a role from a handover note when its context fills up. Local dashboard, one terminal tab per agent (tmux on Linux and macOS, its own terminal host on Windows). Closed source; the build without a key runs 1 project and up to 10 agents at once, a harnsy Max key lifts that and adds several machines and several subscriptions.
 
+- **[Terminal Velocity](https://terminal-velocity.dev)** — The IDE for agent collaborators, not just developers. Runs any agent CLI in real terminal sessions, with flexible project and session organization, agent status, comments on the documents your agents write, remote sessions that work like local ones, first-class Beads integration, and extensions you build yourself. macOS. Closed source; free local workspace, paid Pro.
+
 ### Orchestrators & autonomous loops
 
 Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted by GitHub stars.
