@@ -731,6 +731,8 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 - **[great_cto](https://github.com/avelikiy/great_cto)** `⭐ 118` — Engineering-management layer of 34 specialist AI agents covering the full SDLC (architect, PM, senior-dev, reviewer, QA, security, devops, L3-support + 18 archetype-specific reviewers) with auto-detected archetypes and compliance gates (PCI-DSS, HIPAA, FedRAMP, GDPR, EU AI Act). Runs in Claude Code, Cursor, Codex CLI, Aider, and Continue via AGENTS.md + MCP. MIT.
 
+- **[Spool](https://github.com/ashlrai/spool)** `⭐ 116` — MIT software factory and CLI that coordinates Claude Code, Codex, Gemini, Grok and other coding agents across existing subscriptions and local or cloud compute, with verification checks and outcome tracking.
+
 - **[Crewly](https://github.com/stevehuang0115/crewly)** `⭐ 96` — Runs a team of role-based coding agents (developer, QA, PM, orchestrator) from a `crewly` CLI and web dashboard: task delegation through agent skills, shared persistent memory, live terminal view. Supports Claude Code, Codex, Gemini CLI, and OpenCode. TypeScript, MIT.
 
 - **[OpenCastle](https://github.com/monkilabs/opencastle)** `⭐ 84` — Multi-agent orchestration framework that turns AI coding assistants (Copilot, Cursor, Claude Code, OpenCode, Windsurf, Codex CLI) into 19 coordinated specialist agents. CLI-driven (`npx opencastle init`), with task decomposition, parallel work, and quality gates. MIT.
