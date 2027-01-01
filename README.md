@@ -375,6 +375,8 @@ Proprietary agents — usable but not forkable or extensible at the source level
 
 - **[Muse Code](https://dev.meta.ai/docs/muse-code)** `[Meta]` — Meta's coding agent for the terminal and CI, built for Muse Spark; plans, edits files, and runs commands with approvals and an OS sandbox, interactively with `muse` or headless with `muse exec`.
 
+- **[SparrowCodes CLI](https://sparrowcodes.com/cli)** `[SparrowHost]` — Terminal coding agent that picks a model per task (Claude, GPT, Gemini, DeepSeek, Qwen and more) or uses the one you pin; edits files, runs tests, asks before it acts, and has a headless `run` mode for CI. Free plan with 50 requests a day.
+
 ---
 
 ## Harnesses & orchestration
