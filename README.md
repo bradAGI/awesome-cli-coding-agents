@@ -589,6 +589,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Agent Fleet (k-k1)](https://github.com/k-k1/agent-fleet)** `⭐ 18` — Self-hosted web console that runs Claude Code, Codex, Copilot CLI, Cursor, Kiro, OpenCode and other agent CLIs unchanged as a fleet: isolated per-user Docker workspaces, parallel sessions in git worktrees, sessions that start and steer child sessions of another kind, scheduling and per-account usage tracking. Go + React, Apache-2.0. Not the woodor.ai project of the same name.
 
+- **[Adeorq](https://github.com/Mun1to/Adeorq-releases)** `⭐ 17` — Desktop panel for Windows, Linux and macOS that runs the unmodified Claude Code, Codex, Gemini and Pi CLIs side by side in real terminals, shows which session is working, done or waiting for you, and lets you answer from your phone. AGPL-3.0.
+
 - **[Agent Workbench](https://github.com/cvelasquez/agent-workbench)** `⭐ 15` — Local web UI that runs the unmodified Claude Code, Codex, OpenCode and Antigravity CLIs in a pseudo-terminal, with tabs that survive a reload, one browsable history for all four, conversation hand-off between CLIs and full-text search. Windows-first, MIT.
 
 - **[AgentTerm](https://github.com/albertwujj/agent-term)** `⭐ 14` — Visual desktop terminal for macOS and Windows/WSL that runs Claude Code, Codex, Cursor CLI and other AI CLIs unmodified, each session in its own OS window with a distinct Dock tile or taskbar button. Adds prompt search to resume closed sessions, comments on selected output, markdown plans rendered as pages with threaded comments, curated code reviews with inline feedback, a phone view of the same terminal, click-to-line navigation in JetBrains IDEs, and more. Electron, MIT.
