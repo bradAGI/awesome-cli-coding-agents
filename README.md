@@ -151,6 +151,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[open-codex](https://github.com/ymichael/open-codex)** `⭐ 2.4k` — Lightweight fork of Codex CLI with multi-provider support (OpenAI, Gemini, OpenRouter, Ollama).
 
+- **[Reformed Agent](https://github.com/yungSNAT/reformed-agent)** `⭐ 2.3k` — Native Rust port of Hermes Agent (MIT) running without Python or Node.js, with CLI, Ratatui TUI, Tauri v2 desktop app, MCP server/client, ACP, subagents and multi-provider/local model support.
+
 - **[RA.Aid](https://github.com/ai-christianson/RA.Aid)** `⭐ 2.2k` — Autonomous coding agent built on LangGraph with research/plan/implement pipeline; optional aider integration for near-full autonomy.
 
 - **[Agentless](https://github.com/OpenAutoCoder/Agentless)** `⭐ 2.1k` — Lightweight approach to autonomous software engineering without persistent agent loops.
