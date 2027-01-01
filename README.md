@@ -305,6 +305,8 @@ Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tag
 
 - **[LocalCodeForge](https://github.com/BMDPLAinsong/LocalCodeForge)** `⭐ 1` — C#/.NET local coding agent kernel running a 30B Qwen3-Coder via Ollama with no cloud: injects the real symbol table (type inventories, member signatures, access modifiers) before generation, guards against type conflicts before writing, runs a closed plan → write → build → locate → fix → run loop, and rolls back to task-isolated backups on repeated failure. CLI plus a web dashboard with live task stream and backup diff. MIT.
 
+- **[Bloodthrall](https://github.com/MitsuriKan255/bloodthrall)** `⭐ 1` — Terminal coding agent for the Blood programming language, written in Blood: it only writes Blood, runs `blood check` and `blood test` on its changes and fixes what fails. Diff approval, `/undo`, sandboxed execution, a `/learn` mode, and OpenRouter, Anthropic, OpenAI, Gemini or local Ollama models. macOS (Apple Silicon) and Linux (beta), plus a Mac app. MIT.
+
 - **[agentty](https://github.com/1ay1/agentty)** `⭐ 0` — Native C++26 terminal coding agent and drop-in claude-code alternative; single ~13.6 MB static binary with sub-millisecond cold start and zero runtime deps (no Node/Python/Electron). Sandboxed by default (Bubblewrap/`sandbox-exec`), model-agnostic (Claude, OpenAI, Groq, OpenRouter, Together, Cerebras, local Ollama), runs inside Zed over ACP, and drives air-gapped hosts over SSH. Linux/macOS/Windows/Termux. MIT.
 
 ### OpenClaw ecosystem
