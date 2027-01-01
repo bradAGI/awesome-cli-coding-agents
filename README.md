@@ -374,6 +374,7 @@ Proprietary agents — usable but not forkable or extensible at the source level
 - **[Yaw](https://yaw.sh)** — Cross-platform terminal that auto-detects CLI coding agents (Claude Code, Codex, Gemini CLI, Vibe CLI) and opens a split-pane workflow.
 
 - **[Muse Code](https://dev.meta.ai/docs/muse-code)** `[Meta]` — Meta's coding agent for the terminal and CI, built for Muse Spark; plans, edits files, and runs commands with approvals and an OS sandbox, interactively with `muse` or headless with `muse exec`.
+- **[Saetta AI Code](https://saettaai.com/code.html)** `[Saetta AI]` — Terminal coding agent for macOS (Apple silicon), Windows 11, and Linux; shows every edit as a diff, takes back the last task's file edits, plan mode, headless `saettaai -p`, MCP, AGENTS.md, and ACP for Zed. Proprietary; requires a paid plan.
 
 ---
 
