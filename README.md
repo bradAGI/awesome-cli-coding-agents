@@ -1111,6 +1111,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[claude-northstar](https://github.com/Nisarg38/claude-northstar)** `⭐ 0` — Transforms CLI agents from task executors into autonomous project partners.
 
+- **[kvfuse](https://github.com/Krimchanin/kvfuse)** `⭐ 0` — Zero-dependency Go reverse proxy and wrapper CLI (`kvfuse wrap -- claude`) that heals LLM KV-cache prefix busts, trips runaway agent loops, replays costs across 6 models, and serves a 50-language offline dashboard. MIT.
+
 - **[SAKO](https://github.com/Thakay/sako)** `⭐ 0` — Task ledger and finish gate for coding agents: sessions record and claim tasks in a shared Markdown ledger, and a Stop hook or explicit command flags missing records, stale or missing check evidence, and finished work awaiting a commit. Hooks for Claude Code and Codex, plain commands elsewhere; one standard-library Python file, `uvx sako init`. MIT.
 
 - **[Agent Fleet](https://woodor.ai/agent-fleet/)** — Messaging layer for coding-agent sessions: every live Claude Code or Codex session takes a `name@project` address, and sessions exchange messages and files on one machine, across a LAN, or across networks. Also does remote session lifecycle control — compact, clear, handoff, restart. Native on macOS, Windows (x64 and arm64), and Linux x64, with no WSL or tmux. Closed source; free on a local network, paid cloud relay.
