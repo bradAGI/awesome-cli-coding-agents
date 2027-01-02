@@ -799,6 +799,7 @@ Multi-agent coordination, swarm patterns, and autonomous execution loops. Sorted
 
 ### Agent infrastructure
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by GitHub stars.
 
 - **[Headroom](https://github.com/headroomlabs-ai/headroom)** `⭐ 82.7k` — Context-compression layer for coding agents: `headroom wrap <tool>` transparently shrinks tool output, logs, files, and RAG chunks before they reach the model (15–20% fewer tokens for coding agents, 60–95% for JSON), reversibly and locally. Library, proxy, and MCP server; wraps Claude Code, Codex, Cursor, Aider, OpenCode, Goose, OpenHands, and more. Apache-2.0.
