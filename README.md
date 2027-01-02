@@ -543,6 +543,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[Podium ADE](https://github.com/madeinorbit/podium)** `⭐ 62` — Open-source agent development environment with a shared task system that Claude Code, Codex, Grok, OpenCode, and Cursor agents operate themselves, delegating to and messaging each other while you follow progress and redirect the work. Desktop (Tauri), web, and CLI; local or on a VPS. Apache-2.0.
 
+- **[Real](https://github.com/RazinAleksandr/real-app)** `⭐ 60` — Desktop app (macOS, Windows) that runs Claude Code, Codex, Antigravity, Qwen Code, Kimi Code and OpenCode in live terminals, up to 12 side by side. Lists the chats waiting for your answer and can draft the next message for stalled ones, sent only after you approve it. No diff view. MIT.
+
 - **[Clave](https://github.com/codika-io/clave)** `⭐ 55` — Native macOS app for running multiple AI coding-agent CLIs (Claude Code, Gemini CLI, Codex) in parallel — split/grid terminal layouts, per-project session groups, a built-in git panel, and remote sessions over SSH. Fully local, no account. Electron. MIT.
 
 - **[Perch](https://github.com/asafofer/perch)** `⭐ 53` — macOS notch app that tracks Claude Code, Codex, OpenCode, pi and Cursor sessions across Terminal, iTerm2, Ghostty, Warp, tmux, herdr and cmux. Shows when one finishes or needs you, lets you allow, deny, answer or reply from the notch, and jumps back to the exact tab or pane. Local-only, Swift, MIT.
