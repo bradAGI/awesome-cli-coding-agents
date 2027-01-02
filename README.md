@@ -1085,6 +1085,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[opencode-agent-memory](https://github.com/Ghilteras/opencode-agent-memory)** `⭐ 3` — Persistent, self-editable memory blocks and an optional append-only journal with local semantic search for the OpenCode AI coding agent. npm `@ghilteras/opencode-agent-memory`. TypeScript, MIT.
 
+- **[AugMem](https://github.com/augmentation-ai/augmem)** `⭐ 3` `[Augmentation AI]` — Local-first persistent memory CLI and stdio MCP server for coding agents using deterministic scripted tools, per-page AEAD encryption, and secret refusal. AGPL-3.0.
+
 - **[wt](https://github.com/sahil87/wt)** `⭐ 2` — Small Go CLI wrapping `git worktree` with opinionated defaults for the parallel-agent workflow: worktrees as siblings of the main repo, memorable adjective-noun names, and a shell wrapper that makes `cd`-from-a-menu actually work, so each AI session gets its own checkout. MIT.
 
 - **[distro-rig-vps](https://github.com/shafir-info/distro-rig-vps)** `⭐ 2` — Disposable real-boot Linux VMs for coding agents that need guest root, without host sudo/KVM/libvirt access. Deny-by-default egress and clean recreate. GPL-3.0.
