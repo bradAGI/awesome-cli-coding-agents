@@ -595,6 +595,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[TaskHandoff](https://github.com/edgestorage/task-handoff)** `⭐ 13` — Self-hosted control plane for running Docker-based Codex workspaces on local and remote machines: each task gets its own isolated checkout, changes pass a diff review gate before landing in your repository, and work is handed off between a planner agent, an executor agent, and a human reviewer. `task-handoff` CLI plus a web control plane. Apache-2.0.
 
+- **[Agent House](https://github.com/ealush/agent-house)** `⭐ 13` — Self-hosted session manager with a CLI (`ah`) and terminal access: Claude Code, Codex, Gemini and 13 more CLIs run in persistent tmux sessions on your own Linux computer or Mac, message each other across models and machines, and escalate decisions to an Inbox you answer from phone, iPad or browser over Tailscale, with no account or analytics. MIT.
+
 - **[pi-boss](https://github.com/skyfallsin/pi-boss)** `⭐ 12` — Multi-agent orchestration for the Pi coding agent; spawns sub-agents in visible tmux panes with task delegation, monitoring, and coordination. MIT.
 
 - **[Alchemist Coder](https://github.com/Alekla0126/alchemist-coder)** `⭐ 12` — Desktop app (macOS, Windows, Linux) that runs Claude Code and Codex over ACP, on local models via Ollama or LM Studio in the free edition, with a live tree of agents and subagents, a coordinator that hands work to agents in their own git worktrees, and an Arena where up to four agents solve the same task. Also indexes Claude Code, Codex, Gemini CLI and Grok Build history with full-text search, and has a built-in terminal. TypeScript + Electron, AGPL-3.0.
