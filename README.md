@@ -384,6 +384,7 @@ Proprietary agents — usable but not forkable or extensible at the source level
 Tools for running and managing multiple agent sessions side-by-side. Sorted by GitHub stars.
 
 - **[Orca (Stably)](https://github.com/stablyai/orca)** `⭐ 220k` — Agentic development environment for a fleet of parallel agents: Codex, Claude Code, OpenCode, and Pi run side by side, each in its own git worktree, in Ghostty-class terminal splits with scrollback that survives restarts. Scriptable from an `orca` CLI (`worktree create`, `snapshot`, `click`, `fill`), with remote sessions and a click-to-prompt Chromium inspector. MIT.
+- [persona-pack](https://github.com/Artificial-Persona/persona-pack) - MIT zero-dependency CLI to preview, install, and check shared project `SKILL.md` packs across Claude Code and Codex without drift.
 
 - **[Multica](https://github.com/multica-ai/multica)** `⭐ 62.1k` — Self-hostable workspace where you assign issues to coding agents like teammates: they pick up work, report progress, raise blockers, and hand back for review. Drives 20 agent CLIs (Claude Code, Codex, Cursor, Copilot, Kimi, OpenCode) with no bundled model; every surface is scriptable through the same CLI and API the agents use. Go.
 
