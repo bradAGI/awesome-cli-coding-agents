@@ -503,6 +503,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[CliDeck](https://github.com/rustykuntz/clideck)** `⭐ 161` — WhatsApp-like browser dashboard for managing multiple CLI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) with live status detection, session resume, autopilot routing, and full control from a phone while away. MIT.
 
+- **[VM Bridge](https://github.com/vkpdeveloper/vmbridge)** `⭐ 138` — Self-hosted gateway and `vb` CLI that runs Claude Code, Codex, OpenCode, Pi, Grok Build, Droid, and T3 Code on cloud VMs from your own accounts across 18 providers. `vb claude` or `vb codex` opens the agent in a new git worktree on a VM and it keeps working when your laptop closes; idle VMs sleep and wake on your next message. TypeScript, MIT.
+
 - **[Open Walnut](https://github.com/EvanZhang008/open-walnut)** `⭐ 134` — Self-hosted web UI and `walnut` CLI for running Claude Code sessions on your laptop and remote dev boxes; a daemon on each host owns the `claude` processes, so sessions keep running when SSH drops, with no tmux. Per-session diff of every file changed, plus tasks, notes, and memory. TypeScript, MIT.
 
 - **[Seira](https://github.com/seira-bot/seira)** `⭐ 131` — Local-first desktop app for Windows and Linux that runs more than 20 AI agents, such as Claude Code, Codex, and Gemini CLI, as a team of bots in one chat; a bot asks for approval before a risky step. The `seira` CLI (`seira serve`, `seira team apply`, `seira run`) runs a workspace with no screen from scripts and CI, with `--json` output and exit codes. Apache-2.0.
