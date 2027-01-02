@@ -1013,6 +1013,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools. Sorted by 
 
 - **[GoodMemory](https://github.com/hjqcan/GoodMemory)** `⭐ 22` — Local-first, auditable memory layer for Codex and Claude Code; its CLI installs scoped recall hooks and read-only MCP, with SQLite persistence by default plus opt-in governed writeback that can be inspected and reversed. MIT.
 
+- **[gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp)** `⭐ 22` — MCP server and setup CLI that let Claude Code, Codex, Cursor and other agents ask Gemini for code reviews and sourced web research, or delegate edits in one folder, through the official Antigravity CLI on the user's own Google AI plan. Python, MIT.
+
 - **[TraceFold](https://github.com/TraceFold/tracefold)** `⭐ 21` — Constructs and checks an inverse for filesystem and git changes an AI coding agent makes before the change lands, signs each verdict as a DSSE-attested receipt appended to a tamper-evident log, and gates writes through a Cedar policy engine with four verdict states (admit, deny, escalate, policy-error). Rust, Apache-2.0.
 
 - **[machine](https://github.com/katspaugh/machine)** `⭐ 21` — Provisions one isolated Lima VM per GitHub project as a sandbox for Claude Code/Codex, with Docker, Node, and signed git preconfigured. MIT.
